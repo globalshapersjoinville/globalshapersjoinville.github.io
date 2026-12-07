@@ -58,7 +58,6 @@ font.code = "Roboto Mono"
 features = [
   "navigation.instant",
   "navigation.instant.prefetch",
-  "navigation.sections",
   "navigation.indexes",
   "navigation.path",
   "navigation.top",
@@ -69,14 +68,25 @@ features = [
 ]
 
 [[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
 scheme = "default"
 primary = "custom"
 accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to light mode"
 
 [project.extra]
 alternate = [
-  { name = "English", link = "/guides/", lang = "en" },
-  { name = "Português", link = "/pt/guides/", lang = "pt" },
+  { name = "EN", link = "/guides/", lang = "en" },
+  { name = "PT-BR", link = "/pt/guides/", lang = "pt" },
 ]
 
 [project.markdown_extensions]

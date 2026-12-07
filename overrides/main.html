@@ -1,19 +1,27 @@
 {% extends "base.html" %}
 
-{#- Mirror notice: original Adobe Express link, scrape date and the page's own "Last update". -#}
+{#- Notice: original Adobe Express link, scrape date and the "Last update" of the copied version. -#}
 {% block content %}
   {% if page.meta and page.meta.source_url %}
     {% set pt = (config.theme.language | string)[0:2] == "pt" %}
     {% set d = (page.meta.scraped_at or "") | string %}
+    {% set desc = (page.meta.description or "") | string %}
+    {% set low = desc | lower %}
+    {% if ":" in desc and ("update" in low or "atualiza" in low) %}
+      {% set updated = (desc | split(":") | list)[1:] | join(":") | trim %}
+      {% if pt %}{% set updated = updated | lower %}{% endif %}
+    {% else %}
+      {% set updated = "" %}
+    {% endif %}
     <aside class="gsc-mirror-info">
-      <strong>{{ "Espelho não oficial" if pt else "Unofficial mirror" }}</strong>
-      · {{ "Página original" if pt else "Original page" }}:
-      <a href="{{ page.meta.source_url }}">Adobe Express</a>
+      {{ "Página original" if pt else "Original page" }}:
+      <a href="{{ page.meta.source_url }}">{{ page.meta.source_url }}</a>
       {% if d %}
-        · {{ "Copiada em" if pt else "Copied on" }}
-        {% if pt %}{{ d[8:10] }}/{{ d[5:7] }}/{{ d[0:4] }}{% else %}{{ d }}{% endif %}
+        · {{ "Conteúdo extraído em" if pt else "Content extracted on" }}
+        {% if pt %}{{ d[8:10] }}/{{ d[5:7] }}/{{ d[0:4] }}{% else %}{{ d }}{% endif %}{% if updated %},
+        {{ "versão da página com última atualização em" if pt else "from the page version last updated" }}
+        {{ updated }}{% endif %}
       {% endif %}
-      {% if page.meta.description %}· {{ page.meta.description }}{% endif %}
     </aside>
   {% endif %}
   {{ super() }}

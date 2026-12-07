@@ -1,7 +1,7 @@
 # Portuguese site -> https://globalshapersjoinville.github.io/pt/guides/
 [project]
-site_name = "Global Shapers – Guias Oficiais"
-site_description = "Cópia indexável dos Guias Oficiais da Global Shapers Community."
+site_name = "Global Shapers: Guias (espelho não oficial)"
+site_description = "Espelho não oficial e indexável dos Guias Oficiais da Global Shapers Community."
 site_url = "https://globalshapersjoinville.github.io/pt/guides/"
 docs_dir = "docs/pt"
 site_dir = "site/pt/guides"
@@ -49,6 +49,7 @@ nav = [
 # END NAV
 
 [project.theme]
+custom_dir = "overrides"
 language = "pt-BR"
 logo = "assets/images/logo.png"
 favicon = "assets/images/logo.png"
@@ -57,7 +58,6 @@ font.code = "Roboto Mono"
 features = [
   "navigation.instant",
   "navigation.instant.prefetch",
-  "navigation.tabs",
   "navigation.sections",
   "navigation.indexes",
   "navigation.path",

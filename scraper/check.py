@@ -56,7 +56,7 @@ def metrics_source(soup):
 
 def metrics_built(soup):
     art = soup.select_one("article.md-content__inner")
-    for junk in art.select(".headerlink, .gsc-source, .gsc-video-link, .md-source-file"):
+    for junk in art.select(".headerlink, .gsc-source, .gsc-mirror-info, .gsc-video-link, .md-source-file"):
         junk.decompose()
     return {
         "words": len(WORD.findall(art.get_text(" "))),

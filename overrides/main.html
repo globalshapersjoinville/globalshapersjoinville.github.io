@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{#- Mirror notice: original Adobe Express link, scrape date and the page's own "Last update". -#}
+{% block content %}
+  {% if page.meta and page.meta.source_url %}
+    {% set pt = (config.theme.language | string)[0:2] == "pt" %}
+    {% set d = (page.meta.scraped_at or "") | string %}
+    <aside class="gsc-mirror-info">
+      <strong>{{ "Espelho não oficial" if pt else "Unofficial mirror" }}</strong>
+      · {{ "Página original" if pt else "Original page" }}:
+      <a href="{{ page.meta.source_url }}">Adobe Express</a>
+      {% if d %}
+        · {{ "Copiada em" if pt else "Copied on" }}
+        {% if pt %}{{ d[8:10] }}/{{ d[5:7] }}/{{ d[0:4] }}{% else %}{{ d }}{% endif %}
+      {% endif %}
+      {% if page.meta.description %}· {{ page.meta.description }}{% endif %}
+    </aside>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

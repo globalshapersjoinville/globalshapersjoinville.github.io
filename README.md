@@ -21,6 +21,7 @@ Gerado com [Zensical](https://zensical.org) e publicado pelo GitHub Actions a ca
 | `reports/dead-links.md` | Links para páginas Adobe que não existem mais |
 | `zensical.toml` / `zensical.pt.toml` | Um site por idioma (o Zensical só suporta um idioma por projeto) |
 | `scripts/build.sh` | Gera os dois sites em `site/` com o mesmo layout do GitHub Pages |
+| `overrides/main.html` | Aviso no topo de cada página: link original, data do scraping (`scraped_at` no front matter) e "Última atualização" |
 
 ## Uso local
 

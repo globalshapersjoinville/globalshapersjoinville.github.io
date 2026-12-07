@@ -1,208 +1,205 @@
 ---
-title: Flagship Collaborations
+title: Colaborações Estratégicas
 source_url: https://new.express.adobe.com/webpage/1W0392K5tmMdS
 source_id: 1W0392K5tmMdS
 scraped_at: '2026-12-07'
-description: 'Last update: October 2026'
+description: 'Última atualização: outubro de 2026'
+translated: true
 translation_of_hash: de95be9b4b2ce018
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/dcfc7db6-7115-45b7-8bc5-6e1519624683.jpg){ .gsc-hero-bg }
 
-# Flagship Collaborations
+# Colaborações Estratégicas
 
-<p class="gsc-hero-subtitle">Last update: October 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: outubro de 2026</p>
 
 </div>
 
 <div class="gsc-toc" markdown>
 
-- [Flagship Collaborations](#flagship-collaborations)
+- [Colaborações Estratégicas](#flagship-collaborations)
 - [Contributors](#contributors)
-- [Recognition & Benefits](#recognition--benefits)
+- [Reconhecimento e benefícios](#recognition--benefits)
 - [Core Collaborators](#core-collaborators)
-- [Ongoing Flagship Collaborations](#ongoing-flagship-collaborations)
-- [Communicating Your Role](#communicating-your-role)
-- [Termination](#termination)
+- [Colaborações Estratégicas em andamento](#ongoing-flagship-collaborations)
+- [Como comunicar o seu papel](#communicating-your-role)
+- [Encerramento](#termination)
 
 </div>
 
-## Flagship Collaborations { #flagship-collaborations }
+## Colaborações Estratégicas { #flagship-collaborations }
 
-The [World Economic Forum](https://www.weforum.org/) organizes its work around several [Centres](https://www.weforum.org/centres/), each dedicated to tackling global challenges and driving positive change. These Centres house multiple **initiatives** that address key issues across various sectors, such as the global economy, society, technology, and the environment. Global Shapers and Alumni **with relevant expertise** are encouraged to engage with these initiatives, contributing their knowledge and skills to advance the Forum's mission of improving the state of the world.
+O [Fórum Econômico Mundial](https://www.weforum.org/) organiza o seu trabalho em vários [Centros](https://www.weforum.org/centres/), cada um dedicado a enfrentar desafios globais e impulsionar mudanças positivas. Esses Centros abrigam várias **iniciativas** que tratam de questões-chave em diferentes áreas, como a economia global, a sociedade, a tecnologia e o meio ambiente. Global Shapers e Alumni **com experiência relevante** são incentivados a se engajar nessas iniciativas, contribuindo com o seu conhecimento e as suas habilidades para avançar a missão do Fórum de melhorar o estado do mundo.
 
-**Flagship Collaborations** is the engagement framework that integrates the Global Shapers Community into the work of World Economic Forum Centres and Initiatives through structured, outcome-driven collaboration aligned with Forum priorities. Its goal is to amplify the leadership and solutions of young experts by activating a globally diverse network of next-generation leaders and practitioners to embed intergenerational perspectives into Centre work.
+As **Colaborações Estratégicas** (*Flagship Collaborations*) são o modelo de engajamento que integra a Global Shapers Community ao trabalho dos Centros e Iniciativas do Fórum Econômico Mundial, por meio de uma colaboração estruturada, orientada a resultados e alinhada às prioridades do Fórum. O objetivo é amplificar a liderança e as soluções de jovens especialistas, mobilizando uma rede global e diversa de líderes e profissionais da próxima geração para incorporar perspectivas intergeracionais ao trabalho dos Centros.
 
-The Flagship Collaboration framework is built around three core categories: **Dialogue, Insights and Action.** Together, they provide a comprehensive model for embedding intergenerational perspectives into Centre agendas, from agenda-setting to knowledge generation to implementation.
+O modelo das Colaborações Estratégicas se baseia em três categorias principais: **Diálogo, Conhecimento e Ação** (*Dialogue, Insights and Action*). Juntas, elas formam um modelo completo para incorporar perspectivas intergeracionais às agendas dos Centros, da definição de prioridades à geração de conhecimento e à implementação.
 
-- **Dialogue** enables Centres to convene young experts alongside senior leaders to shape priorities and inform direction.
-- **Insights** provides structured mechanisms to generate youth-driven intelligence, foresight and knowledge outputs.
-- **Action** mobilizes and scales youth-led initiatives that advance Centre priorities in practice.
+- **Diálogo** permite que os Centros reúnam jovens especialistas e líderes seniores para definir prioridades e orientar os rumos do trabalho.
+- **Conhecimento** oferece mecanismos estruturados para gerar análises, visões de futuro e produtos de conhecimento a partir da perspectiva dos jovens.
+- **Ação** mobiliza e amplia iniciativas lideradas por jovens que fazem avançar, na prática, as prioridades dos Centros.
 
-***Important tip***: Make sure your Forum Spaces profile and biography are up to date, including your expertise, experience, and areas of interest, to increase your chances of being identified and engaged in relevant opportunities.
+***Dica importante***: Mantenha o seu perfil e a sua biografia no Forum Spaces atualizados, incluindo a sua especialidade, experiência e áreas de interesse, para aumentar as suas chances de ser identificado e convidado para oportunidades relevantes.
 
-You can read more about our currently active Flagship Collaborations on our [website](https://www.globalshapers.org/impact).
+Saiba mais sobre as Colaborações Estratégicas ativas no nosso [site](https://www.globalshapers.org/impact).
 
 ## Contributors { #contributors }
 
-**Contributors** participate in defined Dialogue, Insights or Action streams within a specific Collaboration. They provide subject-matter expertise, regional perspective and implementation support, while not holding coordination or oversight responsibilities. Engagement is structured and time-bound, with clearly defined expectations aligned with the relevant Centre or Initiative. Depending on the scope of the Flagship Collaboration, Contributors may commit approximately 1–2 hours per week on average.
+Os **Contributors** (colaboradores) participam de frentes definidas de Diálogo, Conhecimento ou Ação dentro de uma Colaboração específica. Eles oferecem conhecimento técnico, perspectiva regional e apoio à implementação, sem responsabilidades de coordenação ou supervisão. O engajamento é estruturado e tem prazo definido, com expectativas claras alinhadas ao Centro ou à Iniciativa em questão. Dependendo do escopo da Colaboração Estratégica, os Contributors podem dedicar em média cerca de 1 a 2 horas por semana.
 
-Contributors may:
+Os Contributors podem:
 
-- Participate in taskforces or thematic working groups
-- Contribute to knowledge products, consultations and research outputs
-- Support pilot implementation at Hub level
-- Engage in structured dialogue formats and workshops
-- Provide regional insight and local intelligence relevant to Centre priorities
+- Participar de forças-tarefa ou grupos de trabalho temáticos
+- Contribuir para produtos de conhecimento, consultas e resultados de pesquisa
+- Apoiar a implementação de pilotos no nível do Hub
+- Participar de formatos estruturados de diálogo e de workshops
+- Oferecer visão regional e conhecimento local relevantes para as prioridades do Centro
 
-### Recognition & Benefits { #recognition--benefits }
+### Reconhecimento e benefícios { #recognition--benefits }
 
-Contributors receive recognition for their work within their Flagship Collaboration, including:
+Os Contributors recebem reconhecimento pelo seu trabalho na Colaboração Estratégica, incluindo:
 
-- Benefiting from additional arguments for consideration of participation in major Forum institutional events.
-- Deepening your knowledge and expertise in the topic area of the Flagship Collaboration and expanding your network.
-- Gaining formal recognition through acknowledgment in Forum publications to which you contribute.
+- Ter argumentos adicionais a seu favor na seleção para participar dos principais eventos institucionais do Fórum.
+- Aprofundar o seu conhecimento e a sua experiência no tema da Colaboração Estratégica e ampliar a sua rede.
+- Receber reconhecimento formal por meio de menção nas publicações do Fórum para as quais você contribuir.
 
 ## Core Collaborators { #core-collaborators }
 
-Core Collaborators hold a defined leadership and coordination role within a specific Flagship Collaboration and act as key members of its leadership team. They act as the primary liaison between the Centre or Initiative and the Global Shapers Community, ensuring alignment, continuity and quality of engagement across Dialogue, Insights and Action.
+Os Core Collaborators têm um papel definido de liderança e coordenação em uma Colaboração Estratégica específica e são membros-chave da sua equipe de liderança. Eles são o principal elo entre o Centro ou a Iniciativa e a Global Shapers Community, garantindo alinhamento, continuidade e qualidade do engajamento em Diálogo, Conhecimento e Ação.
 
-### Mission and Mandate { #mission-and-mandate }
+### Missão e mandato { #mission-and-mandate }
 
-Core Collaborators contribute to a specific Flagship Collaboration by co-designing its activities, providing operational support and overseeing the development of key deliverables. They act as the primary link between Forum staff and Global Shapers engaged in the collaboration, ensuring effective coordination and engagement across all contributors.
+Os Core Collaborators contribuem para uma Colaboração Estratégica específica coprojetando as suas atividades, oferecendo apoio operacional e supervisionando o desenvolvimento das principais entregas. Eles são o principal elo entre a equipe do Fórum e os Global Shapers envolvidos na colaboração, garantindo coordenação e engajamento eficazes de todos os Contributors.
 
-The role is open to active Global Shapers and Alumni who seek to take on a formal leadership mandate within the framework. Core Collaborators are appointed by HQ in coordination with the relevant Forum team, based on credentials, motivation, competence, and alignment with the Flagship Collaboration’s objectives.
+O papel é aberto a Global Shapers e Alumni ativos que queiram assumir um mandato formal de liderança dentro desse modelo. Os Core Collaborators são nomeados pela sede, em coordenação com a equipe do Fórum responsável, com base em credenciais, motivação, competência e alinhamento com os objetivos da Colaboração Estratégica.
 
-Core Collaborators are expected to dedicate an average of 1–3 hours per week to their role. Flexibility is important, as time commitments may vary depending on the stage and needs of the collaboration, with some periods requiring more engagement than others.
+Espera-se que os Core Collaborators dediquem em média 1 a 3 horas por semana à função. Flexibilidade é importante, pois a dedicação pode variar conforme a fase e as necessidades da colaboração, e alguns períodos exigem mais envolvimento do que outros.
 
-While specific **responsibilities** vary across Flagship Collaborations, most **Core Collaborators are involved in the following tasks during their tenure:**
+Embora as **responsabilidades** específicas variem entre as Colaborações Estratégicas, a maioria dos **Core Collaborators se envolve nas seguintes tarefas durante o seu mandato:**
 
-- Providing strategic input on the design of the Flagship Collaboration to ensure relevance to Shapers and feasibility, continuously providing feedback for improvements.
-- Moderating virtual and in person sessions (introduction calls, talks with leaders, etc.) with an emphasis on engaging Shapers in an active and productive way.
-- Proactively engaging and managing the community of contributors through email and other channels as necessary to ensure progress and momentum.
-- Being the first point of contact for contributors to the Flagship Collaboration and managing the flow of information.
-- Independently designing and delivering workshops related to the Flagship Collaboration at the Global Shapers Annual Summit (based on selection).
-- Leading the creation of deliverables by coordinating working groups, creating and adhering to work plans, and taking responsibility for completing tasks.
+- Contribuir estrategicamente para o desenho da Colaboração Estratégica, garantindo a sua relevância para os Shapers e a sua viabilidade, e dando feedback contínuo para melhorias.
+- Moderar sessões virtuais e presenciais (reuniões de apresentação, conversas com líderes etc.), com foco em engajar os Shapers de forma ativa e produtiva.
+- Engajar e gerir de forma proativa a comunidade de Contributors por e-mail e outros canais, conforme necessário, para garantir o progresso e o ritmo do trabalho.
+- Ser o primeiro ponto de contato dos Contributors da Colaboração Estratégica e gerir o fluxo de informações.
+- Planejar e conduzir de forma independente workshops relacionados à Colaboração Estratégica no Global Shapers Annual Summit (mediante seleção).
+- Liderar a criação das entregas, coordenando grupos de trabalho, criando e cumprindo planos de trabalho e assumindo a responsabilidade pela conclusão das tarefas.
 
-The standard term for Core Collaborators is one cycle of the respective Flagship Collaboration. This term may be extended for up to one additional cycle at the discretion of Forum staff.
+O mandato padrão dos Core Collaborators é de um ciclo da respectiva Colaboração Estratégica. Esse mandato pode ser prorrogado por mais um ciclo, a critério da equipe do Fórum.
 
-### The Core Collaborator Profile { #the-core-collaborator-profile }
+### O perfil do Core Collaborator { #the-core-collaborator-profile }
 
-Core Collaborators are part of the leadership team of the relevant Flagship Initiative alongside Forum Staff. To ensure the success of the collaboration and maximize the experience for all Global Shapers involved, we are seeking **candidates who meet the following criteria:**
+Os Core Collaborators fazem parte da equipe de liderança da Iniciativa Estratégica, junto com a equipe do Fórum. Para garantir o sucesso da colaboração e a melhor experiência para todos os Global Shapers envolvidos, buscamos **candidatos que atendam aos seguintes critérios:**
 
-- Be an active Shaper or alumnus who has been part of the community for **at least 2 full years** (based on Forum Spaces account creation date).
-- Demonstrate understanding and contribute to the advancement of the mission of the Global Shapers Community.
-- Hold keen interest and/or professional or educational experience related to the relevant Flagship Collaboration.
-- Have a strongly proactive attitude and be able to identify tasks which need completing and move forward without close supervision.
-- Demonstrate excellent project management skills and the ability to work in a team with other Core Collaborators and Forum staff.
-- Demonstrate a strong sense of moral and professional integrity, with the ability to prioritize collective goals over personal recognition.
-- Demonstrate a genuine ability to empower, uplift, and inspire others, with a talent for driving groups to deliver.
-- Be willing to spend 1-3 hours weekly undertaking tasks as part of the Flagship Collaboration, including those listed under the “Mission and Mandate” section of this page.
+- Ser Shaper ativo ou alumni que faça parte da comunidade há **pelo menos 2 anos completos** (com base na data de criação da conta no Forum Spaces).
+- Demonstrar compreensão da missão da Global Shapers Community e contribuir para o seu avanço.
+- Ter grande interesse e/ou experiência profissional ou acadêmica relacionada à Colaboração Estratégica em questão.
+- Ter uma atitude bastante proativa e ser capaz de identificar o que precisa ser feito e avançar sem supervisão próxima.
+- Demonstrar excelentes habilidades de gestão de projetos e capacidade de trabalhar em equipe com outros Core Collaborators e com a equipe do Fórum.
+- Demonstrar um forte senso de integridade moral e profissional, com capacidade de colocar os objetivos coletivos acima do reconhecimento pessoal.
+- Demonstrar uma capacidade genuína de fortalecer, apoiar e inspirar os outros, com talento para conduzir grupos a resultados.
+- Estar disposto a dedicar de 1 a 3 horas por semana a tarefas da Colaboração Estratégica, incluindo as listadas na seção "Missão e mandato" desta página.
 
-### Recognition & Benefits { #recognition--benefits_1 }
+### Reconhecimento e benefícios { #recognition--benefits_1 }
 
-Core Collaborators receive **formal recognition** for their **leadership** and **contribution** within their Flagship Collaboration, including:
+Os Core Collaborators recebem **reconhecimento formal** pela sua **liderança** e **contribuição** na Colaboração Estratégica, incluindo:
 
-- Holding a recognized leadership role within the Global Shapers Community.
-- Benefiting from additional arguments for consideration of participation in major Forum institutional events.
-- Becoming eligible to attend the Global Shapers Annual Summit and present the cohort’s findings through a dedicated workshop.
-- Deepening your knowledge and expertise in the topic area of the Flagship Collaboration and expanding your network through collaboration with relevant senior leaders.
-- Gaining formal recognition through acknowledgment in Forum publications to which you contribute.
+- Ocupar uma função de liderança reconhecida na Global Shapers Community.
+- Ter argumentos adicionais a seu favor na seleção para participar dos principais eventos institucionais do Fórum.
+- Tornar-se elegível para participar do Global Shapers Annual Summit e apresentar as conclusões do grupo em um workshop dedicado.
+- Aprofundar o seu conhecimento e a sua experiência no tema da Colaboração Estratégica e ampliar a sua rede por meio da colaboração com líderes seniores relevantes.
+- Receber reconhecimento formal por meio de menção nas publicações do Fórum para as quais você contribuir.
 
-## Ongoing Flagship Collaborations { #ongoing-flagship-collaborations }
+## Colaborações Estratégicas em andamento { #ongoing-flagship-collaborations }
 
 ### Equal Air Collaborative { #equal-air-collaborative }
 
-In collaboration with the Forum's [Global Future Council on Clean Air](https://initiatives.weforum.org/global-future-council-on-clean-air/home), The Equal Air Collaborative offers a pivotal moment for intergenerational partnerships to build healthier, more inclusive societies. By mobilizing more than 100 Hubs worldwide, we are building momentum in a movement to put young people at the heart of action for clean air.
+Em colaboração com o [Global Future Council on Clean Air](https://initiatives.weforum.org/global-future-council-on-clean-air/home) do Fórum, a Equal Air Collaborative é um momento decisivo para parcerias intergeracionais que constroem sociedades mais saudáveis e inclusivas. Mobilizando mais de 100 Hubs no mundo todo, estamos fortalecendo um movimento que coloca os jovens no centro da ação por um ar limpo.
 
 **Core Collaborators**
 
-- [Alejandro René Daly Rivero](https://my.weforum.org/network/people/0010X00004Ibl1OQAR/alejandro-rene-daly-rivero) (Bogotá Hub)
-- [Enkhuun Byambadorj](https://my.weforum.org/network/people/0016800000UI66AAAT/enkhuun-byambadorj) (Ulaanbaatar Hub)
-- [Pranidhi Sawhney](https://my.weforum.org/network/people/00168000002XlPMAA0/pranidhi-sawhney) (Delhi Hub)
+- [Alejandro René Daly Rivero](https://my.weforum.org/network/people/0010X00004Ibl1OQAR/alejandro-rene-daly-rivero) (Bogotá Hub)
+- [Enkhuun Byambadorj](https://my.weforum.org/network/people/0016800000UI66AAAT/enkhuun-byambadorj) (Ulaanbaatar Hub)
+- [Pranidhi Sawhney](https://my.weforum.org/network/people/00168000002XlPMAA0/pranidhi-sawhney) (Delhi Hub)
 
-See the Equal Air Collaborative [website](https://www.globalshapers.org/equalaircollaborative) for more information.
+Veja o [site](https://www.globalshapers.org/equalaircollaborative) da Equal Air Collaborative para mais informações.
 
 ### Longevity Economy Taskforce { #longevity-economy-taskforce }
 
-The partnership with the [Longevity Economy Initiative](https://initiatives.weforum.org/financial-resilience-for-every-generation/about) places young people at the centre of action to address the compound challenge that increased longevity has on social and economy systems. With an integrated curriculum and knowledge exchanges going both ways – from Shapers to senior experts, and from senior experts to Shapers – we are creating space for intergenerational dialogue and knowledge to disseminate at the local level, globally.
+A parceria com a [Longevity Economy Initiative](https://initiatives.weforum.org/financial-resilience-for-every-generation/about) coloca os jovens no centro da ação para enfrentar o desafio composto que o aumento da longevidade impõe aos sistemas sociais e econômicos. Com um currículo integrado e trocas de conhecimento nos dois sentidos, dos Shapers para especialistas seniores e dos especialistas seniores para os Shapers, estamos criando espaço para que o diálogo intergeracional e o conhecimento se espalhem no nível local, no mundo todo.
 
 **Core Collaborators**
 
-- [Adam Skali](https://my.weforum.org/network/people/001TG000005SiwBYAS/adam-skali) (Madrid Hub)
-- [Aishwarya Srinivasan](https://my.weforum.org/network/people/001TG000002f5QnYAI/aishwarya-srinivasan) (Hyderabad Hub)
-- [Clementina Colombo](https://my.weforum.org/network/people/0010X00004rrNNBQA2/clementina-colombo) (Buenos Aires Hub)
-- [David Ebube Nwachukwu](https://my.weforum.org/network/people/0016800000CIV80AAH/david-ebube-nwachukwu) (Abuja Hub)
-- [Rafaela Valencia-Dongo](https://my.weforum.org/network/people/0016800000UIVp3AAH/rafaela-valencia-dongo-q) (Madrid Hub)
+- [Adam Skali](https://my.weforum.org/network/people/001TG000005SiwBYAS/adam-skali) (Madrid Hub)
+- [Aishwarya Srinivasan](https://my.weforum.org/network/people/001TG000002f5QnYAI/aishwarya-srinivasan) (Hyderabad Hub)
+- [Clementina Colombo](https://my.weforum.org/network/people/0010X00004rrNNBQA2/clementina-colombo) (Buenos Aires Hub)
+- [David Ebube Nwachukwu](https://my.weforum.org/network/people/0016800000CIV80AAH/david-ebube-nwachukwu) (Abuja Hub)
+- [Rafaela Valencia-Dongo](https://my.weforum.org/network/people/0016800000UIVp3AAH/rafaela-valencia-dongo-q) (Madrid Hub)
 
-See the Longevity Economy Taskforce [website](https://www.globalshapers.org/longevityeconomytaskforce) for more information, and read our latest publication [here](https://reports.weforum.org/docs/WEF_The_Longevity_Economy_Playbook_Designing_the_Future_for_an_Ageing_World_2026.pdf)!
+Veja o [site](https://www.globalshapers.org/longevityeconomytaskforce) da Longevity Economy Taskforce para mais informações e leia a nossa publicação mais recente [aqui](https://reports.weforum.org/docs/WEF_The_Longevity_Economy_Playbook_Designing_the_Future_for_an_Ageing_World_2026.pdf)!
 
 ### Future26 { #future26 }
 
-Our work with the [Global Foresight Network](https://initiatives.weforum.org/global-foresight-network/home) seeks to empower emerging leaders by equipping them with skills in foresight methodology. This allows young leaders to explore, develop and advance visions, decision-making, and long-term strategies that prioritize the interests of both present and future generations.
+O nosso trabalho com a [Global Foresight Network](https://initiatives.weforum.org/global-foresight-network/home) busca fortalecer lideranças emergentes, capacitando-as em metodologias de prospecção de futuros (*foresight*). Isso permite que jovens líderes explorem, desenvolvam e façam avançar visões, decisões e estratégias de longo prazo que priorizem os interesses das gerações presentes e futuras.
 
 **Core Collaborators**
 
-- [Cici Wang](https://my.weforum.org/network/people/0010X00004uKT1eQAG/wang-xinxi) (Beijing Hub) - Energy
-- [Vikram Jotwani](https://my.weforum.org/network/people/001b000003XJ8MzAAL/vikram-jotwani) (Bucharest Hub) - Financial Services
-- [Adriana Viola Miranda](https://my.weforum.org/network/people/001TG000004SIZHYA4/adriana-viola-miranda) (Bandung Hub) - Health
-- [Carol YuJing Jin](https://my.weforum.org/network/people/0016800000MPPISAA5/carol-yujing-jin) (Shanghai I Hub) - Manufacturing
-- [Edwin Lai](https://my.weforum.org/network/people/0016800000UHoMZAA1/edwin-lai) (Sydney Hub) - Built Environment
-- [Valentina Vellinho Nardin](https://my.weforum.org/network/people/0016800000MP8ViAAL/valentina-vellinho-nardin) (Porto Hub) - Technology
-- [Carter Cheng](https://my.weforum.org/network/people/0016800000DGnwXAAT/carter-cheng) (London II Hub) - Engagement
-- [Alejandro Morales](https://my.weforum.org/network/people/0010X00004m2svvQAA/alejandro-perez-morales) (Santiago Hub) - Impact
+- [Cici Wang](https://my.weforum.org/network/people/0010X00004uKT1eQAG/wang-xinxi) (Beijing Hub) - Energia
+- [Vikram Jotwani](https://my.weforum.org/network/people/001b000003XJ8MzAAL/vikram-jotwani) (Bucharest Hub) - Serviços Financeiros
+- [Adriana Viola Miranda](https://my.weforum.org/network/people/001TG000004SIZHYA4/adriana-viola-miranda) (Bandung Hub) - Saúde
+- [Carol YuJing Jin](https://my.weforum.org/network/people/0016800000MPPISAA5/carol-yujing-jin) (Shanghai I Hub) - Manufatura
+- [Edwin Lai](https://my.weforum.org/network/people/0016800000UHoMZAA1/edwin-lai) (Sydney Hub) - Ambiente Construído
+- [Valentina Vellinho Nardin](https://my.weforum.org/network/people/0016800000MP8ViAAL/valentina-vellinho-nardin) (Porto Hub) - Tecnologia
+- [Carter Cheng](https://my.weforum.org/network/people/0016800000DGnwXAAT/carter-cheng) (London II Hub) - Engajamento
+- [Alejandro Morales](https://my.weforum.org/network/people/0010X00004m2svvQAA/alejandro-perez-morales) (Santiago Hub) - Impacto
 
-See the Intergenerational Foresight Programme [website](https://initiatives.weforum.org/global-foresight-network/intergenerationalforesight) for more information, and read our latest publication [here](https://www.weforum.org/publications/intergenerational-foresight-an-approach-for-long-term-responsibility-in-governance)!
+Veja o [site](https://initiatives.weforum.org/global-foresight-network/intergenerationalforesight) do Intergenerational Foresight Programme para mais informações e leia a nossa publicação mais recente [aqui](https://www.weforum.org/publications/intergenerational-foresight-an-approach-for-long-term-responsibility-in-governance)!
 
 ### Shapers for Plastic Action { #shapers-for-plastic-action }
 
-In partnership with the [Global Plastic Action Partnership](https://www.globalplasticaction.org/home), we are working to place young people firmly at the centre of the plastics transition. By championing the local solutions of young leaders and supporting the design and implementation of new interventions we are mobilizing the next generation of changemakers while addressing plastic pollution across its full lifecycle.
+Em parceria com a [Global Plastic Action Partnership](https://www.globalplasticaction.org/home), estamos trabalhando para colocar os jovens no centro da transição dos plásticos. Ao valorizar as soluções locais de jovens líderes e apoiar o desenho e a implementação de novas intervenções, estamos mobilizando a próxima geração de agentes de mudança e, ao mesmo tempo, enfrentando a poluição plástica em todo o seu ciclo de vida.
 
 **Core Collaborators**
 
-- [Dana Shukirbayeva](https://my.weforum.org/network/people/001TG000003EvvyYAC/dana-shukirbayeva) (Astana Hub)
-- [Kiara Winona Sweeney](https://my.weforum.org/network/people/001TG00000119aHYAQ/kiara-winona-sweeney) (Munich Hub)
+- [Dana Shukirbayeva](https://my.weforum.org/network/people/001TG000003EvvyYAC/dana-shukirbayeva) (Astana Hub)
+- [Kiara Winona Sweeney](https://my.weforum.org/network/people/001TG00000119aHYAQ/kiara-winona-sweeney) (Munich Hub)
 
-See the Shapers for Plastic Action [website](https://www.globalshapers.org/shapersforplasticaction) and read our latest publication [here](https://reports.weforum.org/docs/WEF_Shapers_for_Plastic_Action_2026.pdf).
+Veja o [site](https://www.globalshapers.org/shapersforplasticaction) da Shapers for Plastic Action e leia a nossa publicação mais recente [aqui](https://reports.weforum.org/docs/WEF_Shapers_for_Plastic_Action_2026.pdf).
 
 ### Youth and Social Entrepreneurship { #youth-and-social-entrepreneurship }
 
-Global Shapers are working together with the Schwab Foundation for Social Entrepreneurship to advance the meaningful recognition of young social innovators in decision-making spaces. Part of the Youth and Social Innovation Initiative, this work seeks to capturing the experiences of visibility, access, influence, barriers and meaningful recognition of young people in this space. It will culminate in a toolkit designed for young change-makers worldwide.
+Os Global Shapers estão trabalhando com a Schwab Foundation for Social Entrepreneurship para promover o reconhecimento efetivo de jovens inovadores sociais nos espaços de tomada de decisão. Parte da Youth and Social Innovation Initiative, esse trabalho busca registrar as experiências de visibilidade, acesso, influência, barreiras e reconhecimento efetivo dos jovens nesse campo. O resultado será um kit de ferramentas pensado para jovens agentes de mudança do mundo todo.
 
 **Core Collaborators**
 
 - [Priyanka Jaisinghani](https://my.weforum.org/network/people/0010X00004Z34eyQAB/priyanka-jaisinghani) (New York Hub)
 - [Rocío Cámara Farré](https://my.weforum.org/network/people/00168000003aVDGAA2/rocio-camara-farre) (Bilbao Hub)
 
-See our Intergenerational Social Innovation Exchange [website](https://www.globalshapers.org/socialinnovationexchange), and read more about the Schwab Foundation [here](https://www.schwabfound.org/home).
+Veja o [site](https://www.globalshapers.org/socialinnovationexchange) do Intergenerational Social Innovation Exchange e saiba mais sobre a Schwab Foundation [aqui](https://www.schwabfound.org/home).
 
-## Communicating Your Role { #communicating-your-role }
+## Como comunicar o seu papel { #communicating-your-role }
 
-When sharing your engagement with a Flagship Collaboration in your networks, you must clearly indicate that you are working on the relevant Flagship Collaboration **in your capacity as a Global Shaper of your Hub**. This means that you are affiliated with the World Economic Forum specifically through your membership in the Global Shapers Community. This is the case both for Contributors and Core Collaborators.
+Ao divulgar a sua participação em uma Colaboração Estratégica nas suas redes, você deve deixar claro que está trabalhando na Colaboração Estratégica em questão **na condição de Global Shaper do seu Hub**. Ou seja, a sua ligação com o Fórum Econômico Mundial se dá especificamente por meio da sua participação na Global Shapers Community. Isso vale tanto para Contributors quanto para Core Collaborators.
 
-**It is not allowed to describe your engagement as an employment by the World Economic Forum, nor a direct collaboration between yourself as a professional and the World Economic Forum.** Social media profiles (for example LinkedIn) should list any involvement in the Global Shapers Community or Flagship Collaborations as volunteering activities, not as employment.
+**Não é permitido descrever a sua participação como um emprego no Fórum Econômico Mundial, nem como uma colaboração direta entre você, como profissional, e o Fórum Econômico Mundial.** Nos perfis de redes sociais (por exemplo, o LinkedIn), qualquer envolvimento com a Global Shapers Community ou com Colaborações Estratégicas deve aparecer como trabalho voluntário, e não como emprego.
 
-For example:
+Por exemplo:
 
-*“I am contributing to the Global Shapers Taskforce for Advanced Manufacturing within the World Economic Forum’s SmartStart initiative in my capacity as a Global Shaper with the Geneva Hub.”*
+*"Estou contribuindo para a Global Shapers Taskforce for Advanced Manufacturing, na iniciativa SmartStart do Fórum Econômico Mundial, na condição de Global Shaper do Geneva Hub."*
 
-*"I have been selected as a Core Collaborator within the Global Shapers Taskforce for Advanced Manufacturing within the World Economic Forum's SmartStart initiative, in my capacity as a Global Shaper with the Geneva Hub"*
+*"Fui selecionado como Core Collaborator da Global Shapers Taskforce for Advanced Manufacturing, na iniciativa SmartStart do Fórum Econômico Mundial, na condição de Global Shaper do Geneva Hub."*
 
-The activities you lead as a part of a Flagship Collaboration is done in your capacity as a Global Shaper within your Hub. It is never done on behalf of the World Economic Forum. This means that your Hub holds final responsibility for making decisions and taking accountability for the activations you run. You may use your Hub logo, but not World Economic Forum marketing material.
+As atividades que você lidera como parte de uma Colaboração Estratégica são realizadas na sua condição de Global Shaper do seu Hub, e nunca em nome do Fórum Econômico Mundial. Isso significa que o seu Hub tem a responsabilidade final pelas decisões e pelas ações que vocês realizam. Você pode usar o logotipo do seu Hub, mas não materiais de marketing do Fórum Econômico Mundial.
 
-## Termination { #termination }
+## Encerramento { #termination }
 
-In situations where Contributors or Core Collaborators are unable to fulfill their function they may step down by writing to the Forum staff member responsible for the Flagship Collaboration and their relevant Community Manager. The Head of the Global Shapers Community reserves the right to cancel a Global Shaper’s mandate at any time in cases where they are no longer able to meet the tasks of the role or has for any reason compromised trust within the community.
+Se Contributors ou Core Collaborators não puderem cumprir a sua função, podem deixá-la escrevendo para o membro da equipe do Fórum responsável pela Colaboração Estratégica e para o seu Community Manager. O Head of the Global Shapers Community se reserva o direito de cancelar o mandato de um Global Shaper a qualquer momento, caso ele não consiga mais cumprir as tarefas da função ou tenha, por qualquer motivo, comprometido a confiança dentro da comunidade.
 
-If a Global Shaper loses their Hub or alumni membership during their tenure, their affiliation with the relevant Flagship Collaboration will be automatically terminated. Membership of a Flagship Collaboration is conditional on being an active member of a Hub or of the Global Shapers alumni community.
+Se um Global Shaper perder a condição de membro do Hub ou de alumni durante o mandato, o seu vínculo com a Colaboração Estratégica será encerrado automaticamente. A participação em uma Colaboração Estratégica depende de ser membro ativo de um Hub ou da comunidade de alumni dos Global Shapers.
 
-**For further information or inquiries related to Flagship Collaborations, please contact [Tobias Lindström Battle](https://my.weforum.org/network/people/001TG000007ImjnYAC/tobias-lindstrom-battle).**
+**Para mais informações ou dúvidas sobre as Colaborações Estratégicas, entre em contato com [Tobias Lindström Battle](https://my.weforum.org/network/people/001TG000007ImjnYAC/tobias-lindstrom-battle).**
 
-[Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
+[Voltar à página inicial](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }

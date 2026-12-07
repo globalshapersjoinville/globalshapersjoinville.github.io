@@ -1,167 +1,164 @@
 ---
-title: Communication and Branding
+title: Comunicação e Marca
 source_url: https://new.express.adobe.com/webpage/uiSfUK2RXmIPj
 source_id: uiSfUK2RXmIPj
 scraped_at: '2026-12-07'
-description: 'Last updated: June 2026'
+description: 'Última atualização: junho de 2026'
+translated: true
 translation_of_hash: 2758c1d01c391e5a
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/69044b2e-be67-44c1-972c-e18e42259173.jpg){ .gsc-hero-bg }
 
-# Communication and Branding
+# Comunicação e Marca
 
-<p class="gsc-hero-subtitle">Last updated: June 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: junho de 2026</p>
 
 </div>
 
-The Global Shapers Communications Strategy aims to amplify the voices, impact and expertise of our community. Ultimately, our goal is to empower every Global Shaper to become a credible and influential voice—effectively shaping youth outcomes and enriching global conversations through their local experiences, professional expertise and lived realities.
+A estratégia de comunicação dos Global Shapers busca amplificar as vozes, o impacto e o conhecimento da nossa comunidade. Em última análise, o nosso objetivo é dar a cada Global Shaper condições de se tornar uma voz confiável e influente, contribuindo efetivamente para o futuro dos jovens e enriquecendo as conversas globais com as suas experiências locais, o seu conhecimento profissional e as suas vivências.
 
-Our communications efforts four key priorities:
+Os nossos esforços de comunicação têm quatro prioridades principais:
 
-- **Amplify Youth Priorities:** Share insights, trends and perspectives through the **[Youth Pulse report](https://www.weforum.org/publications/youth-pulse-2026/)**, **[Generation Now newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7343574834896891905)**, and the **[Monthly Show](https://www.youtube.com/watch?v=3nuymdlTZsw&list=PLpFpu9eUzbJw7qZF0Un0dngMNysGXc8Lm)**.
-- **Elevate Hub Impact:** Showcase impactful projects, initiatives and partnerships through compelling stories published in the Annual Report, social media or the community newsletter, demonstrating how Hubs are driving change in their communities.
-- **Celebrate Shaper Achievements:** Highlight awards, recognitions, speaking engagements, publications and other accomplishments that position Shapers as emerging leaders and experts.
-- **Build Thought Leadership:** Equip and encourage Shapers to contribute to public discourse through articles, interviews, social media, events and other platforms that connect local experiences to global challenges and opportunities.
+- **Amplificar as prioridades dos jovens:** Compartilhar análises, tendências e perspectivas por meio do **[relatório Youth Pulse](https://www.weforum.org/publications/youth-pulse-2026/)**, da **[newsletter Generation Now](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7343574834896891905)** e do **[Monthly Show](https://www.youtube.com/watch?v=3nuymdlTZsw&list=PLpFpu9eUzbJw7qZF0Un0dngMNysGXc8Lm)**.
+- **Dar destaque ao impacto dos Hubs:** Mostrar projetos, iniciativas e parcerias de impacto por meio de histórias marcantes publicadas no Relatório Anual, nas redes sociais ou na newsletter da comunidade, mostrando como os Hubs estão gerando mudanças nas suas comunidades.
+- **Celebrar as conquistas dos Shapers:** Destacar prêmios, reconhecimentos, palestras, publicações e outras conquistas que posicionam os Shapers como líderes e especialistas emergentes.
+- **Construir liderança de pensamento:** Preparar e incentivar os Shapers a contribuir para o debate público por meio de artigos, entrevistas, redes sociais, eventos e outras plataformas que conectem as experiências locais aos desafios e oportunidades globais.
 
-In this guide, you will find detailed information on how to align your Hub's communication strategy with the official community strategy of the community:
+Neste guia, você encontra informações detalhadas sobre como alinhar a estratégia de comunicação do seu Hub à estratégia oficial da comunidade:
 
 <div class="gsc-toc" markdown>
 
-- [Branding](#branding)
-- [Impact Stories](#impact-stories)
-- [Social Media](#social-media)
-- [Thought Leadership](#thought-leadership)
-- [Write for the World Economic Forum](#write-for-the-world-economic-forum)
-- [Contribute to Generation Now](#contribute-to-generation-now)
-- [Building Your Profile](#building-your-profile)
-- [Collaborative Inbox](#collaborative-inbox)
+- [Marca](#branding)
+- [Histórias de impacto](#impact-stories)
+- [Redes sociais](#social-media)
+- [Liderança de pensamento](#thought-leadership)
+- [Escreva para o Fórum Econômico Mundial](#write-for-the-world-economic-forum)
+- [Contribua para a Generation Now](#contribute-to-generation-now)
+- [Construa o seu perfil](#building-your-profile)
+- [Caixa de entrada colaborativa](#collaborative-inbox)
 
 </div>
 
-## Branding { #branding }
+## Marca { #branding }
 
-### Colours { #colours }
+### Cores { #colours }
 
-Colour plays a vital role in establishing the identity of the Global Shapers Community across platforms and should be used consistently. Below are the core colours in our palette:
+A cor tem um papel fundamental na identidade da Global Shapers Community em todas as plataformas e deve ser usada de forma consistente. Estas são as cores principais da nossa paleta:
 
-- Dark Blue: #0038A8
-- Clear Blue: #7AB1E8
-- Black: #000000
-- White: #FFFFFF
-- Grey: #A6A6A9
+- Azul-escuro: #0038A8
+- Azul-claro: #7AB1E8
+- Preto: #000000
+- Branco: #FFFFFF
+- Cinza: #A6A6A9
 
-### Logos { #logos }
+### Logotipos { #logos }
 
-**Hub Logo:** Every Hub has its own unique logo, provided when the Hub opens. Should you not find it, please **do not try to recreate one yourself**, and contact your Community Manager to request a new one from our designer. You are responsible for saving the logo in your Hub's team folder and maintaining it in your institutional memory for easy access. Using your Hub logo on both online and printed materials enhances your **Hub's visibility.** Establish clear standards for how others may use the logo to maintain its integrity. For example:
+**Logotipo do Hub:** Cada Hub tem o seu próprio logotipo, fornecido quando o Hub é aberto. Se você não o encontrar, **não tente recriá-lo por conta própria**: entre em contato com o seu Community Manager para pedir um novo ao nosso designer. Vocês são responsáveis por guardar o logotipo na pasta da equipe do Hub e mantê-lo na memória institucional para fácil acesso. Usar o logotipo do Hub em materiais online e impressos aumenta a **visibilidade do Hub.** Defina regras claras sobre como outras pessoas podem usar o logotipo, para preservar a sua integridade. Por exemplo:
 
-- Use your Hub’s logo for all communications and materials related to any activity, project, or event.
-- Do not let institutions, companies, or individual Shapers use your Hub’s logo without permission.
-- Do not alter the logo’s design or color.
-- Ensure your correct Hub logo is listed among project/event contributors on dedicated pages/websites. Do not let your partners omit your Hub logo when listing contributors, regardless of the size of your Hub's role.
+- Use o logotipo do seu Hub em todas as comunicações e materiais relacionados a qualquer atividade, projeto ou evento.
+- Não permita que instituições, empresas ou Shapers individualmente usem o logotipo do seu Hub sem autorização.
+- Não altere o desenho nem a cor do logotipo.
+- Garanta que o logotipo correto do seu Hub apareça entre os participantes do projeto/evento nas páginas ou sites dedicados. Não deixe que os seus parceiros omitam o logotipo do seu Hub ao listar os participantes, qualquer que seja o tamanho do papel do Hub.
 
-**Global Shapers Community Logo:** Hubs can request to use the Global Shapers Community logo only when collaborating with HQ. For any questions, contact your Community Manager. If granted permission to use the Global Shapers logo, do not alter its design or color. Remember, your views are your own and may not represent the entire community. Unauthorized use of the logo could jeopardize your Hub’s participation in the network.
+**Logotipo da Global Shapers Community:** Os Hubs só podem pedir para usar o logotipo da Global Shapers Community quando estiverem colaborando com a sede. Em caso de dúvidas, entre em contato com o seu Community Manager. Se receber autorização para usar o logotipo dos Global Shapers, não altere o seu desenho nem a sua cor. Lembre-se: as suas opiniões são suas e podem não representar toda a comunidade. O uso não autorizado do logotipo pode colocar em risco a participação do seu Hub na rede.
 
-**World Economic Forum Logo:** The World Economic Forum's logo cannot be used by Hubs. The World Economic Forum’s name and logo are reserved for its own activities, initiatives, and meetings. Hubs **are not allowed** to use the Forum’s logo in promotional materials, as doing so could also jeopardize your Hub's participation in the network.
+**Logotipo do Fórum Econômico Mundial:** Os Hubs não podem usar o logotipo do Fórum Econômico Mundial. O nome e o logotipo do Fórum Econômico Mundial são reservados para as suas próprias atividades, iniciativas e reuniões. Os Hubs **não podem** usar o logotipo do Fórum em materiais de divulgação, pois isso também pode colocar em risco a participação do seu Hub na rede.
 
-**Partner Logos:** Acknowledge your partners at all official events, as they are key to our community's impact.
+**Logotipos de parceiros:** Dê crédito aos seus parceiros em todos os eventos oficiais, pois eles são fundamentais para o impacto da nossa comunidade.
 
-### Hub Websites and Domain Names { #hub-websites-and-domain-names }
+### Sites e domínios dos Hubs { #hub-websites-and-domain-names }
 
-No individual Hub can represent the Global Shapers Community or represent it in any specific region or country. When creating websites or Hub-specific email addresses, ensure you represent only your Hub.
+Nenhum Hub pode representar a Global Shapers Community nem representá-la em uma região ou país específico. Ao criar sites ou endereços de e-mail do Hub, garanta que vocês representem apenas o seu Hub.
 
-**Do**: www.globalshapersbangkok.org / globalshapersmanila.org
+**Faça**: www.globalshapersbangkok.org / globalshapersmanila.org
 
-**Don't**: globalshapers.org.ma / globalshapers.es
+**Não faça**: globalshapers.org.ma / globalshapers.es
 
-### Referencing your Hub { #referencing-your-hub }
+### Como se referir ao seu Hub { #referencing-your-hub }
 
-**Do:** Calgary Hub **is part of the Global Shapers Community. The Global Shapers Community is an initiative of the [World Economic Forum](http://weforum.org).**  
-**Don't:** Calgary Hub is an initiative of the [World Economic Forum.](http://weforum.org)
+**Faça:** O Calgary Hub **faz parte da Global Shapers Community. A Global Shapers Community é uma iniciativa do [Fórum Econômico Mundial](http://weforum.org).**  
+**Não faça:** O Calgary Hub é uma iniciativa do [Fórum Econômico Mundial.](http://weforum.org)
 
-### Referencing Your Membership { #referencing-your-membership }
+### Como se referir à sua participação { #referencing-your-membership }
 
-When sharing your engagement with the Global Shapers Community in your networks, for example on LinkedIn, be sure to indicate clearly indicate that you are affiliated with the Global Shapers Community as a member of your Hub, not as an employee. For example:
+Ao divulgar a sua participação na Global Shapers Community nas suas redes, por exemplo no LinkedIn, deixe claro que você está ligado à Global Shapers Community como membro do seu Hub, e não como funcionário. Por exemplo:
 
-*"John Smith, member of the Global Shapers Atlanta Hub at Global Shapers Community."*
+*"Fulano de Tal, membro do Global Shapers Atlanta Hub na Global Shapers Community."*
 { .gsc-center }
 
-Claiming to work at the World Economic Forum because you are part of a Hub is not accurate and may require amendment by your Curator or Community Manager.
+Afirmar que trabalha no Fórum Econômico Mundial por fazer parte de um Hub não é correto e pode exigir correção por parte do seu Curator ou Community Manager.
 
-Ensure your personal social media profiles prominently display your Hub name and the Global Shapers Community to enhance the visibility and strength of the Global Shapers brand. Be proud to show the world that you are part of the Shapers Community!
+Deixe o nome do seu Hub e a Global Shapers Community em destaque nos seus perfis pessoais nas redes sociais, para aumentar a visibilidade e a força da marca Global Shapers. Tenha orgulho de mostrar ao mundo que você faz parte da comunidade dos Shapers!
 
-### Referencing the Community { #referencing-the-community }
+### Como se referir à comunidade { #referencing-the-community }
 
-Direct people to our [website](https://www.globalshapers.org/) and link to our [community videos](https://www.youtube.com/@GlobalShapers). Here’s some language that you can use:
+Direcione as pessoas para o nosso [site](https://www.globalshapers.org/) e inclua links para os nossos [vídeos da comunidade](https://www.youtube.com/@GlobalShapers). Veja um texto que você pode usar:
 
-> Founded by the World Economic Forum, the Global Shapers Community is a network of over 10,000 young changemakers under the age of 30, working together to address global challenges through local solutions.
+> Fundada pelo Fórum Econômico Mundial, a Global Shapers Community é uma rede de mais de 10.000 jovens agentes de mudança com menos de 30 anos, que trabalham juntos para enfrentar desafios globais por meio de soluções locais.
 
-### Communication on Behalf of Hubs or the Global Shapers Community { #communication-on-behalf-of-hubs-or-the-global-shapers-community }
+### Comunicação em nome dos Hubs ou da Global Shapers Community { #communication-on-behalf-of-hubs-or-the-global-shapers-community }
 
-Every member should adhere to the principle that the Global Shapers Community is impartial, independent and not tied to any political, ideological or partisan interests. Hubs must remain impartial and independent and therefore cannot be formed on any political, cultural, racial, religious or thematic/topical basis. **As such, Global Shapers should not issue any statements or messages on behalf of the Global Shapers Community or any of its affiliated Hubs.**
+Todo membro deve seguir o princípio de que a Global Shapers Community é imparcial, independente e não está ligada a nenhum interesse político, ideológico ou partidário. Os Hubs devem permanecer imparciais e independentes e, por isso, não podem ser formados com base em critérios políticos, culturais, raciais, religiosos ou temáticos. **Assim, os Global Shapers não devem emitir declarações ou mensagens em nome da Global Shapers Community nem de nenhum dos seus Hubs.**
 
-## Impact Stories { #impact-stories }
+## Histórias de impacto { #impact-stories }
 
-As Global Shapers, it is not enough to simply do good work—we also want you to tell the story of your impact. Sharing your work helps strengthen its credibility, inspire others, and gives us an opportunity to celebrate your achievements.
+Como Global Shapers, não basta fazer um bom trabalho: queremos também que você conte a história do seu impacto. Compartilhar o seu trabalho ajuda a fortalecer a sua credibilidade, inspira outras pessoas e nos dá a oportunidade de celebrar as suas conquistas.
 
-**When writing an impact story, aim to answer the following questions:**
+**Ao escrever uma história de impacto, procure responder às seguintes perguntas:**
 
-- What challenge were you addressing, and how was it affecting your community or city?
-- How did you respond? What activities, initiatives, or interventions did you implement?
-- What changed as a result? Include measurable outcomes, impact metrics, policy changes, or other tangible results whenever possible.
+- Que desafio vocês estavam enfrentando e como ele afetava a sua comunidade ou cidade?
+- Como vocês responderam? Quais atividades, iniciativas ou intervenções vocês realizaram?
+- O que mudou como resultado? Sempre que possível, inclua resultados mensuráveis, métricas de impacto, mudanças de políticas ou outros resultados concretos.
 
-To bring your story to life, accompany it with supporting materials such as photos, videos, testimonials, or quotes from participants, beneficiaries, partners, or other stakeholders involved. Your impact story could be in the form of a [written article](https://www.weforum.org/stories/2026/04/peer-led-reskilling-helping-bridge-the-skills-gap-in-east-africa/), [a video](https://www.instagram.com/p/DW5QRwJDi2V/), or a [social media post](https://www.instagram.com/p/DS8S3FfkfDu/?img_index=4).
+Para dar vida à sua história, inclua materiais de apoio, como fotos, vídeos, depoimentos ou citações de participantes, beneficiários, parceiros ou outras partes envolvidas. A sua história de impacto pode ser um [artigo escrito](https://www.weforum.org/stories/2026/04/peer-led-reskilling-helping-bridge-the-skills-gap-in-east-africa/), [um vídeo](https://www.instagram.com/p/DW5QRwJDi2V/) ou um [post nas redes sociais](https://www.instagram.com/p/DS8S3FfkfDu/?img_index=4).
 
-Please share as many impact stories and visuals via the [Highlights Tracker](newsletter/2026-05.md) and drop your photos and videos in our **[common library](https://drive.google.com/drive/folders/1FaTPA57cxcMFsgglHdz2uu53MIGhjHON?usp=sharing)**.
+Compartilhe o máximo de histórias de impacto e imagens pelo [Highlights Tracker](newsletter/2026-05.md) e coloque as suas fotos e vídeos na nossa **[biblioteca compartilhada](https://drive.google.com/drive/folders/1FaTPA57cxcMFsgglHdz2uu53MIGhjHON?usp=sharing)**.
 
-[Highlights Survey](https://wefglobal.eu.qualtrics.com/jfe/form/SV_4OeBYJVr5ZdQ0Ki){ .md-button }
+[Formulário de destaques](https://wefglobal.eu.qualtrics.com/jfe/form/SV_4OeBYJVr5ZdQ0Ki){ .md-button }
 { .gsc-center }
 
-## Social Media { #social-media }
+## Redes sociais { #social-media }
 
-The Global Shapers HQ uses **social media as a powerful vehicle** to **amplify impact** and **elevate the voices** of our members and community through:
+A sede dos Global Shapers usa as **redes sociais como um veículo poderoso** para **amplificar o impacto** e **dar destaque às vozes** dos nossos membros e da comunidade, por meio de:
 
-- Showcasing collective achievements of Hubs and their communities.
-- Highlighting Shapers' contributions to Forum meetings and other high-level events.
-- Promoting our community culture.
-- Fostering dialogue on critical issues.
+- Divulgação das conquistas coletivas dos Hubs e das suas comunidades.
+- Destaque às contribuições dos Shapers nas reuniões do Fórum e em outros eventos de alto nível.
+- Promoção da cultura da nossa comunidade.
+- Estímulo ao diálogo sobre questões críticas.
 
-Always remember to tag us on social media so we can reshare your Hub's great work.
+Lembre-se sempre de nos marcar nas redes sociais, para que possamos compartilhar o ótimo trabalho do seu Hub.
 
 - [LinkedIn](https://www.linkedin.com/company/global-shapers-community/)
 - [Instagram](https://www.instagram.com/globalshaperscommunity/)
 - [Facebook](https://www.facebook.com/GlobalShapers/)
 - [YouTube](https://www.youtube.com/user/GlobalShapersCommuni)
 
-Use hashtags to maximize visibility. Here are some we love: #GlobalShapers #ShapersImpact
+Use hashtags para ganhar visibilidade. Algumas de que gostamos: #GlobalShapers #ShapersImpact
 
-### Best practices { #best-practices }
+### Boas práticas { #best-practices }
 
-**Do:**
+**Faça:**
 
-- Use catchy visuals like photos and videos to accompany every post
-- Celebrate your Hub's and members' achievements
-- Connect your posts to wider global conversations
-- Explore what other Hubs are doing, and if possible, collaborate
-- Maintain active Instagram and LinkedIn accounts
-- Uphold the impartial and independent position of this community across all content
+- Use imagens atraentes, como fotos e vídeos, em todos os posts
+- Celebre as conquistas do seu Hub e dos seus membros
+- Conecte os seus posts a conversas globais mais amplas
+- Veja o que outros Hubs estão fazendo e, se possível, colabore
+- Mantenha contas ativas no Instagram e no LinkedIn
+- Preserve a posição imparcial e independente desta comunidade em todo o conteúdo
 
-**Don't:**
+**Não faça:**
 
-- Overbrand your visuals, this prevents us from being able to reshare
-- Ignore sensitive topics; show empathy
-- Post without considering if it adds value
-- Share unverified information that can affect your Hub's credibility
+- Exagerar na marca nas suas imagens, pois isso nos impede de compartilhá-las
+- Ignorar temas sensíveis; demonstre empatia
+- Publicar sem pensar se o conteúdo agrega valor
+- Compartilhar informações não verificadas que possam afetar a credibilidade do seu Hub
 
-Social media should be engaging, timely, and thoughtful. Ask yourself: Would you engage with this content?
+As redes sociais devem ser envolventes, oportunas e cuidadosas. Pergunte-se: você interagiria com esse conteúdo?
 
-### Posts We Love...​​​​​​​ { #posts-we-love }
+### Posts de que gostamos...​​​​​​​ { #posts-we-love }
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/ec34f40b-436d-4ccc-b14f-27b66a3d8bf4.jpg){ loading=lazy width=1127 height=860 }](assets/images/ec34f40b-436d-4ccc-b14f-27b66a3d8bf4.jpg)
@@ -179,57 +176,57 @@ Social media should be engaging, timely, and thoughtful. Ask yourself: Would you
   [![](assets/images/432164ca-52ae-475b-9f8f-df894a68f101.jpg){ loading=lazy width=1130 height=855 }](assets/images/432164ca-52ae-475b-9f8f-df894a68f101.jpg)
 </figure>
 
-> For any questions on social media, communications and branding, please contact your Community Manager.
+> Em caso de dúvidas sobre redes sociais, comunicação e marca, entre em contato com o seu Community Manager.
 
-## Thought Leadership { #thought-leadership }
+## Liderança de pensamento { #thought-leadership }
 
-Global Shapers are uniquely positioned to contribute to local, regional and global conversations. Through your lived experiences, professional expertise and community leadership, you can help shape discussions on the issues that matter most to young people today. We encourage all Shapers to actively build their thought leadership profile and share evidence-based perspectives that advance positive change.
+Os Global Shapers estão em uma posição única para contribuir com conversas locais, regionais e globais. Com as suas vivências, o seu conhecimento profissional e a sua liderança comunitária, você pode ajudar a moldar as discussões sobre os temas que mais importam para os jovens hoje. Incentivamos todos os Shapers a construir ativamente o seu perfil de liderança de pensamento e a compartilhar perspectivas baseadas em evidências que promovam mudanças positivas.
 
-### Write for the World Economic Forum { #write-for-the-world-economic-forum }
+### Escreva para o Fórum Econômico Mundial { #write-for-the-world-economic-forum }
 
-Global Shapers are encouraged to **[contribute articles](https://www.weforum.org/stories/all/write-for-agenda/)** to the World Economic Forum blog, particularly on topics that reflect **[youth perspectives](https://www.weforum.org/stories/?topics=631)**, emerging trends, and solutions from their communities.
+Os Global Shapers são incentivados a **[escrever artigos](https://www.weforum.org/stories/all/write-for-agenda/)** para o blog do Fórum Econômico Mundial, especialmente sobre temas que reflitam as **[perspectivas dos jovens](https://www.weforum.org/stories/?topics=631)**, tendências emergentes e soluções vindas das suas comunidades.
 
-- Focus on issues that matter to young people and where you can provide unique insights
-- Ground your articles in evidence, local examples and practical solutions
-- Connect local challenges and innovations to broader regional or global conversations
-- To ensure equitable opportunities across the community and avoid overwhelming editorial teams, please limit article pitches to **no more than two submissions per year**
+- Foque em questões que importam para os jovens e sobre as quais você possa trazer uma visão única
+- Baseie os seus artigos em evidências, exemplos locais e soluções práticas
+- Conecte os desafios e as inovações locais a conversas regionais ou globais mais amplas
+- Para garantir oportunidades iguais para toda a comunidade e não sobrecarregar as equipes editoriais, limite as propostas de artigos a **no máximo duas por ano**
 
-### Contribute to Generation Now { #contribute-to-generation-now }
+### Contribua para a Generation Now { #contribute-to-generation-now }
 
-**[Generation Now](http://linkedin.com/build-relation/newsletter-follow/?entityUrn=7343574834896891905)**, the Global Shapers LinkedIn Newsletter, is a platform for sharing perspectives, lessons and stories from across the community.
+A **[Generation Now](http://linkedin.com/build-relation/newsletter-follow/?entityUrn=7343574834896891905)**, a newsletter dos Global Shapers no LinkedIn, é um espaço para compartilhar perspectivas, aprendizados e histórias de toda a comunidade.
 
-We welcome contributions that:
+São bem-vindas contribuições que:
 
-- Highlight emerging youth priorities and trends.
-- Provide personal perspectives on intergenerational partnerships.
+- Destaquem prioridades e tendências emergentes entre os jovens.
+- Tragam perspectivas pessoais sobre parcerias intergeracionais.
 
-### Building Your Profile { #building-your-profile }
+### Construa o seu perfil { #building-your-profile }
 
-Shapers are encouraged to keep your Forum Spaces bio and LinkedIn profile up-to-date, so that you can be considered for opportunities based on your thematic expertise. Please be accurate in your descriptions of your achievements. You are also encouraged to publish thought leadership pieces and participate in public speaking opportunities to strengthen your public brand.
+Os Shapers são incentivados a manter atualizados a biografia no Forum Spaces e o perfil no LinkedIn, para que possam ser considerados para oportunidades de acordo com a sua especialidade temática. Seja preciso ao descrever as suas conquistas. Também incentivamos você a publicar artigos de opinião e a aproveitar oportunidades de falar em público para fortalecer a sua marca pessoal.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/7e2d423b-8943-4dfe-aae2-5b531f0236e7.jpg){ loading=lazy width=2560 height=1931 }](assets/images/7e2d423b-8943-4dfe-aae2-5b531f0236e7.jpg)
 </figure>
 
-## Collaborative Inbox { #collaborative-inbox }
+## Caixa de entrada colaborativa { #collaborative-inbox }
 
-When a new Hub opens, HQ sets up an official Google group hosted on Google with the **globalshapers.org** domain. The Collaborative Inbox feature allows members of a Google group (who have a Gmail account and have the right permissions) to manage a shared email inbox. Some of the main features include sending emails using the Hub’s official mailbox, assigning responsibility for a conversation to other group members, mark a conversation as complete, duplicate, or no action needed and search for conversations according to resolution status or assignee. Thanks to [Google Groups](https://support.google.com/a/users/answer/9282667), **all the applications to the Hub from the [website](https://www.globalshapers.org/shapers)** and the **emails sent to this address** are **distributed to all members of the group,** primarily including the H**ub's email address**, and the Hub's curatorship emails (if the previous curatorship transferred the manager rights).
+Quando um novo Hub é aberto, a sede cria um grupo oficial no Google com o domínio **globalshapers.org**. O recurso Collaborative Inbox permite que os membros de um grupo do Google (que tenham conta no Gmail e as permissões certas) gerenciem uma caixa de entrada compartilhada. Entre os principais recursos estão: enviar e-mails pela caixa oficial do Hub, atribuir a responsabilidade por uma conversa a outros membros do grupo, marcar uma conversa como concluída, duplicada ou sem necessidade de ação e buscar conversas por status de resolução ou responsável. Graças ao [Google Groups](https://support.google.com/a/users/answer/9282667), **todas as candidaturas ao Hub feitas pelo [site](https://www.globalshapers.org/shapers)** e os **e-mails enviados para esse endereço** são **distribuídos a todos os membros do grupo,** incluindo principalmente o **endereço de e-mail do Hub** e os e-mails da curadoria do Hub (se a curadoria anterior tiver transferido as permissões de manager).
 
-Normally, the Hub's Curatorship has managerial roles. We trust the Curatorship to use Hubs’ Inboxes responsibly. As managers, each one has the possibility customize the [Google group's settings](https://support.google.com/a/users/answer/9282667) to add new members and change the status of each member (Owner / Manager / Member). Managers can also personalize Group’s settings, including Privacy settings:
+Normalmente, a curadoria do Hub tem os papéis de manager. Confiamos que a curadoria use a caixa de entrada do Hub com responsabilidade. Como managers, cada um pode personalizar as [configurações do grupo do Google](https://support.google.com/a/users/answer/9282667) para adicionar novos membros e mudar o papel de cada um (Owner / Manager / Member). Os managers também podem personalizar as configurações do grupo, incluindo as de privacidade:
 
-- [Getting started with Google Groups](https://support.google.com/a/users/answer/9304805)
-- [Managing group settings and members](https://support.google.com/a/users/topic/9326721) (who can see and join, set auto replies, change languages, etc.)
-- [Moderating conversations and using labels](https://support.google.com/a/users/topic/9327414)
+- [Primeiros passos com o Google Groups](https://support.google.com/a/users/answer/9304805)
+- [Gerenciar configurações e membros do grupo](https://support.google.com/a/users/topic/9326721) (quem pode ver e entrar, respostas automáticas, mudança de idioma etc.)
+- [Moderar conversas e usar marcadores](https://support.google.com/a/users/topic/9327414)
 
 <div class="gsc-video"><iframe src="https://www.youtube-nocookie.com/embed/qQOVjHnKQIs" title="YouTube video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
 
-[Watch on YouTube](https://www.youtube.com/watch?v=qQOVjHnKQIs){ .gsc-video-link }
+[Assistir no YouTube](https://www.youtube.com/watch?v=qQOVjHnKQIs){ .gsc-video-link }
 
-**Transition of the Manager Rights**
+**Transição das permissões de manager**
 
-At the end of each curatorship year (30 June) the outgoing Curatorship team should ensure a proper cleaning and maintenance of the Hub's documents and platforms, including this Google group inbox. This includes handover of all pending messages and important conversations, [removing everyone from the group](https://support.google.com/a/users/answer/9303224#5.2), and [adding the new Curatroship team](https://support.google.com/a/users/answer/9303222#2.2) with the role of [managers](https://support.google.com/a/users/answer/10385278?hl=en&ref_topic=9326449#zippy=%2Cmanager) for them to decide how to manage the inbox during their mandate.
+Ao fim de cada ano de curadoria (30 de junho), a curadoria que está saindo deve garantir a limpeza e a manutenção dos documentos e plataformas do Hub, incluindo essa caixa de entrada do grupo do Google. Isso inclui repassar todas as mensagens pendentes e conversas importantes, [remover todos do grupo](https://support.google.com/a/users/answer/9303224#5.2) e [adicionar a nova curadoria](https://support.google.com/a/users/answer/9303222#2.2) com o papel de [managers](https://support.google.com/a/users/answer/10385278?hl=en&ref_topic=9326449#zippy=%2Cmanager), para que ela decida como gerenciar a caixa de entrada durante o seu mandato.
 
-> Moving forward, the Global Shapers HQ will favor having the Hub's email address (created by Shapers themselves) to be the sole manager of this Google Group to avoid issues related to the transition of manager rights over the years. All the emails sent to this address as well as the website applications to the Hubs would be distributed directly and only to the Hub's email address.
+> Daqui em diante, a sede dos Global Shapers vai preferir que o endereço de e-mail do Hub (criado pelos próprios Shapers) seja o único manager desse grupo do Google, para evitar problemas na transição das permissões de manager ao longo dos anos. Todos os e-mails enviados para esse endereço, assim como as candidaturas feitas pelo site, serão distribuídos direta e exclusivamente para o endereço de e-mail do Hub.
 
-[Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
+[Voltar à página inicial](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }

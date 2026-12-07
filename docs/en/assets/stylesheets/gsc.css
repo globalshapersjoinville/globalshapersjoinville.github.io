@@ -12,7 +12,21 @@
   --md-primary-fg-color--dark: #003366;
   --md-accent-fg-color: var(--gsc-blue-light);
   --md-typeset-a-color: var(--gsc-blue);
+  --gsc-heading: #000;
+  --gsc-link: var(--gsc-blue);
 }
+
+/* ---- Night mode (palette toggle in the header) */
+[data-md-color-scheme="slate"] {
+  --gsc-ink: var(--md-default-fg-color);
+  --gsc-heading: #fff;
+  --gsc-link: #6cb4ff;
+  --md-typeset-a-color: #6cb4ff;
+  --md-accent-fg-color: #9ccbff;
+}
+[data-md-color-scheme="slate"] .md-typeset .md-button { color: var(--gsc-link); border-color: var(--gsc-link); }
+[data-md-color-scheme="slate"] .md-typeset .md-button:hover { color: #fff; }
+[data-md-color-scheme="slate"] .md-typeset img { filter: brightness(0.92); }
 
 .md-typeset {
   font-size: 0.9rem;
@@ -24,7 +38,7 @@
 .md-typeset h3,
 .md-typeset h4 {
   font-weight: 400;
-  color: #000;
+  color: var(--gsc-heading);
   line-height: 1.25;
 }
 
@@ -116,9 +130,21 @@
   color: #fff;
 }
 
-.md-header *,
-.md-tabs__link {
+.md-header__inner > *,
+.md-header .md-header__button,
+.md-header .md-search__icon,
+.md-header .md-search__input {
   color: #fff;
+}
+
+/* Dropdowns that open from the blue header use normal page colours. */
+.md-header .md-select__inner,
+.md-header .md-select__link {
+  color: var(--md-default-fg-color);
+}
+.md-header .md-select__link:hover,
+.md-header .md-select__link:focus {
+  color: var(--md-accent-fg-color);
 }
 
 .md-tabs__link {
@@ -278,3 +304,18 @@
 }
 .gsc-mirror-info strong { color: var(--md-default-fg-color); }
 .gsc-mirror-info a { color: var(--md-typeset-a-color); }
+
+/* ---- Language selector: flag before EN / PT-BR */
+.md-select__link[hreflang]::before {
+  content: "";
+  display: inline-block;
+  width: 1.15em;
+  height: 0.8em;
+  margin-right: 0.45em;
+  vertical-align: -0.05em;
+  background: center / cover no-repeat;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+  border-radius: 1px;
+}
+.md-select__link[hreflang="en"]::before { background-image: url("../images/flags/us.svg"); }
+.md-select__link[hreflang="pt"]::before { background-image: url("../images/flags/br.svg"); }

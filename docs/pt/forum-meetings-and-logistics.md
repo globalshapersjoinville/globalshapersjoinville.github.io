@@ -1,288 +1,285 @@
 ---
-title: Forum Meetings and Logistics
+title: Reuniões do Fórum e Logística
 source_url: https://new.express.adobe.com/webpage/tol8Z6w1mj7uy
 source_id: tol8Z6w1mj7uy
 scraped_at: '2026-12-07'
-description: 'Last updated: June 2026'
+description: 'Última atualização: junho de 2026'
+translated: true
 translation_of_hash: b331a4060e409edc
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/997ada1f-f292-4df9-95a7-91af4909268a.jpg){ .gsc-hero-bg }
 
-# Forum Meetings and Logistics
+# Reuniões do Fórum e Logística
 
-<p class="gsc-hero-subtitle">Last updated: June 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: junho de 2026</p>
 
 </div>
 
-### We believe that progress happens by bringing together young people from all walks of life who have the drive and influence to change their communities for the better. { #we-believe-that-progress-happens-by-bringing-together-young-people-from-all-walks-of-life-who-have-the-drive-and-influence-to-change-their-communities-for-the-better }
+### Acreditamos que o progresso acontece quando reunimos jovens de todas as origens que têm a motivação e a influência para mudar as suas comunidades para melhor. { #we-believe-that-progress-happens-by-bringing-together-young-people-from-all-walks-of-life-who-have-the-drive-and-influence-to-change-their-communities-for-the-better }
 
-Selecting Global Shapers to attend World Economic Forum and Global Shapers meetings helps us to ensure decision-making is more representative of youth and drives inter-generational solution-building to safeguard our future. In this guide, you will find frequently asked questions (FAQs) about the visa application process for entering Switzerland and a few travel tips from Swiss Shapers.
+Selecionar Global Shapers para participar das reuniões do Fórum Econômico Mundial e dos Global Shapers nos ajuda a tornar a tomada de decisão mais representativa dos jovens e a impulsionar a construção de soluções intergeracionais para proteger o nosso futuro. Neste guia, você encontra perguntas frequentes sobre o processo de pedido de visto para entrar na Suíça e algumas dicas de viagem de Shapers suíços.
 
 <div class="gsc-toc" markdown>
 
-- [Applying to World Economic Forum Meetings](#applying-to-world-economic-forum-meetings)
-- [Securing a Swiss Visa](#securing-a-swiss-visa)
-- [Travel and Accommodation in Switzerland](#travel-and-accommodation-in-switzerland)
-- [Activities and Resources](#activities-and-resources)
+- [Candidatura às reuniões do Fórum Econômico Mundial](#applying-to-world-economic-forum-meetings)
+- [Como conseguir o visto suíço](#securing-a-swiss-visa)
+- [Viagem e hospedagem na Suíça](#travel-and-accommodation-in-switzerland)
+- [Atividades e recursos](#activities-and-resources)
 
 </div>
 
-## Applying to World Economic Forum Meetings { #applying-to-world-economic-forum-meetings }
+## Candidatura às reuniões do Fórum Econômico Mundial { #applying-to-world-economic-forum-meetings }
 
-### Application Criteria { #application-criteria }
+### Critérios de candidatura { #application-criteria }
 
-The Forum convenes two annual meetings and several regional summits a year, bringing all stakeholders to the table. All Shapers listed on Forum Spaces can apply given they will not age out from the Community by the meeting start. **The Global Shapers HQ shares calls for applications in the monthly [Newsletter](newsletter-and-live-show-repository.md).**
+O Fórum realiza duas reuniões anuais e várias cúpulas regionais por ano, reunindo todas as partes interessadas. Todos os Shapers cadastrados no Forum Spaces podem se candidatar, desde que não ultrapassem o limite de idade da comunidade até o início da reunião. **A sede dos Global Shapers divulga as chamadas para candidaturas na [Newsletter](newsletter-and-live-show-repository.md) mensal.**
 
-In order to make our event selection process more efficient and keep track of the hundreds of applications that we receive and review, we create a **simple application form** for all Shapers to complete. You will be asked to **record a short video** to complement your **written application**.
+Para tornar o processo de seleção de eventos mais eficiente e acompanhar as centenas de candidaturas que recebemos e analisamos, criamos um **formulário de candidatura simples** para todos os Shapers preencherem. Você vai precisar **gravar um vídeo curto** para complementar a sua **candidatura escrita**.
 
-**Successful Applicants:** We're looking for Shapers who:
+**Candidatos selecionados:** Procuramos Shapers que:
 
-- Understand the mission of the Global Shapers Community as articulated in our [Charter](global-shapers-community-charter.md)
-- Respect and live up to our [Charter](global-shapers-community-charter.md), [Membership Committments](global-shapers-community-charter.md#membership-opportunities) and [Responsible Behaviour](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct)
-- Improve the state of the world by contributing to their Hub’s local projects and activities
-- Can advance the theme of the meeting and provide insights on relevant thematic areas
-- Can articulate their expertise and how this opportunity will strengthen their impact
-- Will not age out from the by the Annual Meeting (turn 33 or 30 [depending on joining date](global-shapers-community-charter.md#alumni-network))
+- Entendam a missão da Global Shapers Community, conforme descrita na nossa [Carta](global-shapers-community-charter.md)
+- Respeitem e cumpram a nossa [Carta](global-shapers-community-charter.md), os [compromissos dos membros](global-shapers-community-charter.md#membership-opportunities) e as regras de [Conduta Responsável](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct)
+- Melhorem o estado do mundo contribuindo para os projetos e atividades locais do seu Hub
+- Possam fazer avançar o tema da reunião e contribuir com visões sobre as áreas temáticas relevantes
+- Saibam explicar a sua especialidade e como essa oportunidade vai fortalecer o seu impacto
+- Não ultrapassem o limite de idade até a Reunião Anual (completar 33 ou 30 anos, [conforme a data de entrada](global-shapers-community-charter.md#alumni-network))
 
-**Additional Guidelines and Considerations**
+**Orientações e considerações adicionais**
 
-- **New Hubs:** New members and members of new Hubs are welcome to apply.
-- **Selection Priority:** Shapers and Curators have the same opportunity; curators are not selected over Global Shapers.
-- **Full Participation Requirement:** Participants are required to stay for the whole event; partial attendance is not allowed.
-- **Previous Attendees:** While priority is given to those who have not attended Forum meetings before, we also seek to bring the best and most diversified team possible; everyone interested is encouraged to apply.
-- **Unsuccessful Past Applications:** Unsuccessful applications in the past do not disqualify you from applying again. Each application pool is balanced according to the meeting’s theme and diversity requirements, so there are always opportunities to be selected in future rounds.
+- **Hubs novos:** Membros novos e membros de Hubs novos podem se candidatar.
+- **Prioridade na seleção:** Shapers e Curators têm a mesma oportunidade; Curators não têm preferência sobre os demais Global Shapers.
+- **Participação integral obrigatória:** Os participantes devem ficar durante todo o evento; não é permitida participação parcial.
+- **Quem já participou:** Embora a prioridade seja de quem nunca participou de reuniões do Fórum, também buscamos formar a melhor e mais diversa equipe possível; todos os interessados são incentivados a se candidatar.
+- **Candidaturas anteriores não aprovadas:** Não ter sido selecionado antes não impede você de se candidatar de novo. Cada grupo de candidatos é equilibrado de acordo com o tema da reunião e os critérios de diversidade, então sempre há chances de ser selecionado em rodadas futuras.
 
-### Application Video { #application-video }
+### Vídeo de candidatura { #application-video }
 
-**Purpose of Application Videos**
+**Para que servem os vídeos de candidatura**
 
-- Videos allow us to understand how expressive, articulate, and knowledgeable an applicant is.
-- Videos are shared with Forum colleagues to consider Shapers as speakers for sessions.
-- Videos and applicant bios provide a better understanding of how the Shaper will fit into our program.
+- Os vídeos nos permitem entender o quanto o candidato é expressivo, articulado e conhecedor do tema.
+- Os vídeos são compartilhados com colegas do Fórum, que podem considerar os Shapers como palestrantes em sessões.
+- Os vídeos e as biografias dos candidatos ajudam a entender melhor como o Shaper vai se encaixar na programação.
 
-**Creating a Great Application Video**
+**Como fazer um ótimo vídeo de candidatura**
 
-- Keep videos short, to the point, and avoid clichés.
-- Demonstrate the impact you have in the world and your competency in a relevant subject matter.
-- Focus on the work you do and why it’s unique, rather than on awards and honors.
-- Include numbers that demonstrate your impact.
-- Avoid submitting art projects or reading your message to the camera.
-- Respect the time limit; only the first 60 seconds of a longer video will be watched.
+- Faça vídeos curtos e objetivos e evite clichês.
+- Mostre o impacto que você gera no mundo e a sua competência em um tema relevante.
+- Foque no trabalho que você faz e no que o torna único, em vez de prêmios e honrarias.
+- Inclua números que mostrem o seu impacto.
+- Evite enviar projetos artísticos ou ler a sua mensagem para a câmera.
+- Respeite o limite de tempo; apenas os primeiros 60 segundos de um vídeo mais longo serão assistidos.
 
-**Inspiration from Successful Applicants**
+**Inspiração de candidatos selecionados**
 
-- [Yara Ghouth](https://www.youtube.com/watch?v=nt1aPN7O0AU), Jeddah Hub (World Economic Forum Annual Meeting 2023)
-- [Joseph Solis](https://drive.google.com/file/d/1Z85OYlOrQV4aBqVrX8Ze8e3WbhnUI5Ox/view), Chicago Hub (World Economic Forum Annual Meeting 2023)
-- [Arnold Sigauque](https://drive.google.com/file/d/1ltER0Hv-PZ5rR_Td4Rhh_mdsSv9dUcsL/view), Tshwane Hub (World Economic Forum Annual Meeting 2023)
-- [Alexis Taylor](https://www.youtube.com/watch?v=M0yKHrIxsBo), Austin Hub (World Economic Forum Annual Meeting 2022)
+- [Yara Ghouth](https://www.youtube.com/watch?v=nt1aPN7O0AU), Jeddah Hub (Reunião Anual do Fórum Econômico Mundial 2023)
+- [Joseph Solis](https://drive.google.com/file/d/1Z85OYlOrQV4aBqVrX8Ze8e3WbhnUI5Ox/view), Chicago Hub (Reunião Anual do Fórum Econômico Mundial 2023)
+- [Arnold Sigauque](https://drive.google.com/file/d/1ltER0Hv-PZ5rR_Td4Rhh_mdsSv9dUcsL/view), Tshwane Hub (Reunião Anual do Fórum Econômico Mundial 2023)
+- [Alexis Taylor](https://www.youtube.com/watch?v=M0yKHrIxsBo), Austin Hub (Reunião Anual do Fórum Econômico Mundial 2022)
 
-**Video Quality**
+**Qualidade do vídeo**
 
-- Focus on the **quality of your answer** rather than production quality. *You don’t need to contract Steven Spielberg or George Lucas to direct your video!*
-- A good video should demonstrate your **strengths, expressiveness, abilities, experience, and impact.**
-- Be sure to respect the **one-minute time limit.**
-- **Reusing Videos:** If a previous video represents your best effort to address the question, feel free to re-submit it.
-- **Privacy of Videos:** Email your Community Manager if you do not want your video published publicly.
-- **Language of Videos:** For World Economic Forum annual and regional meetings, only videos in English are accepted unless stated otherwise.
+- Foque na **qualidade da sua resposta**, e não na qualidade da produção. *Você não precisa contratar Steven Spielberg ou George Lucas para dirigir o seu vídeo!*
+- Um bom vídeo deve mostrar os seus **pontos fortes, a sua expressividade, as suas habilidades, a sua experiência e o seu impacto.**
+- Respeite o **limite de um minuto.**
+- **Reaproveitar vídeos:** Se um vídeo anterior é a sua melhor resposta à pergunta, fique à vontade para enviá-lo de novo.
+- **Privacidade dos vídeos:** Envie um e-mail ao seu Community Manager se não quiser que o seu vídeo seja publicado.
+- **Idioma dos vídeos:** Para as reuniões anuais e regionais do Fórum Econômico Mundial, só são aceitos vídeos em inglês, salvo indicação em contrário.
 
-### Selection Process { #selection-process }
+### Processo de seleção { #selection-process }
 
-**Application Review**
+**Análise das candidaturas**
 
-- Every application is reviewed at least twice by members of the Global Shapers Team, as well as colleagues from other World Economic Forum teams.
-- If selected to attend an event, your video may be shared with the Forum's Programme team who select speakers for relevant events.
-- Applications from ineligible candidates will not be reviewed, including those without an active Forum Spaces profile or a bio that matches their expertise description in the application. Additionally, applicants must meet age requirements and belong to Hubs that are not under investigation.
+- Cada candidatura é analisada pelo menos duas vezes por membros da equipe dos Global Shapers e por colegas de outras equipes do Fórum Econômico Mundial.
+- Se você for selecionado para um evento, o seu vídeo pode ser compartilhado com a equipe de programação do Fórum, que escolhe os palestrantes dos eventos.
+- Candidaturas de pessoas não elegíveis não serão analisadas, incluindo as de quem não tem um perfil ativo no Forum Spaces ou cuja biografia não corresponda à especialidade descrita na candidatura. Além disso, os candidatos devem atender aos requisitos de idade e pertencer a Hubs que não estejam sob investigação.
 
-**Review Process**
+**Como funciona a análise**
 
-- Application videos are watched, and information in the application form is read, with special attention to your biography, job, position, and Hub projects involvement.
-- Applications are rated on a scale from 1 to 5 by multiple reviewers. If the video doesn’t work, the application is rated 0 and isn’t considered.
-- Highest scoring Shapers are identified.
-- A second process ensures gender balance, one Shaper per Hub (exceptions may apply), region and country quotas, etc.
+- Os vídeos de candidatura são assistidos e as informações do formulário são lidas, com atenção especial à sua biografia, trabalho, cargo e envolvimento nos projetos do Hub.
+- As candidaturas recebem notas de 1 a 5 de vários avaliadores. Se o vídeo não funcionar, a candidatura recebe nota 0 e não é considerada.
+- São identificados os Shapers com as maiores notas.
+- Uma segunda etapa garante equilíbrio de gênero, um Shaper por Hub (pode haver exceções), cotas por região e país etc.
 
-The goal is to put forward the strongest and most diversified representation possible.
+O objetivo é formar a representação mais forte e diversa possível.
 
-### Post-Selection { #post-selection }
+### Depois da seleção { #post-selection }
 
-- **Notification of Selection:** Selected Shapers are announced on Forum Spaces and in the newsletter around a month after the call for applications has closed.
-- **Feedback for Unsuccessful Applicants:** Unfortunately, individualized feedback is not provided to unsuccessful applicants.
-- **Commitment Requirement:** Shapers who cannot participate in the whole meeting will be uninvited so that others who can fully commit can attend.
-- **Spouse or Partner Attendance:** Due to resource constraints, spouses or partners cannot be accommodated.
+- **Aviso de seleção:** Os Shapers selecionados são anunciados no Forum Spaces e na newsletter cerca de um mês depois do encerramento da chamada.
+- **Retorno para quem não foi selecionado:** Infelizmente, não damos retorno individual aos candidatos não selecionados.
+- **Compromisso obrigatório:** Os Shapers que não puderem participar da reunião inteira terão o convite cancelado, para que outros que possam se comprometer totalmente participem.
+- **Cônjuges ou parceiros:** Por limitação de recursos, não é possível receber cônjuges ou parceiros.
 
-**Responsibility of Selected Shapers**
+**Responsabilidades dos Shapers selecionados**
 
-- Participate in all Shaper-specific events and sessions.
-- Conduct yourself as a representative for the entire community.
-- Depending on the meeting’s theme, you may be asked to join as a panellist or discussion leader.
+- Participar de todos os eventos e sessões específicos para Shapers.
+- Comportar-se como representante de toda a comunidade.
+- Dependendo do tema da reunião, você pode ser convidado a participar como palestrante ou mediador de discussões.
 
-**Expense Coverage**
+**Cobertura de despesas**
 
-- Registration fees for Global Shapers delegations to Forum meetings are covered.
-- Air travel and accommodation costs may be provided for those who request financial assistance, if funding is available, with priority given to those with the greatest need.
-- Visas, meals, travel insurance, and other incidental expenses are the responsibility of attendees.
-- Shapers who can finance their travel and accommodation are encouraged to do so to help provide support to those who need it most.
+- As taxas de inscrição das delegações de Global Shapers nas reuniões do Fórum são cobertas.
+- Passagens aéreas e hospedagem podem ser oferecidas a quem pedir ajuda financeira, se houver recursos, com prioridade para quem mais precisa.
+- Vistos, refeições, seguro-viagem e outras despesas eventuais são de responsabilidade dos participantes.
+- Os Shapers que puderem pagar a própria viagem e hospedagem são incentivados a fazê-lo, para ajudar a apoiar quem mais precisa.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/80bb6e53-186a-4c0e-88cf-3fda8aecc5f8.jpg){ loading=lazy width=2560 height=1706 }](assets/images/80bb6e53-186a-4c0e-88cf-3fda8aecc5f8.jpg)
 </figure>
 
-## Securing a Swiss Visa { #securing-a-swiss-visa }
+## Como conseguir o visto suíço { #securing-a-swiss-visa }
 
-### 📃 Preparation for a Switzerland Visa Application { #preparation-for-a-switzerland-visa-application }
+### 📃 Preparação para o pedido de visto para a Suíça { #preparation-for-a-switzerland-visa-application }
 
-- **Responsibility for Visa:** The World Economic Forum does not grant visas. This is handled by the **Swiss embassy and consulate** in your place of residence.
-- **Visa Requirement:** Various regulations apply for entering Switzerland. If invited to attend a meeting and residing outside the EU and EFTA, a valid **Schengen Visa** may be required. Refer to the State Secretariat for Migration of Switzerland for [visa entry requirements](https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit.html) based on nationality.
-- **Type of Visa Needed:** Switzerland belongs to the Schengen Area.\* When invited to a Forum event, we ask participants to apply for a **Business Shenghen visa *for the exact dates of the event.***
+- **Responsabilidade pelo visto:** O Fórum Econômico Mundial não concede vistos. Isso é feito pela **embaixada e pelo consulado da Suíça** no seu local de residência.
+- **Exigência de visto:** Há várias regras para entrar na Suíça. Se você for convidado para uma reunião e morar fora da UE e da EFTA, pode precisar de um **visto Schengen** válido. Consulte a Secretaria de Estado de Migração da Suíça para ver os [requisitos de entrada](https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit.html) conforme a sua nacionalidade.
+- **Tipo de visto necessário:** A Suíça faz parte do Espaço Schengen.\* Quando convidados para um evento do Fórum, pedimos que os participantes solicitem um **visto Schengen de negócios *para as datas exatas do evento.***
 
-***\*The 26 Schengen member states are:*** *Austria, Belgium, Czech Republic, Denmark, Estonia, Finland, France, Greece, Germany, Hungary, Iceland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Slovakia, Slovenia, Spain, Sweden, and Switzerland.*
+***\*Os 26 países-membros do Espaço Schengen são:*** *Alemanha, Áustria, Bélgica, Dinamarca, Eslováquia, Eslovênia, Espanha, Estônia, Finlândia, França, Grécia, Holanda, Hungria, Islândia, Itália, Letônia, Liechtenstein, Lituânia, Luxemburgo, Malta, Noruega, Polônia, Portugal, República Tcheca, Suécia e Suíça.*
 
-- **Application Location:** Locate the appropriate Swiss embassy or consulate nearest you. Refer to the list of [Official Swiss representations abroad.](https://www.eda.admin.ch/eda/en/fdfa/representations-and-travel-advice/schweizer-vertretungen-im-ausland.html) Download the [Visa Application](https://www.sem.admin.ch/sem/en/home/themen/einreise/visumantragsformular.html) Form or obtain it from the appropriate embassy or consulate. They will also provide a list of necessary accompanying documents.
-- **No Swiss Embassy in Country:** If no Official Swiss representation is available, contact the embassy or consulate of another Schengen member state. Prioritize countries that border Switzerland (for example, France, Germany or Italy).
-- **Sending Visa Letter to Embassy:** The Global Shapers Team can send your visa letter directly to the embassy. Contact your Community Manager with the email address of the appropriate embassy or consulate. We will send an official invitation and your signed travel document.
-- **Unavailable Visa Appointment:** If calling, emailing or visiting the embassy does not secure an appointment, continue to follow up directly with the relevant authorities and explore alternative appointment locations where possible. Please note that **Global Shapers HQ is not able to support visa appointment requests,** as these are handled solely by Swiss authorities at the local level. **Start this process early to avoid delays.**
+- **Onde fazer o pedido:** Encontre a embaixada ou o consulado da Suíça adequado mais próximo de você. Consulte a lista de [representações oficiais da Suíça no exterior.](https://www.eda.admin.ch/eda/en/fdfa/representations-and-travel-advice/schweizer-vertretungen-im-ausland.html) Baixe o [formulário de pedido de visto](https://www.sem.admin.ch/sem/en/home/themen/einreise/visumantragsformular.html) ou peça-o à embaixada ou ao consulado. Eles também vão informar a lista de documentos que devem acompanhar o pedido.
+- **Sem embaixada suíça no país:** Se não houver uma representação oficial da Suíça, procure a embaixada ou o consulado de outro país do Espaço Schengen. Dê preferência a países que fazem fronteira com a Suíça (por exemplo, França, Alemanha ou Itália).
+- **Envio da carta de visto à embaixada:** A equipe dos Global Shapers pode enviar a sua carta de visto diretamente à embaixada. Envie ao seu Community Manager o e-mail da embaixada ou do consulado. Nós enviaremos um convite oficial e o seu documento de viagem assinado.
+- **Sem horário disponível para o visto:** Se ligar, enviar e-mail ou ir à embaixada não garantir um agendamento, continue acompanhando diretamente com as autoridades responsáveis e procure outros locais de atendimento, quando possível. Observe que **a sede dos Global Shapers não pode ajudar com pedidos de agendamento de visto,** pois eles são tratados exclusivamente pelas autoridades suíças locais. **Comece esse processo cedo para evitar atrasos.**
 
-**Required Documents**
+**Documentos necessários**
 
-Obtain information on required documentation from the website of the appropriate embassy or consulate. The Global Shapers Team can support with:
+Consulte os documentos necessários no site da embaixada ou do consulado. A equipe dos Global Shapers pode ajudar com:
 
-- A **signed travel document** acting as a visa invitation.
-- A **declaration of sponsorship** if financial assistance was approved, including **proof of hotel accommodation** and **flight itinerary.**
+- Um **documento de viagem assinado**, que funciona como convite para o visto.
+- Uma **declaração de patrocínio**, se a ajuda financeira tiver sido aprovada, incluindo **comprovante de hospedagem** e **itinerário de voo.**
 
-To request a signed travel document, email [GlobalShapers@weforum.org](http://GlobalShapers@weforum.org).
+Para pedir um documento de viagem assinado, envie um e-mail para [GlobalShapers@weforum.org](http://GlobalShapers@weforum.org).
 
-Proof of health insurance and other supporting documents may also be required in the visa request.
+Comprovante de seguro-saúde e outros documentos de apoio também podem ser exigidos no pedido de visto.
 
-- **Accommodation Booking:** If your request for financial assistance is approved and your visa appointment is approaching without confirmation of accommodation booking, contact your Community Manager or email [GlobalShapers@weforum.org](http://GlobalShapers@weforum.org) for confirmation.
-- **Flight Booking for Visa Application:** The Global Shapers Team does not book and send flight details directly. It is the responsibility of every participant to work proactively with our Travel Agents to confirm a preliminary flight itinerary booking for upcoming visa appointments, if required. To find next steps for contacting our Travel Agents, refer to the instructions in your financial assistance confirmation email.
-- **Financial Assistance for Visa:** Financial assistance does not cover visa fees or associated travel costs. These expenses are the responsibility of the applicant. To support as many participants as possible, our financial assistance is limited to flights and accommodation. To check the status of your financial support request, contact your Community Manager.
-- **Visa Dates:**To maximize the likelihood of your visa being granted, request the exact dates of the meeting in your application which match the signed travel document provided to you by HQ. You may request an additional day for timely arrival. While you may be granted a visa that allows you to stay in Switzerland for a longer period of time, requesting additional dates outside of the event may lead to your visa request being rejected.
-- **Visa Cost**: A Schengen visa costs EUR 80. In certain cases, the cost may be lowered or lifted.
-- **Visa Application Processing Time:** Submit your visa application **at least two months** before travel, as soon as you receive your event invitation.
+- **Reserva de hospedagem:** Se o seu pedido de ajuda financeira for aprovado e a data do seu agendamento de visto estiver chegando sem a confirmação da reserva de hospedagem, entre em contato com o seu Community Manager ou envie um e-mail para [GlobalShapers@weforum.org](http://GlobalShapers@weforum.org) para pedir a confirmação.
+- **Reserva de voo para o pedido de visto:** A equipe dos Global Shapers não reserva nem envia os dados de voo diretamente. É responsabilidade de cada participante trabalhar de forma proativa com os nossos agentes de viagem para confirmar uma reserva preliminar de voo para o agendamento do visto, se necessário. Para saber como contatar os nossos agentes de viagem, siga as instruções do e-mail de confirmação da ajuda financeira.
+- **Ajuda financeira para o visto:** A ajuda financeira não cobre as taxas de visto nem os custos de deslocamento relacionados. Essas despesas são de responsabilidade do candidato. Para apoiar o maior número possível de participantes, a nossa ajuda financeira se limita a passagens e hospedagem. Para saber o status do seu pedido de ajuda financeira, entre em contato com o seu Community Manager.
+- **Datas do visto:** Para aumentar as chances de o visto ser concedido, peça no pedido as datas exatas da reunião, iguais às do documento de viagem assinado enviado pela sede. Você pode pedir um dia a mais para chegar a tempo. Embora possa receber um visto que permita ficar mais tempo na Suíça, pedir datas além das do evento pode levar à recusa do visto.
+- **Custo do visto**: O visto Schengen custa EUR 80. Em alguns casos, o valor pode ser reduzido ou dispensado.
+- **Prazo de processamento:** Faça o pedido de visto **pelo menos dois meses** antes da viagem, assim que receber o convite para o evento.
 
-**You are responsible for obtaining and submitting all necessary documents to the Swiss embassy or consulate.** You are required to start and write your own application and your Community Manager is available to answer questions and provide guidance only.
+**Você é responsável por conseguir e entregar todos os documentos necessários à embaixada ou ao consulado da Suíça.** Você deve iniciar e preencher o seu próprio pedido; o seu Community Manager está disponível apenas para tirar dúvidas e orientar.
 
-### Visa Approved or Denied: Next Steps { #visa-approved-or-denied-next-steps }
+### Visto aprovado ou negado: próximos passos { #visa-approved-or-denied-next-steps }
 
-**Rejected Visa**
+**Visto negado**
 
-- **Visa Decision Authority:** The Swiss embassy or consulate in your place of residence decides on visa approval or rejection. The Global Shapers Team and the World Economic Forum cannot influence or reverse this decision. **Refer to Swiss authorities for guidance.**
-- The Global Shapers Team will try to support and request reconsideration of your visa (though a reversal of the embassy or consulate's decision is not guaranteed).
-- Contact your Community Manager and send a copy of the rejection document received from the embassy, including the reason(s) for rejection.
-- Utilize the visa appeals process offered by every embassy or consulate if you choose to reapply.
+- **Quem decide sobre o visto:** A embaixada ou o consulado da Suíça no seu local de residência decide se aprova ou nega o visto. A equipe dos Global Shapers e o Fórum Econômico Mundial não podem influenciar nem reverter essa decisão. **Procure as autoridades suíças para orientação.**
+- A equipe dos Global Shapers vai tentar ajudar e pedir a reconsideração do seu visto (mas não há garantia de reversão da decisão da embaixada ou do consulado).
+- Entre em contato com o seu Community Manager e envie uma cópia do documento de recusa recebido da embaixada, incluindo o(s) motivo(s) da recusa.
+- Use o processo de recurso oferecido por todas as embaixadas e consulados, se decidir pedir de novo.
 
-**Approved Visa**
+**Visto aprovado**
 
-Carry a color printed copy of your visa, signed travel document and meeting invitation when travelling to and entering Switzerland.
+Leve uma cópia colorida impressa do seu visto, do documento de viagem assinado e do convite para a reunião ao viajar e entrar na Suíça.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/c7d7420c-30eb-4cf3-bc30-36c7c75b80b3.jpg){ loading=lazy width=2356 height=1571 }](assets/images/c7d7420c-30eb-4cf3-bc30-36c7c75b80b3.jpg)
 </figure>
 
-## Travel and Accommodation in Switzerland { #travel-and-accommodation-in-switzerland }
+## Viagem e hospedagem na Suíça { #travel-and-accommodation-in-switzerland }
 
-### 🚂Getting Around { #getting-around }
+### 🚂Como se locomover { #getting-around }
 
-- Public transport is the most common way of getting around in Switzerland, no need to rent a car.
-- Buy train / bus / tram tickets on the [SBB website](https://www.sbb.ch/en/home.html) or app (discounts available if you buy them well in advance).
-- Rent (e-)bikes with [Rent-a-bike](https://www.rentabike.ch/en/home) (available at most SBB train stations), go for a ride and give them back at another train station.
-- Taxis are available everywhere, but very expensive. Uber etc. are only available in larger cities (and also expensive).
-- Davos: There are free shuttle buses to get around town for everyone with a badge
+- O transporte público é a forma mais comum de se locomover na Suíça; não é preciso alugar carro.
+- Compre passagens de trem / ônibus / bonde no [site da SBB](https://www.sbb.ch/en/home.html) ou no app (há descontos se você comprar com bastante antecedência).
+- Alugue bicicletas (elétricas ou não) com a [Rent-a-bike](https://www.rentabike.ch/en/home) (disponível na maioria das estações da SBB), dê uma volta e devolva em outra estação.
+- Há táxis em todo lugar, mas são muito caros. Uber e similares só existem nas cidades maiores (e também são caros).
+- Davos: há ônibus gratuitos para circular pela cidade para todos que têm crachá
 
-### 💰Costs { #costs }
+### 💰Custos { #costs }
 
-- Switzerland uses the Swiss Franc (1 CHF = 1 USD), but if needed, you can usually also pay in Euros (but at a less favourable rate).
-- Prices vary depending on which city (part) you are (Geneva and Zurich are some of the world’s most expensive cities), but on average, you can expect these prices:
-- Accommodation: CHF 50 in a four-bed shared room
-- Food: CHF 25 (lunch), CHF 35 (dinner), CHF 50 (dinner with drinks)
-- Train ticket: CHF 90 for Geneva to Zurich (2.5h)
+- A Suíça usa o franco suíço (1 CHF = 1 USD), mas, se precisar, normalmente também é possível pagar em euros (com uma cotação menos favorável).
+- Os preços variam conforme a cidade (ou o bairro) em que você está (Genebra e Zurique estão entre as cidades mais caras do mundo), mas, em média, você pode esperar estes preços:
+- Hospedagem: CHF 50 em quarto compartilhado de quatro camas
+- Alimentação: CHF 25 (almoço), CHF 35 (jantar), CHF 50 (jantar com bebidas)
+- Passagem de trem: CHF 90 de Genebra a Zurique (2h30)
 
-### 🛏️Accommodation { #accommodation }
+### 🛏️Hospedagem { #accommodation }
 
-- Switzerland is small, so it’s usually best to stay in a city and do day-trips from there.
-- The most budget-friendly accommodations are [Youth Hostels](https://www.youthhostel.ch/en/), available in all larger cities.
-- In Geneva, the Paquis neighbourhood is very central and you’ll find cheap accommodations.
+- A Suíça é pequena, então geralmente o melhor é ficar em uma cidade e fazer passeios de um dia a partir dela.
+- As opções mais baratas são os [albergues da juventude](https://www.youthhostel.ch/en/), presentes em todas as cidades maiores.
+- Em Genebra, o bairro de Pâquis é bem central e tem hospedagem barata.
 
-### 💡Keep in Mind { #keep-in-mind }
+### 💡Para ter em mente { #keep-in-mind }
 
-- The most common supermarkets are Denner, Migros and Coop.
-- Tap water (both indoors and outdoors from fountains) is perfectly healthy (and tasty). Bring your water bottle - no need to buy any plastic bottles.
-- A lot of things close on Sundays and [public holidays](https://publicholidays.ch/) (depending on canton).
-- It’s legal to carry / drink alcoholic beverages in public.
-- Only go hiking / swimming according to your level of experience and gear (there are fatal accidents every year).
-- You’ll only get public Wifi in some areas like train stations, but not consistently.
+- Os supermercados mais comuns são Denner, Migros e Coop.
+- A água da torneira (tanto dentro de casa quanto nas fontes ao ar livre) é perfeitamente potável (e saborosa). Leve a sua garrafinha: não é preciso comprar garrafas plásticas.
+- Muita coisa fecha aos domingos e [feriados](https://publicholidays.ch/) (que variam conforme o cantão).
+- É permitido carregar e consumir bebidas alcoólicas em público.
+- Faça trilhas ou nade apenas de acordo com a sua experiência e o seu equipamento (há acidentes fatais todos os anos).
+- Só há Wi-Fi público em alguns lugares, como estações de trem, e nem sempre.
 
-### ❄️Davos in Winter { #davos-in-winter }
+### ❄️Davos no inverno { #davos-in-winter }
 
-- Spoiler alert: It’s cold! Avg. temperatures for Davos in January range from -0°C (316°F) during the day to -9°C (15°F) during the night.
-- Make sure to pack warm clothes: Winter coat, jumper, gloves, beanie, scarf, etc.
-- BUT: The venues are all heated, so make sure you can easily take off a few layers when entering a building (no thermo undersleeves etc.).
-- Besides the cold temperatures, there’s also snow and (sometimes) ice on the sidewalk. Make sure to wear shoes with a good profile or get some strap-on spikes to wear over your fancy shoes.
-- On the bright side: Due to the high altitude, you’ll also get a tan! So make sure to pack sunglasses and sunscreen!
-- Find the weather forecast and daily live cams for Davos [here](https://www.davos.ch/en/information/news/weather-forecast#).
+- Alerta de spoiler: faz frio! Em janeiro, as temperaturas médias em Davos vão de 0°C (32°F) durante o dia a -9°C (15°F) à noite.
+- Leve roupas quentes: casaco de inverno, blusa de lã, luvas, gorro, cachecol etc.
+- MAS: todos os locais são aquecidos, então garanta que você consiga tirar algumas camadas com facilidade ao entrar em um prédio (nada de segunda pele térmica etc.).
+- Além do frio, há neve e (às vezes) gelo nas calçadas. Use sapatos com boa aderência ou compre garras antiderrapantes para usar por cima dos sapatos sociais.
+- O lado bom: por causa da altitude, você também vai se bronzear! Então não esqueça óculos de sol e protetor solar!
+- Veja a previsão do tempo e as câmeras ao vivo de Davos [aqui](https://www.davos.ch/en/information/news/weather-forecast#).
 
-## Activities and Resources { #activities-and-resources }
+## Atividades e recursos { #activities-and-resources }
 
-### 🎢Things to Do in Switzerland { #things-to-do-in-switzerland }
+### 🎢O que fazer na Suíça { #things-to-do-in-switzerland }
 
-- Nature first: Go [hiking](https://www.davos.ch/en/information/news/weather-forecast#) in the mountains or take a boat tour on a lake.
-- Visit a [chocolate museum](https://swissfamilyfun.com/switzerland-chocolate-factories/) and make your own chocolate.
-- Take a [free walking tour](https://www.freewalk.ch/swiss/) - founded by a Shaper!
-- Attend an [event](https://www.myswitzerland.com/en-ch/experiences/events/) throughout the year.
+- Natureza em primeiro lugar: faça [trilhas](https://www.davos.ch/en/information/news/weather-forecast#) nas montanhas ou um passeio de barco em um lago.
+- Visite um [museu do chocolate](https://swissfamilyfun.com/switzerland-chocolate-factories/) e faça o seu próprio chocolate.
+- Faça um [free walking tour](https://www.freewalk.ch/swiss/), fundado por um Shaper!
+- Vá a um dos [eventos](https://www.myswitzerland.com/en-ch/experiences/events/) que acontecem ao longo do ano.
 
-> Geneva
+> Genebra
 
-- Take a tour of the [United Nations](https://www.ungeneva.org/en/practical-information/visitors) or the [CERN](https://visit.cern/).
-- Visit the [Red Cross museum](https://www.redcrossmuseum.ch/).
-- Take a [boat ride](https://www.viator.com/Geneva-tourism/d578-r25161075491-s254628731?mcid=28353&tsem=true&supci=-2091025155&supag=25161075491&supsc=kwd-28683801101&supai=199387917593&supap=&supdv=c&supnt=g&supti=kwd-28683801101&suplp=1003202&supli=1002992&m=28353&supag=25161075491&supsc=kwd-28683801101&supai=199387917593&supap=&supdv=c&supnt=nt%3Ag&suplp=1003202&supli=1002992&supti=kwd-28683801101&tsem=true&supci=kwd-28683801101&supap1=&supap2=&gclid=Cj0KCQjwxIOXBhCrARIsAL1QFCZy9UXbL2GEcV1kqeGkl5Yz2y9U0NtT9HPQWAJs4OoG0UjKXd3MUlgaArGeEALw_wcB) on Lake Geneva. La Mouette is a common transport like a bus.
-- Climb the Salève mountain.
-- Watch the Jet d’Eau.
-- Eat fondue and chill by the lake at [Bains des Paquis](https://www.bains-des-paquis.ch/).
-- Enjoy a beautiful view of the lake at Metropole Rooftop.
-- Experience the French TV show Ford Boyard at CUBE CHALLENGE - Cornavin.
-- Take a walk in the Bastions park, nice restaurant there as well
-- Visit the Carouge market: Thursday (14h-21h) and Saturday (6h-14h).
-- Visit the old town.
-- Take the boat to visit Yvoire, a small French Mediaeval town.
-- Swim in the Rhone from Jonction, let yourself float until the “La Pointe” bar.
-- Have a drink by the Rhone in a record store: [Bongo Joe](https://www.bongojoe.ch/).
+- Faça uma visita guiada às [Nações Unidas](https://www.ungeneva.org/en/practical-information/visitors) ou ao [CERN](https://visit.cern/).
+- Visite o [Museu da Cruz Vermelha](https://www.redcrossmuseum.ch/).
+- Faça um [passeio de barco](https://www.viator.com/Geneva-tourism/d578-r25161075491-s254628731?mcid=28353&tsem=true&supci=-2091025155&supag=25161075491&supsc=kwd-28683801101&supai=199387917593&supap=&supdv=c&supnt=g&supti=kwd-28683801101&suplp=1003202&supli=1002992&m=28353&supag=25161075491&supsc=kwd-28683801101&supai=199387917593&supap=&supdv=c&supnt=nt%3Ag&suplp=1003202&supli=1002992&supti=kwd-28683801101&tsem=true&supci=kwd-28683801101&supap1=&supap2=&gclid=Cj0KCQjwxIOXBhCrARIsAL1QFCZy9UXbL2GEcV1kqeGkl5Yz2y9U0NtT9HPQWAJs4OoG0UjKXd3MUlgaArGeEALw_wcB) no Lago Léman. La Mouette é um barco de transporte comum, como um ônibus.
+- Suba o monte Salève.
+- Veja o Jet d'Eau.
+- Coma fondue e relaxe à beira do lago no [Bains des Pâquis](https://www.bains-des-paquis.ch/).
+- Aproveite a linda vista do lago no Metropole Rooftop.
+- Viva a experiência do programa de TV francês Fort Boyard no CUBE CHALLENGE - Cornavin.
+- Passeie pelo Parc des Bastions, que também tem um bom restaurante
+- Visite a feira de Carouge: quinta-feira (14h-21h) e sábado (6h-14h).
+- Conheça a cidade antiga.
+- Pegue o barco para visitar Yvoire, uma pequena cidade medieval francesa.
+- Nade no Ródano a partir de Jonction e deixe-se levar pela correnteza até o bar "La Pointe".
+- Tome um drinque à beira do Ródano em uma loja de discos: [Bongo Joe](https://www.bongojoe.ch/).
 
 > Lausanne
 
-- Go for a bike ride amongst amazing [vineyards](https://www.region-du-leman.ch/en/V84/the-lavaux-terraced-vineyards) next to the lake.
-- Have a drink by the lake at [Jetée de la Compagnie](https://jeteedelacompagnie.ch/).
+- Pedale entre [vinhedos](https://www.region-du-leman.ch/en/V84/the-lavaux-terraced-vineyards) incríveis à beira do lago.
+- Tome um drinque à beira do lago na [Jetée de la Compagnie](https://jeteedelacompagnie.ch/).
 
-> Zurich
+> Zurique
 
-- Swim in the lake at [Enge](https://www.zuerich.com/en/visit/sport/seebad-enge), [Letten](https://www.zuerich.com/en/visit/sport/upper-letten-river-pool), or [other places for swimming](https://www.zuerich.com/en/visit/the-seasons-in-zurich/summer/outdoor-pools-in-zurich).
-- Visit Zurich’s small mountain [Uetliberg](https://www.zuerich.com/en/visit/attractions/uetliberg) (by foot or by train).
-- [Surf](https://urbansurf.ch/en/) in the city.
-- Learn about Switzerland’s history in the [Swiss National Museum](https://www.landesmuseum.ch/en) or about football in the [FIFA Museum](https://www.fifamuseum.com/en/).
-- Soak up some architecture and art at the [Museum of Art](https://www.kunsthaus.ch/en/), the [Watch Museum](https://www.beyer-ch.com/en/clock-and-watch-museum/), or the [Pavillon Le Corbusier](https://pavillon-le-corbusier.ch/en/).
+- Nade no lago em [Enge](https://www.zuerich.com/en/visit/sport/seebad-enge), [Letten](https://www.zuerich.com/en/visit/sport/upper-letten-river-pool) ou em [outros lugares para nadar](https://www.zuerich.com/en/visit/the-seasons-in-zurich/summer/outdoor-pools-in-zurich).
+- Visite a pequena montanha de Zurique, o [Uetliberg](https://www.zuerich.com/en/visit/attractions/uetliberg) (a pé ou de trem).
+- [Surfe](https://urbansurf.ch/en/) na cidade.
+- Conheça a história da Suíça no [Museu Nacional Suíço](https://www.landesmuseum.ch/en) ou a do futebol no [Museu da FIFA](https://www.fifamuseum.com/en/).
+- Aprecie arquitetura e arte no [Museu de Arte](https://www.kunsthaus.ch/en/), no [Museu do Relógio](https://www.beyer-ch.com/en/clock-and-watch-museum/) ou no [Pavillon Le Corbusier](https://pavillon-le-corbusier.ch/en/).
 
-> Berne
+> Berna
 
-- [Float](https://www.bern.com/en/aare-river/floating-favorite-routes) (or stroll) down the river through the city and along the federal building.
-- Visit the UNESCO [old city](https://www.bern.com/en/detail/old-town-of-bern) and the [Bundeshaus](https://www.parlament.ch/en/services/visiting-the-parliament-building), where Swiss politics is made.
+- [Desça boiando](https://www.bern.com/en/aare-river/floating-favorite-routes) (ou caminhe) pelo rio, atravessando a cidade e passando pelo prédio do governo federal.
+- Visite a [cidade antiga](https://www.bern.com/en/detail/old-town-of-bern), Patrimônio da UNESCO, e o [Bundeshaus](https://www.parlament.ch/en/services/visiting-the-parliament-building), onde se faz a política suíça.
 
-> Lucerne
+> Lucerna
 
-- Visit the lake and the famous [Chapel Bridge](https://www.luzern.com/en/highlights/the-city/lucernes-landmarks-the-chapel-bridge/).
-- Go hiking on the [Pilatus](https://www.pilatus.ch) mountain and take a ride on the rack-railway train.
-- Visit the [Swiss Museum of Transportation](https://www.verkehrshaus.ch/en/home.html), with a new exhibition about [Mars](https://www.verkehrshaus.ch/besuchen/museum/mobilitaet/raumfahrt/mars.html) and aerospace.
+- Visite o lago e a famosa [Ponte da Capela](https://www.luzern.com/en/highlights/the-city/lucernes-landmarks-the-chapel-bridge/).
+- Faça trilhas no monte [Pilatus](https://www.pilatus.ch) e ande no trem de cremalheira.
+- Visite o [Museu Suíço dos Transportes](https://www.verkehrshaus.ch/en/home.html), com uma nova exposição sobre [Marte](https://www.verkehrshaus.ch/besuchen/museum/mobilitaet/raumfahrt/mars.html) e o setor aeroespacial.
 
-### 🔑Helpful Links { #helpful-links }
+### 🔑Links úteis { #helpful-links }
 
-- [Switzerland on a budget](https://www.lonelyplanet.com/articles/the-best-things-in-schweiz-are-free-switzerland-on-a-budget)
-- [What to do in Geneva on a budget](https://ch.hotels.com/go/switzerland/budget-things-to-do-geneva)
+- [A Suíça com pouco dinheiro](https://www.lonelyplanet.com/articles/the-best-things-in-schweiz-are-free-switzerland-on-a-budget)
+- [O que fazer em Genebra com pouco dinheiro](https://ch.hotels.com/go/switzerland/budget-things-to-do-geneva)
 
-### 👋Swiss Hubs { #swiss-hubs }
+### 👋Hubs suíços { #swiss-hubs }
 
 - [Bern](https://www.globalshapers.org/community-details/a0eb0000000OH0GAAW)
 - [Davos](https://www.globalshapers.org/community-details/a0e68000002BsFUAA0)
@@ -293,13 +290,13 @@ Carry a color printed copy of your visa, signed travel document and meeting invi
 - [Lugano](https://www.globalshapers.org/community-details/a0eb00000053nUSAAY)
 - [Zurich](https://www.globalshapers.org/community-details/a0eb0000000ChNBAA0)
 
-[Return to Homepage](index.md){ .md-button }
+[Voltar à página inicial](index.md){ .md-button }
 { .gsc-center }
 
 <div class="gsc-credits" markdown>
 
-Credits:
+Créditos:
 
-Created with an image by angelonz - "passports with visa stamps for asia"
+Criado com uma imagem de angelonz - "passports with visa stamps for asia"
 
 </div>

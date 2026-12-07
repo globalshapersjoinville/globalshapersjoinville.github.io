@@ -1,128 +1,125 @@
 ---
-title: Partnerships
+title: Parcerias
 source_url: https://new.express.adobe.com/webpage/Wcra41gLRu7E9
 source_id: Wcra41gLRu7E9
 scraped_at: '2026-12-07'
-description: 'Last updated: June 2026'
+description: 'Última atualização: junho de 2026'
+translated: true
 translation_of_hash: 89e13b790c3c19d4
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/5b06ffff-4973-4f75-824f-e9fb18ccb6de.jpg){ .gsc-hero-bg }
 
-# Partnerships
+# Parcerias
 
-<p class="gsc-hero-subtitle">Last updated: June 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: junho de 2026</p>
 
 </div>
 
-Engaging in local partnerships with non-governmental organizations, foundations, companies or government bodies can be incredibly beneficial to support Hub projects, events and initiatives. Global Shapers can initiate partnerships at the local level to broaden their impact. They can also leverage grant-based or in-kind partnerships facilitated by the Global Shapers team with World Economic Forum [members and partners](https://www.weforum.org/about/our-members-and-partners) interested in youth movements, leadership development, and our impact areas.
+Firmar parcerias locais com organizações não governamentais, fundações, empresas ou órgãos públicos pode ser extremamente útil para apoiar projetos, eventos e iniciativas do Hub. Os Global Shapers podem iniciar parcerias no nível local para ampliar o seu impacto. Também podem aproveitar parcerias de financiamento ou em espécie viabilizadas pela equipe dos Global Shapers com [membros e parceiros](https://www.weforum.org/about/our-members-and-partners) do Fórum Econômico Mundial interessados em movimentos de juventude, desenvolvimento de lideranças e nas nossas áreas de impacto.
 
-The [Hub Partnerships](global-shapers-community-charter.md#hub-partnerships) section in the Charter highlights the principles and procedures governing collaborative relationships and engagements with external entities.
+A seção [Hub Partnerships](global-shapers-community-charter.md#hub-partnerships) da Carta apresenta os princípios e procedimentos que regem as relações de colaboração e os acordos com entidades externas.
 
 <div class="gsc-toc" markdown>
 
-- [Types of Hub Partnerships](#types-of-hub-partnerships)
-- [Step-by-step to Approaching Potential Partners](#step-by-step-to-approaching-potential-partners)
-- [Additional Tips](#additional-tips)
-- [Fundraising Don'ts](#fundraising-donts)
-- [Hub Partnership Examples](#hub-partnership-examples)
-- [How Can You Help?](#how-can-you-help)
+- [Tipos de parcerias do Hub](#types-of-hub-partnerships)
+- [Passo a passo para abordar possíveis parceiros](#step-by-step-to-approaching-potential-partners)
+- [Dicas adicionais](#additional-tips)
+- [O que não fazer na captação de recursos](#fundraising-donts)
+- [Exemplos de parcerias de Hubs](#hub-partnership-examples)
+- [Como você pode ajudar?](#how-can-you-help)
 
 </div>
 
-> Approaching partners of the Global Shapers Community or World Economic Forum partners without first consulting with the Global Shaper Team, for funding, in-kind contributions or miscellaneous requests or invitations, is not permitted.
+> Não é permitido abordar parceiros da Global Shapers Community ou do Fórum Econômico Mundial sem consultar antes a equipe dos Global Shapers, seja para pedir financiamento, contribuições em espécie ou fazer outros pedidos ou convites.
 
-### Types of Hub Partnerships { #types-of-hub-partnerships }
+### Tipos de parcerias do Hub { #types-of-hub-partnerships }
 
-Building community capacity and partnerships are vital for the sustainability of Shapers' work. Hubs are encouraged to explore local partnerships with non-governmental organizations, foundations, companies or government bodies. There are two types of support:
+Desenvolver a capacidade da comunidade e firmar parcerias é essencial para a sustentabilidade do trabalho dos Shapers. Os Hubs são incentivados a buscar parcerias locais com organizações não governamentais, fundações, empresas ou órgãos públicos. Há dois tipos de apoio:
 
-- **Financial Partnership:** You are asking a supporter for a monetary, charitable donation.
-- **In-kind Partnerships:** A partner will help your project by contributing goods or services.
+- **Parceria financeira:** Você pede a um apoiador uma doação em dinheiro, de caráter beneficente.
+- **Parcerias em espécie:** Um parceiro ajuda o seu projeto contribuindo com bens ou serviços.
 
-**Hubs should follow their local/national regulations related to charitable work and donations.** Donations and partnerships should not be undertaken with organizations and individuals directly engaged in: arms or weapons manufacturing, gambling, human rights abuses, pornography or tobacco manufacturing.
+**Os Hubs devem seguir a legislação local/nacional sobre trabalho beneficente e doações.** Não se devem aceitar doações nem firmar parcerias com organizações e pessoas diretamente envolvidas em: fabricação de armas, jogos de azar, violações de direitos humanos, pornografia ou fabricação de tabaco.
 
-Hubs are allowed to partner with companies, NGOs and initiatives that are led by Hub members or any Global Shapers or Alumni from another Hub. **To ensure that there is no conflict of interest, the decision to enter into such a partnership should be voted by the Hub and passed by consensus**. At any moment, members can raise flags about a perceived conflict or process-oriented concerns with the advisory council or HQ (via the Community Manager).
+Os Hubs podem firmar parcerias com empresas, ONGs e iniciativas lideradas por membros do Hub ou por quaisquer Global Shapers ou Alumni de outro Hub. **Para garantir que não haja conflito de interesses, a decisão de firmar esse tipo de parceria deve ser votada pelo Hub e aprovada por consenso**. A qualquer momento, os membros podem levantar preocupações sobre um possível conflito ou sobre o processo junto ao Advisory Council ou à sede (por meio do Community Manager).
 
-Here are various ways to establish partnerships with the Global Shapers Community:
+Estas são algumas formas de estabelecer parcerias com a Global Shapers Community:
 
-- **Provide Access to Resources:** Offer tools, technology, financial resources, mentorship, or other support that can empower Global Shapers in their projects and initiatives.
-- **Propose Scalable Initiatives:** Suggest local projects or global campaigns that Hubs can adopt and scale to maximize impact.
-- **Support Youth-Led Innovation:** Become a donor and mentor of the Global Shapers Innovation Prize, helping accelerate solutions developed by young leaders in key areas.
-- **Integrate Youth into Events:** Involve young people in sessions and speaking roles during events to ensure their perspectives are represented on global stages.
-- **Sponsor Events and Campaigns:** Sponsor events, initiatives, or campaigns led by Global Shapers, enhancing visibility and aligning with youth-driven impact.
-- **Co-Host Collaborative Events:** Co-host workshops, webinars, training sessions, or events with Global Shapers, focusing on skills development, leadership training, or other areas of mutual interest.
-- **Collaborate on Research and Thought Leadership:** Partner with Global Shapers on research projects or thought leadership efforts to highlight the importance of youth perspectives on key global issues.
-- **Facilitate Intergenerational Mentorship:** Organize "Meet the Leader" sessions to promote mentorship and knowledge-sharing between established leaders and young innovators.
-- **Expand the Global Shapers Network:** Nominate a Founding Curator to establish a Hub in city where there is none.
+- **Oferecer acesso a recursos:** Oferecer ferramentas, tecnologia, recursos financeiros, mentoria ou outro tipo de apoio que fortaleça os Global Shapers nos seus projetos e iniciativas.
+- **Propor iniciativas escaláveis:** Sugerir projetos locais ou campanhas globais que os Hubs possam adotar e ampliar para maximizar o impacto.
+- **Apoiar a inovação liderada por jovens:** Tornar-se doador e mentor do Global Shapers Innovation Prize, ajudando a acelerar soluções desenvolvidas por jovens líderes em áreas-chave.
+- **Integrar jovens aos eventos:** Envolver jovens em sessões e como palestrantes em eventos, garantindo que as suas perspectivas estejam representadas nos palcos globais.
+- **Patrocinar eventos e campanhas:** Patrocinar eventos, iniciativas ou campanhas lideradas por Global Shapers, ganhando visibilidade e se alinhando ao impacto gerado pelos jovens.
+- **Co-organizar eventos:** Co-organizar workshops, webinars, capacitações ou eventos com os Global Shapers, com foco em desenvolvimento de habilidades, formação de lideranças ou outras áreas de interesse comum.
+- **Colaborar em pesquisas e produção de conhecimento:** Fazer parceria com os Global Shapers em projetos de pesquisa ou de produção de conhecimento que destaquem a importância da perspectiva dos jovens sobre questões globais.
+- **Promover a mentoria intergeracional:** Organizar sessões "Meet the Leader" para promover a mentoria e a troca de conhecimento entre líderes consolidados e jovens inovadores.
+- **Expandir a rede dos Global Shapers:** Indicar um Founding Curator para criar um Hub em uma cidade onde ainda não exista.
 
-### Step-by-step to Approaching Potential Partners { #step-by-step-to-approaching-potential-partners }
+### Passo a passo para abordar possíveis parceiros { #step-by-step-to-approaching-potential-partners }
 
-1. **Define the Type of Partner you Need:** Assess what the Hub should get from this partnership, how to measure success for this partnership, whether it is time-bounded or long-term, what the Hub has to offer to the partner, and what are the brand cost/benefits for both parties.
-2. **Do your Research:** Look for an organization that shares the same goals and purpose as your Hub project. Shared values are crucial for the success of a partnership. Start with local organizations.
-3. **Assess the Potential Partner’s Strengths:**Consider the possibilities for financial or in-kind support and think about what you can offer each other. A partnership is a win-win relationship.
-4. **Contact Potentoal Partners:** It is always best to be introduced rather than cold-calling. When reaching out, include information about the Global Shapers Community and your Hub, a short description of the project, potential partnership opportunities, and a proposition of what each party can contribute.
-5. **Formalize the Agreement:** After agreeing to partner, clarify roles and responsibilities of each party through a [Memorandum of Understanding](https://weforum.ent.box.com/s/cvmqejo6su2v6fva9jm43vrz7t776mcx) or formal grant agreement. Watch this tutorial on [how to write a grant proposal](https://grantspace.org/resources/knowledge-base/grant-proposals/) (often used for financial contributions).
-6. **Maintain the Relationship:** Regularly update your partners on the project they're involved in and maintain the personal relationships within the organization.
+1. **Defina o tipo de parceiro de que você precisa:** Avalie o que o Hub deve obter com essa parceria, como medir o seu sucesso, se ela terá prazo definido ou será de longo prazo, o que o Hub tem a oferecer ao parceiro e quais são os custos e benefícios de imagem para os dois lados.
+2. **Pesquise:** Procure uma organização que compartilhe os mesmos objetivos e propósito do projeto do seu Hub. Valores em comum são fundamentais para o sucesso de uma parceria. Comece pelas organizações locais.
+3. **Avalie os pontos fortes do possível parceiro:** Considere as possibilidades de apoio financeiro ou em espécie e pense no que vocês podem oferecer uns aos outros. Uma parceria é uma relação em que todos ganham.
+4. **Entre em contato com possíveis parceiros:** É sempre melhor ser apresentado do que fazer um contato frio. Ao entrar em contato, inclua informações sobre a Global Shapers Community e o seu Hub, uma breve descrição do projeto, possíveis oportunidades de parceria e uma proposta do que cada parte pode contribuir.
+5. **Formalize o acordo:** Depois de acertada a parceria, deixe claros os papéis e as responsabilidades de cada parte por meio de um [Memorando de Entendimento](https://weforum.ent.box.com/s/cvmqejo6su2v6fva9jm43vrz7t776mcx) ou de um acordo formal de financiamento. Assista a este tutorial sobre [como escrever uma proposta de financiamento](https://grantspace.org/resources/knowledge-base/grant-proposals/) (muito usada para contribuições financeiras).
+6. **Mantenha o relacionamento:** Atualize os seus parceiros regularmente sobre o projeto de que participam e mantenha as relações pessoais dentro da organização.
 
-### Additional Tips { #additional-tips }
+### Dicas adicionais { #additional-tips }
 
-- **Register Your Hub as a Non-Profit or Secure a Fiscal Sponsor:** This will enable you to receive grants or company sponsorship. To establish your Hub as a legal entity or nonprofit, you will need to have strict governance and financial controls in place and Hub members who are willing to commit time and energy to the administration of the Hub. This process is different in every country. If this is not feasible in your country, look for a fiscal sponsor (a legal entity or NGO with a bank account that will accept and disperse funds on your behalf. Fiscal sponsors usually charge 5-10% of your grant for their service). To get started, reach out to see if Hubs nearby have experience receiving grant funding. Be advised that this process can take longer than anticipated and set clear expectations with potential donors on your ability to receive funds.
-- **Create a Fundraising Committee:** Clear roles and responsibilities help with fundraising. Recruit members with fundraising expertise.
-- **Clarify the Issues Your Hub Will Focus On:** Tailor your approach to potential sponsors by connecting your Hub’s mission with local challenges.
-- **Set a Timeline and Realistic Budget:** Develop a plan for allocating resources and a detailed budget. For example, if you require a funder to sponsor your project with a six-month timeline, develop a plan for allocating resources accordingly. Drafting a detailed budget will be useful to estimate costs and show funders you are committed to transparency.
-- **Search for Grants:** Conduct research on corporate and foundation websites for funding opportunities. In some countries, there are websites that provide a search directory for grants. [Foundation Centre](http://foundationcenter.org/products/foundation-directory-online) hosts databases that allow you to look for available grants by issue area. [Watch this webinar](http://grantspace.org/training/courses/introduction-to-finding-grants) on how to begin a grant search.
-- **Storytelling is Crucial:** Build a narrative around your Hub to inspire and maintain the interest of donors. By encouraging donors to become part of your story, you can create a sense of ownership and compel them to want to work with you. [Read more](https://www.causevox.com/blog/how-to-get-started-in-storytelling-for-fundraising-cara-jones-interview/) about the power of storytelling for a social cause.
-- **Draft a Strong Proposal:** Create a general template and adapt it based on funder preferences. Use resources like [Grant Space](https://grantspace.org/) for a [tutorial on how to write a proposal](https://grantspace.org/training/introduction-to-proposal-writing/) and review [grant proposal examples](https://grantspace.org/resources/sample-documents/). If helpful, ask Global Shapers HQ for an email template to send to potential partners or sponsors.
-- **Ask for In-Kind Contributions:** Requesting meeting spaces from local universities, cafés, co-working spaces, or museums can significantly reduce costs.
-- **Make a Good Impression:** Research potential donors thoroughly and present a clear and concise pitch highlighting your Hub’s expertise and achievements. Develop a clear ask around what your Hub project needs: for example, particular resources, in-kind sponsorship, a specific amount or endorsement. During the meeting be professional, present the Global Shapers Community and what makes your Hub unique, as well its proven track record of projects and achievements. After the meeting send a thank you note or email to participants with follow-up items and next steps.
+- **Registre o seu Hub como organização sem fins lucrativos ou consiga um patrocinador fiscal:** Isso permitirá que vocês recebam doações ou patrocínio de empresas. Para constituir o Hub como pessoa jurídica ou organização sem fins lucrativos, vocês precisarão de governança e controles financeiros rigorosos e de membros dispostos a dedicar tempo e energia à administração do Hub. Esse processo é diferente em cada país. Se não for viável no seu país, procure um patrocinador fiscal (uma pessoa jurídica ou ONG com conta bancária que receba e repasse recursos em nome de vocês; os patrocinadores fiscais costumam cobrar de 5 a 10% do valor recebido pelo serviço). Para começar, pergunte aos Hubs próximos se eles têm experiência em receber financiamento. Saiba que esse processo pode levar mais tempo do que o previsto e alinhe expectativas claras com os possíveis doadores sobre a capacidade de vocês de receber recursos.
+- **Crie um comitê de captação de recursos:** Papéis e responsabilidades claros ajudam na captação. Recrute membros com experiência em captação de recursos.
+- **Deixe claras as questões em que o seu Hub vai focar:** Adapte a abordagem a cada possível patrocinador, conectando a missão do seu Hub aos desafios locais.
+- **Defina um cronograma e um orçamento realista:** Elabore um plano de alocação de recursos e um orçamento detalhado. Por exemplo, se você precisa que um financiador patrocine o seu projeto com um cronograma de seis meses, elabore um plano de alocação de recursos de acordo. Um orçamento detalhado ajuda a estimar custos e mostra aos financiadores o compromisso de vocês com a transparência.
+- **Procure editais e financiamentos:** Pesquise oportunidades de financiamento nos sites de empresas e fundações. Em alguns países, existem sites com diretórios de busca de financiamentos. O [Foundation Centre](http://foundationcenter.org/products/foundation-directory-online) mantém bases de dados que permitem buscar financiamentos disponíveis por área temática. [Assista a este webinar](http://grantspace.org/training/courses/introduction-to-finding-grants) sobre como começar a buscar financiamentos.
+- **Contar histórias é fundamental:** Construa uma narrativa em torno do seu Hub para inspirar os doadores e manter o seu interesse. Ao convidar os doadores a fazer parte da sua história, você cria um senso de pertencimento e faz com que eles queiram trabalhar com vocês. [Leia mais](https://www.causevox.com/blog/how-to-get-started-in-storytelling-for-fundraising-cara-jones-interview/) sobre o poder do storytelling para uma causa social.
+- **Escreva uma proposta forte:** Crie um modelo geral e adapte-o às preferências de cada financiador. Use recursos como o [Grant Space](https://grantspace.org/) para ver um [tutorial sobre como escrever uma proposta](https://grantspace.org/training/introduction-to-proposal-writing/) e consulte [exemplos de propostas de financiamento](https://grantspace.org/resources/sample-documents/). Se for útil, peça à sede dos Global Shapers um modelo de e-mail para enviar a possíveis parceiros ou patrocinadores.
+- **Peça contribuições em espécie:** Pedir espaços para reuniões a universidades, cafés, coworkings ou museus locais pode reduzir bastante os custos.
+- **Cause uma boa impressão:** Pesquise bem os possíveis doadores e apresente um pitch claro e conciso, destacando a experiência e as conquistas do seu Hub. Deixe claro o que o projeto do Hub precisa: por exemplo, recursos específicos, patrocínio em espécie, um valor determinado ou um apoio institucional. Durante a reunião, seja profissional, apresente a Global Shapers Community e o que torna o seu Hub único, além do seu histórico comprovado de projetos e conquistas. Depois da reunião, envie uma mensagem ou e-mail de agradecimento aos participantes, com os pontos de acompanhamento e os próximos passos.
 
-**Be Realistic About What the Hub Can Provide:** Examples include: Build visibility for the partner by sharing the story of your partnership on Forum Spaces and social media adding their logo to materials created by the Hub around the topic of the collaboration; offer the Hub's time and expertise while being realistic with your volunteer hours.
+**Seja realista sobre o que o Hub pode oferecer:** Por exemplo: dar visibilidade ao parceiro compartilhando a história da parceria no Forum Spaces e nas redes sociais, incluindo o logotipo dele nos materiais criados pelo Hub sobre o tema da colaboração; oferecer o tempo e a experiência do Hub, sendo realista quanto às horas de voluntariado.
 
-- **Don’t sell yourselves short.** Don’t be afraid to negotiate and don’t underestimate the value a collaboration with your Hub and young changemakers can provide to a partner.
-- **Be sure to consult all Shapers in the Hub before engaging in a partnership.** Don’t rush into a partnership. Take the time to hear other Hub members opinions, ideas and concerns about the partnership, the partner or the project before creating a formal agreement. Having internal buy-in will facilitate the delivery of a successful partnership.
-- **Don’t skip documentation** or it may result in issues for the Hub. Keep track of the interactions with your partner in writing so that you have a record of what you agreed. If you have a call, send a summary email with the key elements of your conversation.
-- **Consider your timing** when reaching out to partners for monetary contributions. Most companies and organization have a set budget and financial cycle for giving grants.
-- **Hubs must conform to the non-governmental and charitable donations regulations and laws in their local jurisdiction.** Foundation Centre hosts databases that allow you to look for available grants by issue area.
+- **Não se subestime.** Não tenha medo de negociar e não subestime o valor que uma colaboração com o seu Hub e com jovens agentes de mudança pode trazer a um parceiro.
+- **Consulte todos os Shapers do Hub antes de firmar uma parceria.** Não tenha pressa. Reserve tempo para ouvir as opiniões, ideias e preocupações dos outros membros do Hub sobre a parceria, o parceiro ou o projeto antes de formalizar um acordo. Ter o apoio interno facilita o sucesso da parceria.
+- **Não deixe de documentar**, ou isso poderá causar problemas para o Hub. Registre por escrito as interações com o parceiro, para ter um histórico do que foi combinado. Se tiver uma ligação, envie um e-mail com um resumo dos principais pontos da conversa.
+- **Pense no momento certo** para procurar parceiros pedindo contribuições financeiras. A maioria das empresas e organizações tem um orçamento definido e um ciclo financeiro para conceder financiamentos.
+- **Os Hubs devem seguir as normas e leis sobre doações beneficentes e organizações não governamentais da sua jurisdição local.** O Foundation Centre mantém bases de dados que permitem buscar financiamentos disponíveis por área temática.
 
-### Fundraising Don'ts { #fundraising-donts }
+### O que não fazer na captação de recursos { #fundraising-donts }
 
-- **No Pursuit of Commercial Interests:** All profits must be re-invested into Hub projects.
-- **Use Your Hub Logo Only:** Do not use World Economic Forum or Global Shapers Community logos in marketing materials.
-- **No Offering Benefits Beyond the Hub:** Hubs should not offer benefits related to another Hub, the Global Shapers Community, or the World Economic Forum.
+- **Nada de buscar interesses comerciais:** Todo lucro deve ser reinvestido nos projetos do Hub.
+- **Use apenas o logotipo do seu Hub:** Não use os logotipos do Fórum Econômico Mundial nem da Global Shapers Community em materiais de divulgação.
+- **Não ofereça benefícios que vão além do Hub:** Os Hubs não devem oferecer benefícios relacionados a outro Hub, à Global Shapers Community ou ao Fórum Econômico Mundial.
 
-### Hub Partnership Examples { #hub-partnership-examples }
+### Exemplos de parcerias de Hubs { #hub-partnership-examples }
 
-**Partnering with an NGO:** Led by the Amsterdam Hub, the cross-Hub collaboration [Shaping Fashion](https://toplink.weforum.org/initiatives/explore/a0s0X000008uv8PQAQ/overview) has partnered with the non-governmental organization [Fashion Revolution](https://www.fashionrevolution.org/). Local teams of industry experts from Fashion Revolution help Hubs organize different events such as clothe swaps, workshops and film screenings around Fashion Revolution week every year in April with the goal of creating a citizen movement for sustainable fashion. The Hub and Fashion Revolution have co-created resources, co-written articles (see [Fashion Revolution Week: Global Shapers make their mark](https://www.fashionrevolution.org/fashion-revolution-week-global-shapers-make-their-mark/)), and promoted their work across their communication channels (see [Fashion Revolution Impact Report 2019](https://issuu.com/fashionrevolution/docs/fashionrevolution_impactreport_2019_highres/23)).
+**Parceria com uma ONG:** Liderada pelo Amsterdam Hub, a colaboração entre Hubs [Shaping Fashion](https://toplink.weforum.org/initiatives/explore/a0s0X000008uv8PQAQ/overview) firmou parceria com a organização não governamental [Fashion Revolution](https://www.fashionrevolution.org/). Equipes locais de especialistas do setor ligados à Fashion Revolution ajudam os Hubs a organizar diferentes eventos, como trocas de roupas, workshops e sessões de filmes, durante a Fashion Revolution Week, todo ano em abril, com o objetivo de criar um movimento cidadão pela moda sustentável. O Hub e a Fashion Revolution criaram materiais em conjunto, escreveram artigos juntos (veja [Fashion Revolution Week: Global Shapers make their mark](https://www.fashionrevolution.org/fashion-revolution-week-global-shapers-make-their-mark/)) e divulgaram o trabalho nos seus canais de comunicação (veja o [Fashion Revolution Impact Report 2019](https://issuu.com/fashionrevolution/docs/fashionrevolution_impactreport_2019_highres/23)).
 
-- **What Works Well:** As both the organization and the Hub work with volunteers, there is a common understanding of expectations.
-- **What Could be Improved:** There are sometimes issues regarding commitment and continuity because both organizations work with volunteers. In the long run, the partnership will need to be formalized with the creation of an MOU.
-- **Additional Tip:** For cross-Hub collaborations, please contact your community manager to determine whether or not an MOU should be at the Hub level or with the Global Shapers Community.
+- **O que funciona bem:** Como tanto a organização quanto o Hub trabalham com voluntários, há um entendimento comum das expectativas.
+- **O que poderia melhorar:** Às vezes há problemas de comprometimento e continuidade, porque as duas organizações trabalham com voluntários. No longo prazo, a parceria precisará ser formalizada com a criação de um memorando de entendimento (MOU).
+- **Dica adicional:** Em colaborações entre Hubs, entre em contato com o seu Community Manager para definir se o MOU deve ser firmado no nível do Hub ou com a Global Shapers Community.
 
-**Partnering with a University:** The Geneva Hub created an informal partnership with the [University of Geneva](https://www.unige.ch/) to offer financial literacy workshops through their project [FinLit](https://toplink.weforum.org/initiatives/explore/a0s0X0000097c8vQAA/overview). Participating students, mainly from the International Organizations MBA programme, were highly engaged in the material and grateful for the additional courses provided by FinLit. The university received the time and expertise of the Shapers, while the Hub gained exposure and was able to recruit new members.
+**Parceria com uma universidade:** O Geneva Hub firmou uma parceria informal com a [Universidade de Genebra](https://www.unige.ch/) para oferecer workshops de educação financeira por meio do projeto [FinLit](https://toplink.weforum.org/initiatives/explore/a0s0X0000097c8vQAA/overview). Os estudantes participantes, a maioria do MBA em Organizações Internacionais, se engajaram bastante com o conteúdo e ficaram gratos pelos cursos adicionais oferecidos pelo FinLit. A universidade recebeu o tempo e a experiência dos Shapers, enquanto o Hub ganhou visibilidade e conseguiu recrutar novos membros.
 
-- **What Worked Well:** The workshops provided access to a new network for the Hub.
-- **What Could Have Been Improved:** The Geneva Hub is a legally registered association, which would have allowed for the establishment of a strong formal partnership. By developing a legal agreement with the university, the Hub could have explored the possibility of financial compensation for their contribution to the curriculum.
-- **Additional Tip:** Academia has more structured cycles of work, so integrating a new module into the programme needs to coincide with their schedule. It’s important to consider the project and financial cycles of any organization or company.
+- **O que funcionou bem:** Os workshops deram ao Hub acesso a uma nova rede.
+- **O que poderia ter sido melhor:** O Geneva Hub é uma associação legalmente registrada, o que permitiria estabelecer uma parceria formal sólida. Com um acordo jurídico com a universidade, o Hub poderia ter explorado a possibilidade de ser remunerado pela sua contribuição ao currículo.
+- **Dica adicional:** O meio acadêmico tem ciclos de trabalho mais estruturados, então a inclusão de um novo módulo no programa precisa coincidir com o calendário da instituição. É importante levar em conta os ciclos de projetos e financeiros de qualquer organização ou empresa.
 
-**Partnering with Governments:** The Guadalajara Hub partnered with the city’s Secretariat of Mobility to raise awareness about sustainable mobility under their project [Citizen Sidewalk](https://toplink.weforum.org/initiatives/explore/a0s0X00000H9dIiQAJ/overview). The project participants led the construction of a sidewalk in an area of the city that incurs a high number of accidents. The government issued a permit for the Hub to close some streets during the construction phase, provided mobility officers and safety equipment to protect participants working in the street. The Hub also partnered with other NGOs to secure other types of resources.
+**Parceria com governos:** O Guadalajara Hub firmou parceria com a Secretaria de Mobilidade da cidade para conscientizar sobre mobilidade sustentável por meio do projeto [Citizen Sidewalk](https://toplink.weforum.org/initiatives/explore/a0s0X00000H9dIiQAJ/overview). Os participantes do projeto lideraram a construção de uma calçada em uma área da cidade com alto número de acidentes. O governo concedeu ao Hub uma licença para fechar algumas ruas durante a obra e forneceu agentes de trânsito e equipamentos de segurança para proteger os participantes que trabalhavam na rua. O Hub também fez parcerias com outras ONGs para obter outros tipos de recursos.
 
-- **What Worked Well:** The government was very engaged in the project as the work the Shapers did directly aligned with their objectives. It was a way to move forward and bring attention to the issue that there was currently little budget for.
-- **What Could Have Been Improved:** More detailed objectives and asks could have resulted in a greater outcome of the project.
-- **Additional Tip:** Working with government can require significant time and resources, and often entails going through several official procedures. Remember to plan additional time when planning a project with government.
+- **O que funcionou bem:** O governo se envolveu bastante no projeto, porque o trabalho dos Shapers estava diretamente alinhado aos seus objetivos. Foi uma forma de avançar e chamar a atenção para um problema que tinha pouco orçamento na época.
+- **O que poderia ter sido melhor:** Objetivos e pedidos mais detalhados poderiam ter gerado um resultado ainda maior.
+- **Dica adicional:** Trabalhar com governos pode exigir bastante tempo e recursos, e muitas vezes envolve vários trâmites oficiais. Lembre-se de prever tempo extra ao planejar um projeto com o governo.
 
-### How Can You Help? { #how-can-you-help }
+### Como você pode ajudar? { #how-can-you-help }
 
-Our Partnerships team actively pursues relationship opportunities that advance the Community and increase our impact. The best way for Hubs to help our efforts is to actively tell your story:
+A nossa equipe de Parcerias busca ativamente oportunidades de relacionamento que fortaleçam a comunidade e ampliem o nosso impacto. A melhor forma de os Hubs ajudarem é contar ativamente a sua história:
 
-- [Upload your projects to Forum Spaces](hub-projects-and-reporting.md) and inform your Community Managers of project developments.
-- Promote your Hub and its activities, projects and impact in your local community to build awareness of the Global Shapers Community.
-- Inform the team of any partnership leads and facilitate those connections. Consult your Community Manager before initiating any discussion or agreement.
+- [Cadastre os seus projetos no Forum Spaces](hub-projects-and-reporting.md) e informe o seu Community Manager sobre a evolução dos projetos.
+- Divulgue o seu Hub e as suas atividades, projetos e impacto na sua comunidade local, para tornar a Global Shapers Community mais conhecida.
+- Informe a equipe sobre possíveis parcerias e facilite essas conexões. Consulte o seu Community Manager antes de iniciar qualquer conversa ou acordo.
 
-[Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
+[Voltar à página inicial](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }

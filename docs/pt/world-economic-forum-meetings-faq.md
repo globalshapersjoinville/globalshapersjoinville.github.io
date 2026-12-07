@@ -1,168 +1,165 @@
 ---
-title: World Economic Forum Meetings FAQ
+title: Perguntas Frequentes sobre as Reuniões do Fórum Econômico Mundial
 source_url: https://new.express.adobe.com/webpage/E85xn7B1g3Jpm
 source_id: E85xn7B1g3Jpm
 scraped_at: '2026-12-07'
-description: 'Last update: 14 August 2023'
+description: 'Última atualização: 14 de agosto de 2023'
+translated: true
 translation_of_hash: 81344d9491357360
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/29ec555c-64a1-4ede-80f6-b5d79572cda8.jpg){ .gsc-hero-bg }
 
-# World Economic Forum Meetings FAQ
+# Perguntas Frequentes sobre as Reuniões do Fórum Econômico Mundial
 
-<p class="gsc-hero-subtitle">Last update: 14 August 2023</p>
+<p class="gsc-hero-subtitle">Última atualização: 14 de agosto de 2023</p>
 
 </div>
 
-**Open Applications: [Annual Meeting 2024 (Open 20 August - 20 September 2023)](https://wefglobal.eu.qualtrics.com/jfe/form/SV_43mVOlkhg2lOv3g?utm_source=sfmc&utm_medium=email&utm_campaign=2809319_Am24ApplicationAnnouncement&utm_term=&emailType=%e2%80%8b&ske=MDAxNjgwMDAwME1OaXJYQUFU)**
+**Inscrições abertas: [Reunião Anual 2024 (de 20 de agosto a 20 de setembro de 2023)](https://wefglobal.eu.qualtrics.com/jfe/form/SV_43mVOlkhg2lOv3g?utm_source=sfmc&utm_medium=email&utm_campaign=2809319_Am24ApplicationAnnouncement&utm_term=&emailType=%e2%80%8b&ske=MDAxNjgwMDAwME1OaXJYQUFU)**
 
-#### The World Economic Forum believes that progress happens by bringing together people from all walks of life who have the drive and the influence to create change. { #the-world-economic-forum-believes-that-progress-happens-by-bringing-together-people-from-all-walks-of-life-who-have-the-drive-and-the-influence-to-create-change }
+#### O Fórum Econômico Mundial acredita que o progresso acontece quando reunimos pessoas de todas as origens que têm a motivação e a influência para gerar mudanças. { #the-world-economic-forum-believes-that-progress-happens-by-bringing-together-people-from-all-walks-of-life-who-have-the-drive-and-the-influence-to-create-change }
 
-Global Shapers have a important role to play in shaping the global agenda, ensuring that the voices of young people are heard and acted upon at World Economic Forum Meetings and beyond. Are you considering applying to an upcoming Forum meeting? Below are the answers to the frequently asked questions on the application and selection processes.
+Os Global Shapers têm um papel importante na definição da agenda global, garantindo que as vozes dos jovens sejam ouvidas e levadas em conta nas reuniões do Fórum Econômico Mundial e além delas. Está pensando em se candidatar a uma próxima reunião do Fórum? Veja abaixo as respostas às perguntas mais frequentes sobre os processos de candidatura e seleção.
 
-#### Application Criteria { #application-criteria }
+#### Critérios de candidatura { #application-criteria }
 
-**1. WHAT MAKES A SUCCESSFUL APPLICANT?**
+**1. O QUE FAZ UM CANDIDATO SER SELECIONADO?**
 
-We're looking for Shapers who:
+Procuramos Shapers que:
 
-- understand the mission of the Global Shapers Community as articulated in our [Charter](global-shapers-community-charter.md)
-- respect and live up to our [Charter](global-shapers-community-charter.md), [Membership Committments](global-shapers-community-charter.md#membership-commitments) and [Responsible Behaviour](global-shapers-community-charter.md)
-- improve the state of the world by contributing to their hub’s local projects and activities
-- can advance the theme of the meeting and provide insights on relevant thematic areas
-- can articulate their expertise and how this opportunity will strengthen their impact
-- will not age out from the by the Annual Meeting (turn 33 or 30 [depending on joining date](membership-journey.md))
+- entendam a missão da Global Shapers Community, conforme descrita na nossa [Carta](global-shapers-community-charter.md)
+- respeitem e cumpram a nossa [Carta](global-shapers-community-charter.md), os [compromissos dos membros](global-shapers-community-charter.md#membership-commitments) e as regras de [Conduta Responsável](global-shapers-community-charter.md)
+- melhorem o estado do mundo contribuindo para os projetos e atividades locais do seu Hub
+- possam fazer avançar o tema da reunião e contribuir com visões sobre as áreas temáticas relevantes
+- saibam explicar a sua especialidade e como essa oportunidade vai fortalecer o seu impacto
+- não ultrapassem o limite de idade até a Reunião Anual (completar 33 ou 30 anos, [conforme a data de entrada](membership-journey.md))
 
-**2. WHAT EVENTS CAN I APPLY TO?**
+**2. A QUAIS EVENTOS POSSO ME CANDIDATAR?**
 
-The Forum convenes two annual meetings and several regional summits a year, bringing all stakeholders to the table. All Shapers listed on Toplink can apply given they will not age out from the Community by the meeting start. Only Shapers belonging to hubs within the respective region, are eligible to apply to regional summits.
+O Fórum realiza duas reuniões anuais e várias cúpulas regionais por ano, reunindo todas as partes interessadas. Todos os Shapers cadastrados no TopLink podem se candidatar, desde que não ultrapassem o limite de idade da comunidade até o início da reunião. Só Shapers de Hubs da respectiva região podem se candidatar às cúpulas regionais.
 
-**Open Applications:** **[Annual Meeting 2024 (Open 20 August - 20 September 2023)](https://wefglobal.eu.qualtrics.com/jfe/form/SV_43mVOlkhg2lOv3g?utm_source=sfmc&utm_medium=email&utm_campaign=2809319_Am24ApplicationAnnouncement&utm_term=&emailType=%e2%80%8b&ske=MDAxNjgwMDAwME1OaXJYQUFU)**
+**Inscrições abertas:** **[Reunião Anual 2024 (de 20 de agosto a 20 de setembro de 2023)](https://wefglobal.eu.qualtrics.com/jfe/form/SV_43mVOlkhg2lOv3g?utm_source=sfmc&utm_medium=email&utm_campaign=2809319_Am24ApplicationAnnouncement&utm_term=&emailType=%e2%80%8b&ske=MDAxNjgwMDAwME1OaXJYQUFU)**
 
-**3. WHERE CAN I APPLY?**
+**3. ONDE POSSO ME CANDIDATAR?**
 
-In order to make our event selection process more efficient and keep track of the hundreds of applications that we receive and review, we create a simple application form for all Shapers to complete. You will be asked to record a short video to complement your written application.
+Para tornar o processo de seleção de eventos mais eficiente e acompanhar as centenas de candidaturas que recebemos e analisamos, criamos um formulário de candidatura simples para todos os Shapers preencherem. Você vai precisar gravar um vídeo curto para complementar a sua candidatura escrita.
 
-**4. MY HUB IS NEW AND IS JUST GETTING STARTED. CAN I STILL APPLY?**
+**4. O MEU HUB É NOVO E ESTÁ SÓ COMEÇANDO. MESMO ASSIM POSSO ME CANDIDATAR?**
 
-Yes. We welcome new members and members of new hubs as well.
+Sim. Membros novos e membros de Hubs novos também são bem-vindos.
 
-**5. ARE CURATORS SELECTED OVER GLOBAL SHAPERS?**
+**5. OS CURATORS TÊM PREFERÊNCIA SOBRE OS GLOBAL SHAPERS?**
 
-No. Shapers and Curators have the same opportunity.
+Não. Shapers e Curators têm a mesma oportunidade.
 
-**6. I CAN ONLY COME FOR PART OF A MEETING. SHOULD I STILL APPLY?**
+**6. SÓ POSSO PARTICIPAR DE PARTE DA REUNIÃO. DEVO ME CANDIDATAR MESMO ASSIM?**
 
-No. Participants are required to stay for the whole event.
+Não. Os participantes devem ficar durante todo o evento.
 
-**7. I HAVE ATTENDED A FORUM MEETING BEFORE: DOES THAT MAKE IT LESS LIKELY THAT I WILL BE SELECTED AGAIN?**
+**7. JÁ PARTICIPEI DE UMA REUNIÃO DO FÓRUM. ISSO DIMINUI AS MINHAS CHANCES DE SER SELECIONADO DE NOVO?**
 
-While we try to prioritize those individuals who have not attended Forum meetings before, we also seek to bring the best and most diversified team possible. We therefore encourage everyone interested to apply.
+Embora tentemos priorizar quem nunca participou de reuniões do Fórum, também buscamos formar a melhor e mais diversa equipe possível. Por isso, incentivamos todos os interessados a se candidatar.
 
-**8. I APPLIED TO A FORUM MEETING BEFORE AND WAS NOT SELECTED. SHOULD I TRY AGAIN?**
+**8. JÁ ME CANDIDATEI A UMA REUNIÃO DO FÓRUM E NÃO FUI SELECIONADO. DEVO TENTAR DE NOVO?**
 
-Absolutely! As we seek to diversify the delegation to the greatest extent and also select Shapers in accordance with each Forum meeting’s theme, there are several reasons why an unsuccessful application may actually provide the balance needed in another application pool.
+Com certeza! Como buscamos diversificar ao máximo a delegação e também selecionar Shapers de acordo com o tema de cada reunião do Fórum, há vários motivos pelos quais uma candidatura não selecionada pode trazer justamente o equilíbrio necessário em outro grupo de candidatos.
 
-**9. DOES MY HUB NEED TO APPROVE MY APPLICATION?**
+**9. O MEU HUB PRECISA APROVAR A MINHA CANDIDATURA?**
 
-For transparency, you should inform your hub that you are applying. If selected, you will represent your **hub** at the event in addition to yourself. However, you **don't need permission** to apply. All active Shapers on TopLink are eligible. There is no limit to how many Shapers per hub may apply to attend an event.
+Por transparência, você deve avisar o seu Hub de que está se candidatando. Se for selecionado, você vai representar o seu **Hub** no evento, além de você mesmo. Mas você **não precisa de permissão** para se candidatar. Todos os Shapers ativos no TopLink são elegíveis. Não há limite de Shapers por Hub que podem se candidatar a um evento.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/01c3a721-ed1f-4d4d-8a15-a10a21cc9436.jpg){ loading=lazy width=2560 height=1706 }](assets/images/01c3a721-ed1f-4d4d-8a15-a10a21cc9436.jpg)
 </figure>
 
-#### Application Video { #application-video }
+#### Vídeo de candidatura { #application-video }
 
-**10. WHY DO YOU ASK APPLICANTS TO SUBMIT A VIDEO?**
+**10. POR QUE VOCÊS PEDEM QUE OS CANDIDATOS ENVIEM UM VÍDEO?**
 
-Videos allow us to understand how expressive, articulate and knowledgeable an applicant is. We share these videos with our Forum colleagues so that Shapers may be considered as speakers for sessions. The videos, along with applicant bios, give us a better understanding of how the Shaper will fit into our programme.
+Os vídeos nos permitem entender o quanto o candidato é expressivo, articulado e conhecedor do tema. Compartilhamos esses vídeos com colegas do Fórum, para que os Shapers possam ser considerados como palestrantes em sessões. Os vídeos, junto com as biografias dos candidatos, nos ajudam a entender melhor como o Shaper vai se encaixar na programação.
 
-**11. WHAT MAKES A GREAT APPLICATION VIDEO?**
+**11. O QUE FAZ UM ÓTIMO VÍDEO DE CANDIDATURA?**
 
-We like videos that are short, to the point, avoid clichés and demonstrate the impact you have in the world and your competency in a relevant subject matter. Avoid telling us about your awards and honors and instead focus on the work that you do and why it’s unique. Including numbers that demonstrate your impact is always helpful.
+Gostamos de vídeos curtos, objetivos, sem clichês, que mostrem o impacto que você gera no mundo e a sua competência em um tema relevante. Em vez de falar dos seus prêmios e honrarias, foque no trabalho que você faz e no que o torna único. Incluir números que mostrem o seu impacto sempre ajuda.
 
-Finally, some have chosen to submit art projects in lieu of first-person narrative videos. While we often enjoy these videos, they are in the end discouraged as they often fail to fulfill the stated objective. We also don’t recommend reading your message to the camera as this makes it difficult for us to determine how well someone speaks in a spontaneous exchange.
+Por fim, algumas pessoas optaram por enviar projetos artísticos em vez de vídeos narrados em primeira pessoa. Embora muitas vezes gostemos desses vídeos, eles não são recomendados, pois costumam não cumprir o objetivo proposto. Também não recomendamos ler a sua mensagem para a câmera, porque isso dificulta avaliar como a pessoa se expressa em uma conversa espontânea.
 
-You may be inspired (we were) by the submissions of successful applicants from past events:
+Você pode se inspirar (nós nos inspiramos) nos vídeos de candidatos selecionados em eventos anteriores:
 
-- [Yara Ghouth](https://www.youtube.com/watch?v=nt1aPN7O0AU), Jeddah Hub (World Economic Forum Annual Meeting 2023)
-- [Joseph Solis](https://drive.google.com/file/d/1Z85OYlOrQV4aBqVrX8Ze8e3WbhnUI5Ox/view), Chicago Hub (World Economic Forum Annual Meeting 2023)
-- [Arnold Sigauque](https://drive.google.com/file/d/1ltER0Hv-PZ5rR_Td4Rhh_mdsSv9dUcsL/view), Tshwane Hub (World Economic Forum Annual Meeting 2023)
-- [Fan Hongyi](https://www.youtube.com/watch?v=kU5O_YHudTA), Chengdu Hub (World Economic Forum Annual Meeting 2023)
-- [Brooke Hadeed](https://drive.google.com/file/d/1gsSUtSMWkSFsXnU-MXyKmGRKqCEa4R_I/view), Port of Spain Hub (World Economic Forum Annual Meeting 2023)
-- [Alexis Taylor](https://www.youtube.com/watch?v=M0yKHrIxsBo), Austin Hub (World Economic Forum Annual Meeting 2022)
+- [Yara Ghouth](https://www.youtube.com/watch?v=nt1aPN7O0AU), Jeddah Hub (Reunião Anual do Fórum Econômico Mundial 2023)
+- [Joseph Solis](https://drive.google.com/file/d/1Z85OYlOrQV4aBqVrX8Ze8e3WbhnUI5Ox/view), Chicago Hub (Reunião Anual do Fórum Econômico Mundial 2023)
+- [Arnold Sigauque](https://drive.google.com/file/d/1ltER0Hv-PZ5rR_Td4Rhh_mdsSv9dUcsL/view), Tshwane Hub (Reunião Anual do Fórum Econômico Mundial 2023)
+- [Fan Hongyi](https://www.youtube.com/watch?v=kU5O_YHudTA), Chengdu Hub (Reunião Anual do Fórum Econômico Mundial 2023)
+- [Brooke Hadeed](https://drive.google.com/file/d/1gsSUtSMWkSFsXnU-MXyKmGRKqCEa4R_I/view), Port of Spain Hub (Reunião Anual do Fórum Econômico Mundial 2023)
+- [Alexis Taylor](https://www.youtube.com/watch?v=M0yKHrIxsBo), Austin Hub (Reunião Anual do Fórum Econômico Mundial 2022)
 
-**12. HOW IMPORTANT IS THE QUALITY OF MY VIDEO?**
+**12. QUAL É A IMPORTÂNCIA DA QUALIDADE DO MEU VÍDEO?**
 
-You don’t need to contract Steven Spielberg or George Lucas to direct your video! We pay a lot of attention to the quality of your answer. A good video should demonstrate your strengths, expressiveness, abilities, experience and the impact you have. Be sure to respect the time limit. **If you submit a video longer than one minute, we will only watch the first 60 seconds.**
+Você não precisa contratar Steven Spielberg ou George Lucas para dirigir o seu vídeo! Damos muita atenção à qualidade da sua resposta. Um bom vídeo deve mostrar os seus pontos fortes, a sua expressividade, as suas habilidades, a sua experiência e o impacto que você gera. Respeite o limite de tempo. **Se você enviar um vídeo com mais de um minuto, assistiremos apenas aos primeiros 60 segundos.**
 
-**13. CAN I SUBMIT THE SAME VIDEO I'VE SUBMITTED FOR A DIFFERENT MEETING?**
+**13. POSSO ENVIAR O MESMO VÍDEO QUE ENVIEI PARA OUTRA REUNIÃO?**
 
-If you feel that the video represents your best effort to address the question then by all means feel free to re-submit.
+Se você acha que o vídeo é a sua melhor resposta à pergunta, fique à vontade para enviá-lo de novo.
 
-**14. WILL YOU PUBLISH MY VIDEO PUBLICLY?**
+**14. VOCÊS VÃO PUBLICAR O MEU VÍDEO?**
 
-Please email your Community Manager if you would not like to have your video published publicly.
+Envie um e-mail ao seu Community Manager se não quiser que o seu vídeo seja publicado.
 
-**15. CAN I FILM MY VIDEO IN A LANGUAGE OTHER THAN ENGLISH?**
+**15. POSSO GRAVAR O VÍDEO EM OUTRO IDIOMA ALÉM DO INGLÊS?**
 
-For World Economic Forum annual and regional meetings, we only accept videos in English unless stated otherwise.
+Para as reuniões anuais e regionais do Fórum Econômico Mundial, só aceitamos vídeos em inglês, salvo indicação em contrário.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/406f3a1b-8073-4f35-9e1b-3beefb980048.jpg){ loading=lazy width=2560 height=1706 }](assets/images/406f3a1b-8073-4f35-9e1b-3beefb980048.jpg)
 </figure>
 
-#### Selection Process { #selection-process }
+#### Processo de seleção { #selection-process }
 
-**16. WHO WILL REVIEW MY APPLICATION?**
+**16. QUEM VAI ANALISAR A MINHA CANDIDATURA?**
 
-Every application is reviewed at least twice by members of the Global Shapers Team, as well as colleagues from other World Economic Forum teams. If you are selected to attend an event, your video may also be shared with the Forum's Programme team who select speakers for relevant events. Please note, that applications from anyone who does not meet eligibility criteria (active Toplink profile, age, Hub under investigation) are not reviewed.
+Cada candidatura é analisada pelo menos duas vezes por membros da equipe dos Global Shapers e por colegas de outras equipes do Fórum Econômico Mundial. Se você for selecionado para um evento, o seu vídeo também pode ser compartilhado com a equipe de programação do Fórum, que escolhe os palestrantes dos eventos. Observe que candidaturas de quem não cumpre os critérios de elegibilidade (perfil ativo no TopLink, idade, Hub sob investigação) não são analisadas.
 
-**17. HOW WILL YOU REVIEW MY APPLICATION?**
+**17. COMO A MINHA CANDIDATURA SERÁ ANALISADA?**
 
-We watch your application video and read the information indicated in your application form, with special attention to your biography, job, position as well as the hub projects you are currently involved in. Based on the above, every application is rated on a scale from 1 to 5 by multiple reviewers. If your video doesn’t work, your application is rated 0 and isn’t considered.
+Assistimos ao seu vídeo de candidatura e lemos as informações do formulário, com atenção especial à sua biografia, trabalho e cargo, além dos projetos do Hub de que você participa atualmente. Com base nisso, cada candidatura recebe uma nota de 1 a 5 de vários avaliadores. Se o seu vídeo não funcionar, a candidatura recebe nota 0 e não é considerada.
 
-**18. HOW DO YOU MAKE THE FINAL SELECTION?**
+**18. COMO É FEITA A SELEÇÃO FINAL?**
 
-Following the ratings, we identify the highest scoring Shapers. We then undergo a second process towards final selection, which includes ensuring gender balance (gender balance and inclusion of gender-diverse persons), one Shaper per hub (exceptions may apply), region and country quotas, etc. Our goal is to put forward the strongest and most diversified representation possible.
+Depois das notas, identificamos os Shapers com as maiores pontuações. Em seguida, passamos por uma segunda etapa até a seleção final, que inclui garantir equilíbrio de gênero (equilíbrio de gênero e inclusão de pessoas de gêneros diversos), um Shaper por Hub (pode haver exceções), cotas por região e país etc. O nosso objetivo é formar a representação mais forte e diversa possível.
 
-**19. MY HUB IS UNDER INVESTIGATION BY THE ADVISORY COUNCIL. ARE WE ELIGIBLE?**
+**19. O MEU HUB ESTÁ SOB INVESTIGAÇÃO DO ADVISORY COUNCIL. SOMOS ELEGÍVEIS?**
 
-No. All Global Shapers must adhere to the high ethical standards outlined in our [Community Charter](global-shapers-community-charter.md) and demonstrate [Responsible Behaviour](global-shapers-community-charter.md). If your hub is under investigation for breaching any of these important protocols, event applications from your hub will not be considered for the Annual Meeting or any other Forum meetings, until the case is closed.
+Não. Todos os Global Shapers devem seguir os altos padrões éticos descritos na nossa [Carta da Comunidade](global-shapers-community-charter.md) e demonstrar [Conduta Responsável](global-shapers-community-charter.md). Se o seu Hub estiver sob investigação por violar algum desses protocolos importantes, as candidaturas a eventos vindas do seu Hub não serão consideradas para a Reunião Anual nem para outras reuniões do Fórum até que o caso seja encerrado.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/16ecfa40-6250-474b-9c11-3156c3440c08.jpg){ loading=lazy width=2560 height=1706 }](assets/images/16ecfa40-6250-474b-9c11-3156c3440c08.jpg)
 </figure>
 
-#### Post-Selection { #post-selection }
+#### Depois da seleção { #post-selection }
 
-**20. HOW WILL I FIND OUT IF I AM SELECTED?**
+**20. COMO VOU SABER SE FUI SELECIONADO?**
 
-We announce the selected Shapers for each meeting on TopLink and in the newsletter around a month after the call for applications has closed.
+Anunciamos os Shapers selecionados para cada reunião no TopLink e na newsletter cerca de um mês depois do encerramento da chamada.
 
-**21. WILL I RECEIVE FEEDBACK IF I AM NOT SELECTED?**
+**21. VOU RECEBER UM RETORNO SE NÃO FOR SELECIONADO?**
 
-Unfortunately, we don’t have the capacity to provide individualized feedback to unsuccessful applicants.
+Infelizmente, não temos capacidade de dar retorno individual aos candidatos não selecionados.
 
-**22. IF I AM SELECTED BUT LATER FIND THAT I CAN ONLY COME FOR PART OF THE MEETING, IS THIS OK?**
+**22. SE EU FOR SELECIONADO E DEPOIS DESCOBRIR QUE SÓ POSSO PARTICIPAR DE PARTE DA REUNIÃO, TUDO BEM?**
 
-Commitment is the value that underpins our community. Therefore, Shapers who cannot take part in the whole meeting will have to be uninvited so that others who can fully commit can attend.
+O compromisso é o valor que sustenta a nossa comunidade. Por isso, os Shapers que não puderem participar da reunião inteira terão o convite cancelado, para que outros que possam se comprometer totalmente participem.
 
-**23. IF I AM SELECTED, CAN MY SPOUSE OR PARTNER ATTEND AS WELL?**
+**23. SE EU FOR SELECIONADO, O MEU CÔNJUGE OU PARCEIRO TAMBÉM PODE IR?**
 
-Unfortunately resource constraints mean that we cannot accommodate spouses or partners.
+Infelizmente, por limitação de recursos, não é possível receber cônjuges ou parceiros.
 
-**24. WHAT IS MY RESPONSIBILITY AS A SHAPER ONCE SELECTED TO PARTICIPATE?**
+**24. QUAL É A MINHA RESPONSABILIDADE COMO SHAPER SELECIONADO?**
 
-We ask that you take part in all Shaper-specific events and sessions and conduct yourself as a representative for the entire community. Depending on the meeting’s theme, we may even ask you to join us as a panellist or discussion leader.
+Pedimos que você participe de todos os eventos e sessões específicos para Shapers e se comporte como representante de toda a comunidade. Dependendo do tema da reunião, podemos até convidar você para participar como palestrante ou mediador de discussões.
 
-**25. WILL THE FORUM COVER MY EXPENSES?**
+**25. O FÓRUM VAI COBRIR AS MINHAS DESPESAS?**
 
-Thanks to the generosity of the World Economic Forum, registration fees for Global Shapers delegations to Forum meetings are covered. Air travel and accommodation costs for those who request financial assistance may be provided, if funding is available. Priority will be given to Shapers with the greatest need. Visas, meals, travel insurance and other incidental expenses are the responsibility of attendees. Shapers who have the means to finance their travel and accommodation are strongly encouraged to do so as this helps us provide support to those who need it most.
+Graças à generosidade do Fórum Econômico Mundial, as taxas de inscrição das delegações de Global Shapers nas reuniões do Fórum são cobertas. Passagens aéreas e hospedagem podem ser oferecidas a quem pedir ajuda financeira, se houver recursos. A prioridade será dos Shapers que mais precisam. Vistos, refeições, seguro-viagem e outras despesas eventuais são de responsabilidade dos participantes. Os Shapers que têm condições de pagar a própria viagem e hospedagem são fortemente incentivados a fazê-lo, pois isso nos ajuda a apoiar quem mais precisa.

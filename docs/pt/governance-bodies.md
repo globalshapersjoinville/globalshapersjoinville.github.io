@@ -1,61 +1,58 @@
 ---
-title: Global Shapers Governance Bodies
+title: Órgãos de Governança dos Global Shapers
 source_url: https://new.express.adobe.com/webpage/LR5lUGIpitzvX
 source_id: LR5lUGIpitzvX
 scraped_at: '2026-12-07'
-description: 'Last update: July 2024'
+description: 'Última atualização: julho de 2024'
+translated: true
 translation_of_hash: 98ec7d99f33f68e9
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/a2faf7b2-2f84-41a9-896a-72f5a0eb8ad5.jpg){ .gsc-hero-bg }
 
-# Global Shapers Governance Bodies
+# Órgãos de Governança dos Global Shapers
 
-<p class="gsc-hero-subtitle">Last update: July 2024</p>
+<p class="gsc-hero-subtitle">Última atualização: julho de 2024</p>
 
 </div>
 
-#### Our community has an open and collaborative leadership model. In this guide you will find an overview of the main governing bodies that help us to achieve our goals. { #our-community-has-an-open-and-collaborative-leadership-model-in-this-guide-you-will-find-an-overview-of-the-main-governing-bodies-that-help-us-to-achieve-our-goals }
+#### A nossa comunidade tem um modelo de liderança aberto e colaborativo. Neste guia, você encontra uma visão geral dos principais órgãos de governança que nos ajudam a alcançar os nossos objetivos. { #our-community-has-an-open-and-collaborative-leadership-model-in-this-guide-you-will-find-an-overview-of-the-main-governing-bodies-that-help-us-to-achieve-our-goals }
 
-- [Foundation Board](#1-foundation-board): Sets the vision and high-level priorities of the community.
-- [Global Shapers HQ](#2-global-shapers-hq): Leads community operations as the executive.
-- [Advisory Council](advisory-council.md): Ensures members are directly involved in governance.
-- [Community Champions](#4-community-champions): Provide one-on-one support to hubs worldwide.
+- [Foundation Board](#1-foundation-board): Define a visão e as grandes prioridades da comunidade.
+- [Sede dos Global Shapers](#2-global-shapers-hq): Conduz as operações da comunidade como órgão executivo.
+- [Advisory Council](advisory-council.md): Garante que os membros participem diretamente da governança.
+- [Community Champions](#4-community-champions): Oferecem apoio individual aos Hubs no mundo todo.
 
 #### 1. Foundation Board { #1-foundation-board }
 
-Our community is governed by a board of directors that includes leaders from business, government, civil society and most importantly, the community itself. Our board meets twice a year, including at the World Economic Forum Annual Meeting and the Global Shapers Annual Meeting. Current members include:
+A nossa comunidade é governada por um conselho que reúne líderes do setor empresarial, do governo, da sociedade civil e, principalmente, da própria comunidade. O conselho se reúne duas vezes por ano, inclusive na Reunião Anual do Fórum Econômico Mundial e na Global Shapers Annual Meeting. Os membros atuais são:
 
 - [Klaus Schwab](https://toplink.weforum.org/people/001b0000002lzW2AAI/klaus-schwab), Founder and Executive Chairman, World Economic Forum
 - [David Rubenstein](https://toplink.weforum.org/people/001b0000002m4MeAAI/david-m-rubenstein), Co-Founder and Co-CEO, Carlyle Group
 - [Ellyn Shook](https://toplink.weforum.org/people/001b000002kfYz3AAE/ellyn-shook), Chief Leadership and Human Resources Officer, Accenture
 - [Jane Ittogi](https://toplink.weforum.org/people/001b0000005gFcfAAE/jane-ittogi), Chair, Tasek Jurong
 - [Noura Berrouba](https://toplink.weforum.org/people/001b000003rC5cWAAS/noura-berrouba), President, Council of Swedish Youth Organizations (Stockholm Hub)
-- [Olajumoke Adekeye](https://toplink.weforum.org/people/001b0000009eCyEAAU/olajumoke-adekeye), Founder, Young Business Agency (Alumni, Abuja Hub)
+- [Olajumoke Adekeye](https://toplink.weforum.org/people/001b0000009eCyEAAU/olajumoke-adekeye), Founder, Young Business Agency (Alumni, Abuja Hub)
 - [Tariq Al-Olaimy](https://toplink.weforum.org/people/001b000000P7BiSAAV/tariq-al-olaimy), Co-Founder, 3BL Associates (Alumni, Manama Hub)
 - [Thales Dantas](https://toplink.weforum.org/people/0010X00004A63idQAB/thales-dantas), Project Architect, Pre-Scouter.Inc (Florianopolis Hub)
 
-#### 2. Global Shapers HQ { #2-global-shapers-hq }
+#### 2. Sede dos Global Shapers { #2-global-shapers-hq }
 
-The Global Shapers Community is a non-profit organization registered in Geneva, Switzerland and hosted at the World Economic Forum. Our headquarters is operated by a small team that works in synergy with the extended team of the World Economic Forum Foundations. To learn more about the roles and responsibilities of the Global Shapers Team, [explore our Charter (Global Governance Section).](global-shapers-community-charter.md#global-governance)
+A Global Shapers Community é uma organização sem fins lucrativos registrada em Genebra, na Suíça, e sediada no Fórum Econômico Mundial. A nossa sede é operada por uma pequena equipe que trabalha em sintonia com a equipe ampliada das Fundações do Fórum Econômico Mundial. Para saber mais sobre os papéis e as responsabilidades da equipe dos Global Shapers, [consulte a nossa Carta (seção Global Governance).](global-shapers-community-charter.md#global-governance)
 
 - [Natalie Pierce](https://toplink.weforum.org/people/001b000003KIovBAAT/natalie-pierce), Head of the Global Shapers Community
-- [Albina Krasnodemska](https://toplink.weforum.org/people/001b000002kfRAiAAM/albina-krasnodemska), Europe and Eurasia / Growth and Engagement
-- [Christa Odinga-Svanteson](https://toplink.weforum.org/people/0016800000ICKHqAAP/christa-odinga-svanteson), Social Media and Public Engagement
-- [Karen Saez](https://toplink.weforum.org/people/001b000003cdmmWAAQ/karen-saez), Asia Pacific and South Asia / Impact Strategy
-- [Karine Sizorn](https://toplink.weforum.org/people/0010X000045mSNvQAM/karine-sizorn), Events Operations and Digital Activities
-- [Katie Hoeflinger](https://toplink.weforum.org/people/0010X00004nhCr1QAE/katie-hoeflinger), North America and Caribbean / Communications
-- [Kenza M'Haimdat](https://toplink.weforum.org/people/0016800000AftbLAAR/kenza-mhaimdat), Middle East and North Africa / Operations
-- [Miao Sun](https://toplink.weforum.org/people/0010X000045jeyZQAQ/miao-sun), Greater China and North Asia
-- [Micael Bermudez](https://toplink.weforum.org/people/001b0000002lzRUAAY/micael-bermudez), Latin America / Global Processes
-- [Raissa Kanku](https://toplink.weforum.org/people/0016800000AhXhZAAV/raissa-kanku), Africa / Community Experiences
-- [Sophia Simmons](https://toplink.weforum.org/people/0010X00004m3PdEQAU/sophia-simmons), Climate and Environmental Action
+- [Albina Krasnodemska](https://toplink.weforum.org/people/001b000002kfRAiAAM/albina-krasnodemska), Europa e Eurásia / Crescimento e Engajamento
+- [Christa Odinga-Svanteson](https://toplink.weforum.org/people/0016800000ICKHqAAP/christa-odinga-svanteson), Redes Sociais e Engajamento Público
+- [Karen Saez](https://toplink.weforum.org/people/001b000003cdmmWAAQ/karen-saez), Ásia-Pacífico e Sul da Ásia / Estratégia de Impacto
+- [Karine Sizorn](https://toplink.weforum.org/people/0010X000045mSNvQAM/karine-sizorn), Operações de Eventos e Atividades Digitais
+- [Katie Hoeflinger](https://toplink.weforum.org/people/0010X00004nhCr1QAE/katie-hoeflinger), América do Norte e Caribe / Comunicação
+- [Kenza M'Haimdat](https://toplink.weforum.org/people/0016800000AftbLAAR/kenza-mhaimdat), Oriente Médio e Norte da África / Operações
+- [Miao Sun](https://toplink.weforum.org/people/0010X000045jeyZQAQ/miao-sun), Grande China e Norte da Ásia
+- [Micael Bermudez](https://toplink.weforum.org/people/001b0000002lzRUAAY/micael-bermudez), América Latina / Processos Globais
+- [Raissa Kanku](https://toplink.weforum.org/people/0016800000AhXhZAAV/raissa-kanku), África / Experiências da Comunidade
+- [Sophia Simmons](https://toplink.weforum.org/people/0010X00004m3PdEQAU/sophia-simmons), Ação Climática e Ambiental
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/87e8bc4a-00ce-49ec-a2e0-c8cd5bf723b6.jpg){ loading=lazy width=2560 height=1782 }](assets/images/87e8bc4a-00ce-49ec-a2e0-c8cd5bf723b6.jpg)
@@ -63,13 +60,13 @@ The Global Shapers Community is a non-profit organization registered in Geneva, 
 
 #### 3. Advisory Council { #3-advisory-council }
 
-Our **Advisory Council** ensures Global Shapers are directly involved in our community’s governance. 15 Advisory Council members contribute 10-15 hours of volunteer time per month to uphold our values, strengthen our mission, oversee elections and improve community engagement. [Learn more](advisory-council.md) about the council and its members in 2024/2025.
+O nosso **Advisory Council** garante que os Global Shapers participem diretamente da governança da comunidade. Os 15 membros do Advisory Council dedicam de 10 a 15 horas de trabalho voluntário por mês para defender os nossos valores, fortalecer a nossa missão, supervisionar as eleições e melhorar o engajamento da comunidade. [Saiba mais](advisory-council.md) sobre o conselho e os seus membros em 2024/2025.
 
 #### 4. Community Champions { #4-community-champions }
 
-Our **Community Champions** extend the reach of our Advisory Council to all regions worldwide. Community Champions represent the most experienced Global Shapers, Founding Curators and Alumni in our network and provide one-on-one support to hubs. Acting in a position of trust, Community Champions address hub challenges and scale best practices to strengthen our activities and foster collaboration. [Learn more](https://spark.adobe.com/page/vjeXzJIwbpEja/) and meet your Community Champion!
+Os nossos **Community Champions** levam o alcance do Advisory Council a todas as regiões do mundo. Os Community Champions são os Global Shapers, Founding Curators e Alumni mais experientes da nossa rede e oferecem apoio individual aos Hubs. Em uma posição de confiança, os Community Champions ajudam a resolver desafios dos Hubs e a disseminar boas práticas, fortalecendo as nossas atividades e promovendo a colaboração. [Saiba mais](https://spark.adobe.com/page/vjeXzJIwbpEja/) e conheça o seu Community Champion!
 
-[Return to Homepage](index.md){ .md-button }
+[Voltar à página inicial](index.md){ .md-button }
 { .gsc-center }
 
 <figure class="gsc-window" markdown="span">

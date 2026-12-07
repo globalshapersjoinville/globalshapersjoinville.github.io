@@ -1,176 +1,172 @@
 ---
-title: SHAPEs and Retreats
+title: SHAPEs e Retiros
 source_url: https://new.express.adobe.com/webpage/21pjdIOF7HWZD
 source_id: 21pjdIOF7HWZD
 scraped_at: '2026-12-07'
-description: 'Last updated: July 2024'
+description: 'Última atualização: julho de 2024'
+translated: true
 translation_of_hash: bff078778d33330d
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
-
 <div class="gsc-hero" markdown>
 
 ![](assets/images/1ea8a3a9-9ab1-4e3a-8a80-38fcf869d0df.jpg){ .gsc-hero-bg }
 
-# SHAPEs and Retreats
+# SHAPEs e Retiros
 
-<p class="gsc-hero-subtitle">Last updated: July 2024</p>
+<p class="gsc-hero-subtitle">Última atualização: julho de 2024</p>
 
 </div>
 
-SHAPE and Retreat events are opportunities for Global Shapers to connect, learn, and collaborate. **SHAPE events are regional gatherings, while Retreats can be national or sub-regional.** Both events aim to strengthen the Global Shapers Community, foster leadership development, and promote impactful projects. This guide provides detailed information on hosting these events, including responsibilities, requirements, and support available.
+Os eventos SHAPE e os Retiros (*Retreats*) são oportunidades para que os Global Shapers se conectem, aprendam e colaborem. **Os eventos SHAPE são encontros regionais, enquanto os Retiros podem ser nacionais ou sub-regionais.** Os dois eventos buscam fortalecer a Global Shapers Community, promover o desenvolvimento de lideranças e incentivar projetos de impacto. Este guia traz informações detalhadas sobre como sediar esses eventos, incluindo responsabilidades, requisitos e o apoio disponível.
 
-- [General Overview](#general-overview)
-- [SHAPEs Overview](#shapes-overview)
-- [Retreats Overview](#retreats-overview)
-- [Comprehensive Step-by-Step Event Organization Guide](#comprehensive-step-by-step-event-organization-guide)
+- [Visão geral](#general-overview)
+- [Visão geral dos SHAPEs](#shapes-overview)
+- [Visão geral dos Retiros](#retreats-overview)
+- [Guia completo, passo a passo, para organizar o evento](#comprehensive-step-by-step-event-organization-guide)
 
-### General Overview { #general-overview }
+### Visão geral { #general-overview }
 
-SHAPE events and Retreats, both integral to the Global Shapers Community, differ primarily in scope and focus.
+Os eventos SHAPE e os Retiros, ambos parte essencial da Global Shapers Community, diferem principalmente em escala e foco.
 
-- **SHAPE events are regional gatherings** designed to support learning and capacity-building, with extensive planning, a two-and-a-half-day program, and substantial financial support from Global Shapers HQ.
-- **In contrast, Retreats are more localized, typically national or sub-regional**, focusing on exchanging expertise and strengthening bonds among nearby hubs. They are shorter in duration, require fewer resources, and rely on local fundraising without HQ funding.
+- **Os eventos SHAPE são encontros regionais** pensados para apoiar o aprendizado e o desenvolvimento de capacidades, com planejamento extenso, uma programação de dois dias e meio e apoio financeiro significativo da sede dos Global Shapers.
+- **Já os Retiros são mais locais, normalmente nacionais ou sub-regionais**, com foco na troca de conhecimento e no fortalecimento dos laços entre Hubs próximos. São mais curtos, exigem menos recursos e dependem de captação local, sem financiamento da sede.
 
-Both formats aim to enhance collaboration and community engagement.
+Os dois formatos buscam ampliar a colaboração e o engajamento da comunidade.
 
-Hosting a SHAPE or a Retreat brings big responsibilities but also special rewards. It can be a transformative experience that builds credibility for your hub locally, connects you to stakeholders in the region, and strengthens team bonds. Hosting such an event is a way to live the Global Shapers Community's values of passion, integrity, service, cooperation, and commitment. Host hubs work closely with Global Shapers HQ to deliver a meaningful learning experience that supports the community's goals.
+Sediar um SHAPE ou um Retiro traz grandes responsabilidades, mas também recompensas especiais. Pode ser uma experiência transformadora, que dá credibilidade ao seu Hub localmente, conecta vocês às partes interessadas da região e fortalece os laços da equipe. Sediar um evento assim é uma forma de viver os valores da Global Shapers Community: paixão, integridade, serviço, cooperação e compromisso. Os Hubs anfitriões trabalham em sintonia com a sede dos Global Shapers para oferecer uma experiência de aprendizado significativa, que apoie os objetivos da comunidade.
 
-***Your volunteer hours should be invested only in meaningful activities that enrich the lives of members, advance your collective impact and make you feel proud.***
+***As suas horas de voluntariado devem ser investidas apenas em atividades significativas, que enriqueçam a vida dos membros, façam avançar o seu impacto coletivo e deixem vocês orgulhosos.***
 
-#### Benefits of Hosting a SHAPE or Retreat { #benefits-of-hosting-a-shape-or-retreat }
+#### Benefícios de sediar um SHAPE ou Retiro { #benefits-of-hosting-a-shape-or-retreat }
 
-**Retreats offer numerous opportunities for Global Shapers:**
+**Os Retiros oferecem muitas oportunidades para os Global Shapers:**
 
-- **Expertise Exchange:** Share knowledge and skills with Global Shapers from nearby hubs, fostering a culture of learning and collaboration.
-- **Best Practices:** Discuss and implement best practices in hub development, leadership, and collective impact to enhance the effectiveness of each hub.
-- **Positive Change:** Drive meaningful change on a national or sub-regional scale by collaborating on projects that have a broader impact.
-- **Member Engagement:** Inspire and re-engage hub members, motivating them to contribute positively and actively to the community
-- **New Member Integration:** Help new members understand the mission and spirit of the community, ensuring they feel welcomed and informed.
-- **Collaborative Impact:** Join forces to scale impact, leveraging collective resources and ideas for greater outcomes.
-- **Brand Strengthening:** Strengthen the Global Shapers Community brand among key stakeholders, enhancing visibility and credibility.
+- **Troca de conhecimento:** Compartilhar conhecimentos e habilidades com Global Shapers de Hubs próximos, promovendo uma cultura de aprendizado e colaboração.
+- **Boas práticas:** Discutir e aplicar boas práticas de desenvolvimento do Hub, liderança e impacto coletivo, para aumentar a eficácia de cada Hub.
+- **Mudança positiva:** Gerar mudanças significativas em escala nacional ou sub-regional, colaborando em projetos de impacto mais amplo.
+- **Engajamento dos membros:** Inspirar e reengajar os membros do Hub, motivando-os a contribuir de forma positiva e ativa para a comunidade.
+- **Integração de novos membros:** Ajudar os novos membros a entender a missão e o espírito da comunidade, garantindo que se sintam acolhidos e informados.
+- **Impacto colaborativo:** Unir forças para ampliar o impacto, aproveitando recursos e ideias coletivas para alcançar resultados maiores.
+- **Fortalecimento da marca:** Fortalecer a marca da Global Shapers Community junto às principais partes interessadas, aumentando a visibilidade e a credibilidade.
 
-#### Characteristics of a Successful Host Hub { #characteristics-of-a-successful-host-hub }
+#### Características de um bom Hub anfitrião { #characteristics-of-a-successful-host-hub }
 
-**A successful host hub should:**
+**Um bom Hub anfitrião deve:**
 
-- **Charter and Values:** Respect and uphold the Community [Charter](global-shapers-community-charter.md)
-- **Mission Alignment:** Understand and embody the mission of the Global Shapers Community and adhere to [community guides](http://wef.ch/gsc-guides).
-- **Clear Objectives:** Define roles, objectives, and desired outcomes before requesting to host.
-- **Collaboration:** Demonstrate strong collaboration skills with a minimum of 20 active hub members.
-- **Local Projects:** Implement impactful local projects that can inspire other hubs to replicate or scale similar initiatives.
-- **Good Governance:** Practice effective governance, ensuring that hub leadership and members operate according to a well-defined hub charter.
-- **Commitment:** Honour commitments and support all hub members in achieving their goals (While hosting a SHAPE or a Retreat, the Hubs are still expected to perform all other hub functions).
-- **Excellence Role Model:** Serve as a role model by maintaining a high standard of excellence within the team.
+- **Carta e valores:** Respeitar e defender a [Carta](global-shapers-community-charter.md) da comunidade.
+- **Alinhamento com a missão:** Entender e incorporar a missão da Global Shapers Community e seguir os [Guias da Comunidade](http://wef.ch/gsc-guides).
+- **Objetivos claros:** Definir papéis, objetivos e resultados esperados antes de pedir para sediar.
+- **Colaboração:** Demonstrar forte capacidade de colaboração, com no mínimo 20 membros ativos no Hub.
+- **Projetos locais:** Realizar projetos locais de impacto que possam inspirar outros Hubs a replicar ou ampliar iniciativas parecidas.
+- **Boa governança:** Ter uma governança eficaz, garantindo que a liderança e os membros do Hub atuem de acordo com uma carta do Hub bem definida.
+- **Compromisso:** Cumprir os compromissos e apoiar todos os membros do Hub no alcance dos seus objetivos (enquanto sediam um SHAPE ou um Retiro, os Hubs continuam responsáveis por todas as demais funções do Hub).
+- **Exemplo de excelência:** Servir de exemplo, mantendo um alto padrão de excelência na equipe.
 
-**We will NOT select SHAPEs or approve Retreats that:**
+**NÃO selecionaremos SHAPEs nem aprovaremos Retiros que:**
 
-- **Lack Community Objectives:** Are not designed with clear community objectives in mind.
-- **Feature Excessive Panels/Speeches:** Include three or more panel discussions or speeches; we prioritize interactive sessions.
-- Come from Non-Compliant Hubs: Are submitted by hubs that do not meet host criteria as outlined.
-- **Prioritize External Guests:** Focus more on external guests than community members; retreats should advance hub objectives, not promote outsiders.
-- **Miss Onboarding Sessions:** Do not allocate time for a 60-minute community onboarding session facilitated by a Community Champion or Community Manager.
-- **Conflict with Official Events:** Compete with regional SHAPE events or the Global Shapers Annual Summit, preventing members from prioritizing official events.
-- **Lack Safety Protocols:** Do not include a safety and security protocol or clear policies regarding liability for injuries and other damages.
-- **Pursue Commercial Interests:** Focus on commercial interests or self-promotion of members.
-- **Serve as Hub Project Alternatives:** Foresee the retreat as an alternative to a hub project.
-- **Have Pending Governance Issues:** Are submitted by hubs with pending governance cases.
+- **Não tenham objetivos para a comunidade:** Não sejam planejados com objetivos claros para a comunidade.
+- **Tenham painéis/palestras em excesso:** Incluam três ou mais painéis ou palestras; damos prioridade a sessões interativas.
+- Venham de Hubs que não cumprem os requisitos: Sejam propostos por Hubs que não atendem aos critérios para sediar descritos acima.
+- **Priorizem convidados externos:** Foquem mais em convidados externos do que nos membros da comunidade; os Retiros devem fazer avançar os objetivos dos Hubs, e não promover pessoas de fora.
+- **Não incluam a sessão de integração:** Não reservem tempo para uma sessão de integração à comunidade de 60 minutos, conduzida por um Community Champion ou Community Manager.
+- **Conflitem com eventos oficiais:** Concorram com eventos SHAPE regionais ou com o Global Shapers Annual Summit, impedindo que os membros priorizem os eventos oficiais.
+- **Não tenham protocolos de segurança:** Não incluam um protocolo de segurança nem políticas claras sobre responsabilidade por lesões e outros danos.
+- **Busquem interesses comerciais:** Foquem em interesses comerciais ou na autopromoção de membros.
+- **Sirvam como alternativa a projetos de Hub:** Tratem o Retiro como uma alternativa a um projeto de Hub.
+- **Tenham questões de governança pendentes:** Sejam propostos por Hubs com casos de governança pendentes.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/1dc01eba-83be-4a63-bda2-f303a900de4b.jpg){ loading=lazy width=707 height=213 }](assets/images/1dc01eba-83be-4a63-bda2-f303a900de4b.jpg)
 </figure>
 
-### SHAPEs Overview { #shapes-overview }
+### Visão geral dos SHAPEs { #shapes-overview }
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/e59f91f8-14fe-4352-a42d-d427f2f3dab5.jpg){ loading=lazy width=1359 height=385 }](assets/images/e59f91f8-14fe-4352-a42d-d427f2f3dab5.jpg)
 </figure>
 
-SHAPE events are regional events created by Shapers for Shapers. Each year, hubs are invited to submit proposals to host a regional SHAPE. These events focus on learning, capacity-building, and creating meaningful local experiences.
+Os eventos SHAPE são eventos regionais criados por Shapers para Shapers. Todo ano, os Hubs são convidados a enviar propostas para sediar um SHAPE regional. Esses eventos focam em aprendizado, desenvolvimento de capacidades e criação de experiências locais significativas.
 
-#### Responsibilities of SHAPE Host Hubs { #responsibilities-of-shape-host-hubs }
+#### Responsabilidades dos Hubs anfitriões de SHAPEs { #responsibilities-of-shape-host-hubs }
 
-**Host hubs are responsible to:**
+**Os Hubs anfitriões são responsáveis por:**
 
-- **Collaborate with Global Shapers HQ to Design and Execute a 2.5-day SHAPE Event:** Ensure 50% of the event focuses on Shapers-related activities and capacity-building.
-- **Manage Participant Registration and Communication:** Ensure 75% of participants are from the region. Limit alumni participation to no more than 15% and cap total registration at 200 people.
-- **Create Meaningful Interactions and Experiences:** Design talks, workshops, and local activities that align with SHAPE objectives and highlight the city's unique features.
-- **Oversee Local Logistics:** Coordinate accommodation, transportation, venues, security, catering, and other logistical needs. This is the most time-intensive aspect of organizing a SHAPE event.
-- **Develop a Budget and Resource Plan:** Collaborate with Global Shapers HQ to identify local sponsors, grant opportunities, and in-kind support for the event.
-- **Report Event Outcomes:** Share the results and outcomes of the SHAPE event with Global Shapers HQ.
+- **Planejar e realizar, junto com a sede dos Global Shapers, um evento SHAPE de 2,5 dias:** Garantir que 50% do evento seja dedicado a atividades para Shapers e ao desenvolvimento de capacidades.
+- **Gerenciar as inscrições e a comunicação com os participantes:** Garantir que 75% dos participantes sejam da região. Limitar a participação de alumni a no máximo 15% e o total de inscritos a 200 pessoas.
+- **Criar interações e experiências significativas:** Planejar palestras, workshops e atividades locais alinhadas aos objetivos do SHAPE e que destaquem o que a cidade tem de único.
+- **Cuidar da logística local:** Coordenar hospedagem, transporte, locais, segurança, alimentação e outras necessidades logísticas. Essa é a parte que mais toma tempo na organização de um evento SHAPE.
+- **Elaborar um orçamento e um plano de recursos:** Trabalhar com a sede dos Global Shapers para identificar patrocinadores locais, oportunidades de financiamento e apoio em espécie para o evento.
+- **Relatar os resultados do evento:** Compartilhar os resultados do evento SHAPE com a sede dos Global Shapers.
 
-#### Support for SHAPE Host Hubs { #support-for-shape-host-hubs }
+#### Apoio aos Hubs anfitriões de SHAPEs { #support-for-shape-host-hubs }
 
-**Host hubs receive the following support:**
+**Os Hubs anfitriões recebem o seguinte apoio:**
 
-- **Financial Support:** Receive a 20,000 CHF grant from Global Shapers HQ to support the delivery of the event.
-- **Design and Facilitation Assistance:** Get strong support with event design and facilitation from your Community Manager which includes the identification of potential speakers and guests. All SHAPEs include a 90-minute community orientation session for newcomers delivered by the Global Shapers HQ.
-- **Training Opportunities:** Participate in a virtual design training workshop that includes all host hubs.
-- **Communication Support:** Benefit from mass-communications to community members, including newsletter posts.
-- **Branding and Design Review:** Receive support for reviewing and creating branding, logos, and other design materials for the event.
-- **TopLink Outreach and Registration Assistance:** Get help with TopLink outreach, registration, and participant engagement to maximize event participation.
+- **Apoio financeiro:** Receber uma verba de 20.000 CHF da sede dos Global Shapers para apoiar a realização do evento.
+- **Ajuda com planejamento e facilitação:** Contar com forte apoio do seu Community Manager no planejamento e na facilitação do evento, incluindo a identificação de possíveis palestrantes e convidados. Todos os SHAPEs incluem uma sessão de orientação de 90 minutos sobre a comunidade para os recém-chegados, conduzida pela sede dos Global Shapers.
+- **Oportunidades de capacitação:** Participar de um workshop virtual de capacitação em planejamento de eventos com todos os Hubs anfitriões.
+- **Apoio à comunicação:** Contar com comunicações em massa para os membros da comunidade, incluindo publicações na newsletter.
+- **Revisão de marca e design:** Receber apoio na revisão e criação da marca, dos logotipos e de outros materiais gráficos do evento.
+- **Ajuda com divulgação e inscrições no TopLink:** Receber ajuda com a divulgação no TopLink, as inscrições e o engajamento dos participantes, para maximizar a participação no evento.
 
-#### Evaluation Criteria for SHAPEs { #evaluation-criteria-for-shapes }
+#### Critérios de avaliação dos SHAPEs { #evaluation-criteria-for-shapes }
 
-The application for 2026-2027 SHAPEs will open in September 2025 and will be announced in the [Newsletter](newsletter-and-live-show-repository.md).
+As inscrições para os SHAPEs de 2026-2027 vão abrir em setembro de 2025 e serão anunciadas na [Newsletter](newsletter-and-live-show-repository.md).
 
-- **Alignment to Mission:** SHAPE events should strengthen the community's capacity.
-- **Hub Collaboration:** Hub members should work well together with clearly established roles.
-- **Proven Experience:** Hubs should have a track record of high-quality projects and activities.
-- **Innovation and Creativity:** SHAPEs should prioritize engaging activities that members will enjoy.
-- **Event Location Flexibility:** SHAPE events can be held outside of a hub's city. Consider learning journeys to national parks, historical landmarks, museums, or environmental wonders to make learning experiential. Be creative!
-- **Inclusion and Accessibility:** Hosts should ensure all members feel they can attend and belong.
-- **Lasting Impact:** SHAPEs should build skills, inspire action, and promote the community widely.
-- **Partnering with Other Hubs:** Host hubs are encouraged to partner with other regional hubs. Clearly state in the application which hub will lead coordination and be the recipient of grant funds.
-- **Reapplying After Hosting:** Hubs that have already hosted a SHAPE event are allowed to apply again.
-- **Application Evaluators:** Applications will be evaluated by Community Managers, Community Champions, Advisory Council Members, and select World Economic Forum staff.
-- **Notification of Successful Applicants:** SHAPE event selections are announced at the start of every year.
-- **Receiving Funds:** Host hubs must be registered as legal entities (a registered company or nonprofit organization) or have a designated fiscal sponsor that can receive funds on their behalf.
+- **Alinhamento com a missão:** Os eventos SHAPE devem fortalecer a capacidade da comunidade.
+- **Colaboração no Hub:** Os membros do Hub devem trabalhar bem juntos, com papéis claramente definidos.
+- **Experiência comprovada:** Os Hubs devem ter um histórico de projetos e atividades de alta qualidade.
+- **Inovação e criatividade:** Os SHAPEs devem priorizar atividades envolventes, que os membros vão gostar.
+- **Flexibilidade de local:** Os eventos SHAPE podem acontecer fora da cidade do Hub. Considerem jornadas de aprendizado em parques nacionais, marcos históricos, museus ou maravilhas naturais para tornar o aprendizado vivencial. Sejam criativos!
+- **Inclusão e acessibilidade:** Os anfitriões devem garantir que todos os membros sintam que podem participar e que pertencem.
+- **Impacto duradouro:** Os SHAPEs devem desenvolver habilidades, inspirar a ação e divulgar amplamente a comunidade.
+- **Parceria com outros Hubs:** Os Hubs anfitriões são incentivados a fazer parceria com outros Hubs da região. Deixem claro na inscrição qual Hub vai liderar a coordenação e receber a verba.
+- **Nova inscrição depois de sediar:** Hubs que já sediaram um evento SHAPE podem se inscrever novamente.
+- **Avaliadores das inscrições:** As inscrições serão avaliadas por Community Managers, Community Champions, membros do Advisory Council e funcionários selecionados do Fórum Econômico Mundial.
+- **Aviso aos selecionados:** Os eventos SHAPE selecionados são anunciados no início de cada ano.
+- **Recebimento de recursos:** Os Hubs anfitriões devem estar registrados como pessoa jurídica (empresa registrada ou organização sem fins lucrativos) ou ter um patrocinador fiscal designado que possa receber os recursos em seu nome.
 
-**NEXT:** [Comprehensive Step-by-Step Event Organization Guide](#comprehensive-step-by-step-event-organization-guide)
+**PRÓXIMO:** [Guia completo, passo a passo, para organizar o evento](#comprehensive-step-by-step-event-organization-guide)
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/affe2c96-e8c5-423c-9612-daab93e49c80.jpg){ loading=lazy width=1896 height=522 }](assets/images/affe2c96-e8c5-423c-9612-daab93e49c80.jpg)
 </figure>
 
-### Retreats Overview { #retreats-overview }
+### Visão geral dos Retiros { #retreats-overview }
 
-Retreats are national or sub-regional events organized for Shapers by Shapers (smaller scale compared to SHAPEs). Hosting a national or sub-regional retreat is a valuable opportunity to develop event design and facilitation skills. *It serves as a significant step in building the hubs' portfolio and enhancing their credibility for future SHAPE event applications.*
+Os Retiros são eventos nacionais ou sub-regionais organizados por Shapers para Shapers (em escala menor que os SHAPEs). Sediar um Retiro nacional ou sub-regional é uma oportunidade valiosa para desenvolver habilidades de planejamento e facilitação de eventos. *É um passo importante para construir o portfólio do Hub e aumentar a sua credibilidade para futuras candidaturas a eventos SHAPE.*
 
-#### Steps to Host a Retreat { #steps-to-host-a-retreat }
+#### Passos para sediar um Retiro { #steps-to-host-a-retreat }
 
-- **Answer Guiding Questions:** Ensure the goal is collective, the hub is ready, values are upheld, roles and objectives are clear, and nearby hubs are consulted.
-- **Submit Proposal:** Submit a proposal to your Community Champion at least 3 months prior to the proposed start date.
-- **Get Approval:** Once approved by your Community Champion, the proposal is shared with your Community Manager for final approval.
+- **Responda às perguntas orientadoras:** Garanta que o objetivo seja coletivo, que o Hub esteja preparado, que os valores sejam respeitados, que os papéis e objetivos estejam claros e que os Hubs próximos tenham sido consultados.
+- **Envie a proposta:** Envie uma proposta ao seu Community Champion com pelo menos 3 meses de antecedência da data de início proposta.
+- **Obtenha a aprovação:** Depois de aprovada pelo seu Community Champion, a proposta é enviada ao seu Community Manager para a aprovação final.
 
-#### Responsibilities of a Retreat Host Hub { #responsibilities-of-a-retreat-host-hub }
+#### Responsabilidades do Hub anfitrião de um Retiro { #responsibilities-of-a-retreat-host-hub }
 
-**As a host hub, you are expected to:**
+**Como Hub anfitrião, espera-se que vocês:**
 
-- **Event Design and Execution:** Collaborate with your Community Champion to design and execute a **1 to 2.5-day event**, ensuring at least 70% of the program focuses on Shaper-related activities and capacity-building.
-- **Collaboration with Neighboring Hubs:** Build the foundation for a strong support network within the sub-region.
-- **Participant Management:** Lead participant registration and communication, ensuring all participants are from the sub-region. No more than 10% of participants can be alumni, and alumni should have active roles in the program (e.g., workshop leaders, speakers).
-- **Program Design:** Create meaningful interactions and local experiences that align with retreat objectives, such as impact expeditions, skills workshops, exchange series, or project showcases.
-- **Value and Conduct Adherence:** Uphold the community's values and code of conduct, setting a positive tone and atmosphere for the event and encouraging others to do the same.
-- **Logistics Management:** Oversee all logistical aspects, including coordinating hotels, securing venues, arranging transportation, ensuring security, and managing catering. This is the most time-intensive aspect of hosting a retreat.
-- **Budget and Resource Planning:** Develop a comprehensive budget and resource plan, seeking grant opportunities and/or in-kind support such as meeting venues and accommodations.\*
-- **Outcome Sharing:** Share the results and outcomes of your retreat with your Champion and Global Shapers HQ within 30 days after the retreat ends to celebrate your achievements.
+- **Planejamento e execução do evento:** Trabalhem com o seu Community Champion para planejar e realizar um **evento de 1 a 2,5 dias**, garantindo que pelo menos 70% da programação seja dedicada a atividades para Shapers e ao desenvolvimento de capacidades.
+- **Colaboração com Hubs vizinhos:** Construam a base de uma rede de apoio forte na sub-região.
+- **Gestão dos participantes:** Conduzam as inscrições e a comunicação com os participantes, garantindo que todos sejam da sub-região. No máximo 10% dos participantes podem ser alumni, e os alumni devem ter papéis ativos na programação (por exemplo, conduzindo workshops ou como palestrantes).
+- **Desenho da programação:** Criem interações significativas e experiências locais alinhadas aos objetivos do Retiro, como expedições de impacto, workshops de habilidades, séries de trocas ou apresentações de projetos.
+- **Respeito aos valores e à conduta:** Respeitem os valores e o código de conduta da comunidade, criando um tom e um ambiente positivos para o evento e incentivando os outros a fazer o mesmo.
+- **Gestão da logística:** Cuidem de todos os aspectos logísticos, incluindo a coordenação de hotéis, a reserva de locais, o transporte, a segurança e a alimentação. Essa é a parte que mais toma tempo ao sediar um Retiro.
+- **Planejamento de orçamento e recursos:** Elaborem um orçamento e um plano de recursos completos, buscando oportunidades de financiamento e/ou apoio em espécie, como locais para reuniões e hospedagem.\*
+- **Compartilhamento dos resultados:** Compartilhem os resultados do Retiro com o seu Champion e com a sede dos Global Shapers em até 30 dias após o fim do Retiro, para celebrar as suas conquistas.
 
-***\*Hubs must fundraise for donations or in-kind support as no HQ funding is available.***
+***\*Os Hubs devem captar doações ou apoio em espécie, pois não há financiamento da sede.***
 
-#### Support for Retreat Host Hubs { #support-for-retreat-host-hubs }
+#### Apoio aos Hubs anfitriões de Retiros { #support-for-retreat-host-hubs }
 
-**Host hubs receive the following support:**
+**Os Hubs anfitriões recebem o seguinte apoio:**
 
-- **On-Site Participation:** Your regional Community Champion and/or Community Manager will participate on-site to provide guidance and support.
-- **Orientation Session:** Delivery and facilitation of a 90-minute community orientation session for newcomers to help integrate them into the community.
-- **Design Support:** Assistance from Global Shapers HQ and your Champion to ensure the event's content is of high quality and aligned with community standards.
-- **Speaker Verification:** Verification and approval of potential speakers and guests by HQ to ensure they meet community standards.
-- **Promotion Assistance:** Support in promoting your retreat among members in your region to maximize participation and engagement.
-- **Design Review:** Review of all design materials for the event to ensure they comply with the community's design guidelines and maintain a consistent brand identity.
+- **Participação presencial:** O seu Community Champion regional e/ou Community Manager participará presencialmente para orientar e apoiar.
+- **Sessão de orientação:** Realização e facilitação de uma sessão de orientação de 90 minutos sobre a comunidade para os recém-chegados, ajudando a integrá-los.
+- **Apoio ao planejamento:** Ajuda da sede dos Global Shapers e do seu Champion para garantir que o conteúdo do evento tenha alta qualidade e esteja alinhado aos padrões da comunidade.
+- **Verificação de palestrantes:** Verificação e aprovação, pela sede, de possíveis palestrantes e convidados, para garantir que atendam aos padrões da comunidade.
+- **Apoio à divulgação:** Ajuda para divulgar o seu Retiro entre os membros da sua região, maximizando a participação e o engajamento.
+- **Revisão de materiais:** Revisão de todos os materiais gráficos do evento, para garantir que sigam as diretrizes de design da comunidade e mantenham uma identidade de marca consistente.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/a3ef8779-f46d-4ff8-8ee9-9cdc9240f0b0.jpg){ loading=lazy width=1892 height=443 }](assets/images/a3ef8779-f46d-4ff8-8ee9-9cdc9240f0b0.jpg)
@@ -180,15 +176,15 @@ Retreats are national or sub-regional events organized for Shapers by Shapers (s
   [![](assets/images/0ea14fe8-d647-4779-a2fd-9b8306f43a73.jpg){ loading=lazy width=727 height=226 }](assets/images/0ea14fe8-d647-4779-a2fd-9b8306f43a73.jpg)
 </figure>
 
-### Comprehensive Step-by-Step Event Organization Guide { #comprehensive-step-by-step-event-organization-guide }
+### Guia completo, passo a passo, para organizar o evento { #comprehensive-step-by-step-event-organization-guide }
 
-When designing community activities, Global Shapers HQ uses the following model to frame our thinking. The RecodeCube will be explored throughout this guide.
+Ao planejar atividades da comunidade, a sede dos Global Shapers usa o modelo abaixo para estruturar o raciocínio. O RecodeCube será explorado ao longo deste guia.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/3b649312-b99f-4130-9be6-d220e0256d6d.jpg){ loading=lazy width=2560 height=2252 }](assets/images/3b649312-b99f-4130-9be6-d220e0256d6d.jpg)
 </figure>
 
-Quick Links: **[PURPOSE](shapes-and-retreats.md)**, **[PLAYERS](shapes-and-retreats.md)**, **[STRUCTURE](https://express.adobe.com/slate-web/preview-4d10e634.html?locale=en-US&localeStringsPath=%2Fslate-web%2Fpage-react%2Fassets%2Flocales%2Fen-US-fb756ce4.json#structure-involves-the-critical-logistical-elements-of-planning-a-sustainable-and-inclusive-shape-event)**, [**PROCESS**](shapes-and-retreats.md), [**FACILITATION**](shapes-and-retreats.md) and [**SHARING**](shapes-and-retreats.md).
+Links rápidos: **[PROPÓSITO](shapes-and-retreats.md)**, **[PARTICIPANTES](shapes-and-retreats.md)**, **[ESTRUTURA](https://express.adobe.com/slate-web/preview-4d10e634.html?locale=en-US&localeStringsPath=%2Fslate-web%2Fpage-react%2Fassets%2Flocales%2Fen-US-fb756ce4.json#structure-involves-the-critical-logistical-elements-of-planning-a-sustainable-and-inclusive-shape-event)**, [**PROCESSO**](shapes-and-retreats.md), [**FACILITAÇÃO**](shapes-and-retreats.md) e [**COMPARTILHAMENTO**](shapes-and-retreats.md).
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/e16d3bc3-8840-4d19-808a-1c630b5b62f5.jpg){ loading=lazy width=1900 height=563 }](assets/images/e16d3bc3-8840-4d19-808a-1c630b5b62f5.jpg)
@@ -198,127 +194,127 @@ Quick Links: **[PURPOSE](shapes-and-retreats.md)**, **[PLAYERS](shapes-and-retre
   [![](assets/images/3eb79adc-7cfb-4785-8f4b-03be1350799b.jpg){ loading=lazy width=624 height=223 }](assets/images/3eb79adc-7cfb-4785-8f4b-03be1350799b.jpg)
 </figure>
 
-#### Defining up front the impact you hope to achieve is the first step to designing a meaningful SHAPE or Retreat event, both for your hub and participating hubs. Clarify the objectives and outcomes you hope to achieve. { #defining-up-front-the-impact-you-hope-to-achieve-is-the-first-step-to-designing-a-meaningful-shape-or-retreat-event-both-for-your-hub-and-participating-hubs-clarify-the-objectives-and-outcomes-you-hope-to-achieve }
+#### Definir logo de início o impacto que vocês querem gerar é o primeiro passo para planejar um evento SHAPE ou Retiro significativo, tanto para o seu Hub quanto para os Hubs participantes. Deixem claros os objetivos e os resultados que querem alcançar. { #defining-up-front-the-impact-you-hope-to-achieve-is-the-first-step-to-designing-a-meaningful-shape-or-retreat-event-both-for-your-hub-and-participating-hubs-clarify-the-objectives-and-outcomes-you-hope-to-achieve }
 
-- **Objectives** refer to the ultimate results of a SHAPE or Retreat. They are aspirations, and may only be achieved months after the event. They are usually described as verbs.
-- **Outcomes** refer to the tangible outputs agreed to prior to a SHAPE or Retreat. They are used as a checklist once an event is over to determine success. They are usually described as nouns.
+- Os **objetivos** são os resultados finais de um SHAPE ou Retiro. São aspirações e podem ser alcançados só meses depois do evento. Costumam ser descritos com verbos.
+- Os **resultados** são as entregas concretas combinadas antes de um SHAPE ou Retiro. Servem como checklist, depois que o evento termina, para avaliar o sucesso. Costumam ser descritos com substantivos.
 
-#### 1. Define Your Objectives { #1-define-your-objectives }
+#### 1. Definam os seus objetivos { #1-define-your-objectives }
 
-While each hub is free to define their own event’s theme and objectives, all SHAPEs and Retreats should align with our community’s mission. They should:
+Embora cada Hub tenha liberdade para definir o tema e os objetivos do seu evento, todos os SHAPEs e Retiros devem estar alinhados à missão da nossa comunidade. Eles devem:
 
-- **Build Understanding of the Community:** Help members understand why the Global Shapers Community was created and what we stand for. They also serve to onboard new members and help them understand how hubs connect local actions to a global purpose. This is achieved with the orientation session run by a Champion or Community Manager.
-- **Develop Leadership Skills and Values:** Provide young leaders opportunities to expand their networks and ideas, and test new leadership models and skills.
-- **Strengthen the Capacity of Hubs:** Help build high-performing teams that meet the needs of their local communities through collaborative action.
-- **Create Meaningful Impact:** Scale the best ideas, solutions, methodologies and project for young people to inspire impact and transform leadership.
-- **Enhance Hub and Community Brand Visibility:** Bolster recruitment efforts among local stakeholders and cultivate new hub partnerships. Hosts should strategically identify and engage local stakeholders and potential partners, leveraging the SHAPEs or Retreats as a platform to highlight the hub's and community's contributions and value propositions.
+- **Construir a compreensão da comunidade:** Ajudar os membros a entender por que a Global Shapers Community foi criada e o que defendemos. Os Retiros também servem para integrar novos membros e ajudá-los a entender como os Hubs conectam ações locais a um propósito global. Isso é feito na sessão de orientação conduzida por um Champion ou Community Manager.
+- **Desenvolver habilidades e valores de liderança:** Oferecer aos jovens líderes oportunidades de ampliar as suas redes e ideias e de testar novos modelos e habilidades de liderança.
+- **Fortalecer a capacidade dos Hubs:** Ajudar a formar equipes de alto desempenho que atendam às necessidades das suas comunidades locais por meio da ação colaborativa.
+- **Gerar impacto significativo:** Ampliar as melhores ideias, soluções, metodologias e projetos para jovens, inspirando impacto e transformando a liderança.
+- **Aumentar a visibilidade da marca do Hub e da comunidade:** Reforçar o recrutamento junto às partes interessadas locais e criar novas parcerias para o Hub. Os anfitriões devem identificar e envolver de forma estratégica as partes interessadas e os possíveis parceiros locais, usando os SHAPEs ou Retiros como plataforma para destacar as contribuições e o valor do Hub e da comunidade.
 
-#### 2. Define Your Desired Outcomes { #2-define-your-desired-outcomes }
+#### 2. Definam os resultados esperados { #2-define-your-desired-outcomes }
 
-Tangible outcomes may include:
+Os resultados concretos podem incluir:
 
-- Shapers understand the community’s values.
-- Shapers cultivate greater self-awareness and inclusion.
-- Shapers learn the fundamentals of team dynamics.
-- Shapers build new relationships for future collaboration.
-- Shapers make individual commitments for impact.
-- Hubs contribute to the community’s six Impact Areas.
-- Hubs identify 1 Cross-Hub Collaboration in the Region.
-- Hubs utilize the hub project planning template.
-- Hubs implement at least one project this year.
-- Hubs reach a minimum of 25 members this year.
-- Hubs get more visibility in their local community/on a national level.
-- Hubs get their members re-engaged in their local activities.
+- Os Shapers entendem os valores da comunidade.
+- Os Shapers desenvolvem mais autoconhecimento e inclusão.
+- Os Shapers aprendem os fundamentos da dinâmica de equipes.
+- Os Shapers criam novos relacionamentos para colaborações futuras.
+- Os Shapers assumem compromissos individuais de impacto.
+- Os Hubs contribuem para as seis Áreas de Impacto da comunidade.
+- Os Hubs identificam 1 colaboração entre Hubs na região.
+- Os Hubs usam o modelo de planejamento de projetos de Hub.
+- Os Hubs realizam pelo menos um projeto este ano.
+- Os Hubs chegam a no mínimo 25 membros este ano.
+- Os Hubs ganham mais visibilidade na comunidade local/em nível nacional.
+- Os Hubs reengajam os seus membros nas atividades locais.
 
-Outcomes should be measurable through a debrief on the last day of event for a delivery team and through a post-event survey. Learn more about measuring, monitoring and reporting on your event’s outcomes below.
+Os resultados devem ser mensuráveis por meio de uma reunião de balanço da equipe organizadora no último dia do evento e de uma pesquisa pós-evento. Saiba mais abaixo sobre como medir, acompanhar e relatar os resultados do seu evento.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/d00bf31a-eed5-480c-9edc-ae2bf3a0ba5e.jpg){ loading=lazy width=646 height=252 }](assets/images/d00bf31a-eed5-480c-9edc-ae2bf3a0ba5e.jpg)
 </figure>
 
-#### Curators alone cannot deliver a SHAPE or Retreat. Neither can a small group of Shapers. SHAPEs and Retreats require commitment, collaboration and distributed leadership among the hub. { #curators-alone-cannot-deliver-a-shape-or-retreat-neither-can-a-small-group-of-shapers-shapes-and-retreats-require-commitment-collaboration-and-distributed-leadership-among-the-hub }
+#### Os Curators sozinhos não conseguem realizar um SHAPE ou Retiro. Nem um pequeno grupo de Shapers. Os SHAPEs e Retiros exigem compromisso, colaboração e liderança distribuída no Hub. { #curators-alone-cannot-deliver-a-shape-or-retreat-neither-can-a-small-group-of-shapers-shapes-and-retreats-require-commitment-collaboration-and-distributed-leadership-among-the-hub }
 
-**REQUIREMENTS OF WELL-FUNCTIONING TEAMS:**
+**REQUISITOS DE EQUIPES QUE FUNCIONAM BEM:**
 
-Looking at past events, well-functioning hubs displayed the following attributes:
+Olhando para eventos anteriores, os Hubs que funcionavam bem tinham as seguintes características:
 
-- **Common Vision:** All members understand the objectives and have a collective purpose.
-- **Mutual Trust:** Trust is developed and maintained to accomplish all tasks as a team.
-- **Shared Responsibility:** All members are willing to work on the event's design and delivery.
-- **Ground Rules:** Roles goals and expectations are agreed upon by all hub members.
-- **Inclusive Communication:** Hub culture promotes free expression of ideas and feelings.
-- **Mutual Respect:** Shapers live up to our [Responsible Behaviour](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct) guidelines and create space for honest feedback.
-- **Collective Decision-Making:** Hub members reach consensus when divides emerge.
-- **Fun:** Hub members maintain a sense of humour when they encounter complexity.
+- **Visão comum:** Todos os membros entendem os objetivos e têm um propósito coletivo.
+- **Confiança mútua:** A confiança é construída e mantida para realizar todas as tarefas em equipe.
+- **Responsabilidade compartilhada:** Todos os membros estão dispostos a trabalhar no planejamento e na realização do evento.
+- **Regras básicas:** Papéis, metas e expectativas são acordados por todos os membros do Hub.
+- **Comunicação inclusiva:** A cultura do Hub favorece a livre expressão de ideias e sentimentos.
+- **Respeito mútuo:** Os Shapers seguem as nossas orientações de [Conduta Responsável](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct) e abrem espaço para feedback honesto.
+- **Decisão coletiva:** Os membros do Hub chegam a um consenso quando surgem divergências.
+- **Diversão:** Os membros do Hub mantêm o bom humor diante das dificuldades.
 
-**VALUE-BUILDING TEAM BEHAVIOURS:**
+**COMPORTAMENTOS QUE FORTALECEM A EQUIPE:**
 
-- **Listen Actively:** We give 100% of our attention and give space for others to contribute.
-- **Ask Open Questions:** We ask open questions to understand. Why? What? How?
-- **Summarize:** We summarize our understanding of what we heard before we respond.
-- **Support:** We encourage creative ideas and solutions. We let everyone contribute.
-- **Challenge:** We challenge ideas, not people. As a team, we set goals and targets.
-- **Clarify:** We ensure that we all have a clear picture and understand where we are going.
-- **Review and Give Feedback:** We take the time to review and discuss our performance.
+- **Ouvir ativamente:** Damos 100% da nossa atenção e abrimos espaço para que os outros contribuam.
+- **Fazer perguntas abertas:** Fazemos perguntas abertas para entender. Por quê? O quê? Como?
+- **Resumir:** Resumimos o que entendemos do que ouvimos antes de responder.
+- **Apoiar:** Incentivamos ideias e soluções criativas. Deixamos todos contribuírem.
+- **Questionar:** Questionamos ideias, não pessoas. Como equipe, definimos metas e objetivos.
+- **Esclarecer:** Garantimos que todos tenham uma visão clara e entendam aonde estamos indo.
+- **Revisar e dar feedback:** Reservamos tempo para revisar e discutir o nosso desempenho.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/89982bc5-98f2-4655-bd6d-97819e856939.jpg){ loading=lazy width=2560 height=1207 }](assets/images/89982bc5-98f2-4655-bd6d-97819e856939.jpg)
 </figure>
 
-**DESTRUCTIVE TEAM BEHAVIOURS:**
+**COMPORTAMENTOS QUE PREJUDICAM A EQUIPE:**
 
-- **Victimisation:** We blame others for our differences. We focus on problems not solutions.
-- **Accusation:** We look for confrontation; our tone of voice implies the fault is someone else.
-- **Withdrawal**: We don’t speak because someone upset me. We speak only when spoken to.
-- **Criticism**: We criticize behind others' backs. We focus on weaknesses not strengths.
-- **Cynicism:** We use sarcasm and are detached observers rather than active participants.
-- **Egoism**: Some needs are more important than others; we focus on individual goals (careers, development, rewards, recognition) rather than what's best for the hub.
-- **Defensiveness**: We perceive others attempts at feedback as unjustified criticism rather than as constructive input. We feel attacked; in response, we counter-attack.
+- **Vitimização:** Culpamos os outros pelas nossas diferenças. Focamos nos problemas, não nas soluções.
+- **Acusação:** Buscamos o confronto; o nosso tom de voz sugere que a culpa é de outra pessoa.
+- **Retraimento**: Não falamos porque alguém nos chateou. Só falamos quando alguém fala conosco.
+- **Crítica**: Criticamos os outros pelas costas. Focamos nas fraquezas, não nos pontos fortes.
+- **Cinismo:** Usamos sarcasmo e somos observadores distantes, em vez de participantes ativos.
+- **Egoísmo**: Algumas necessidades são mais importantes que outras; focamos em objetivos individuais (carreira, desenvolvimento, recompensas, reconhecimento) em vez do que é melhor para o Hub.
+- **Defensividade**: Encaramos as tentativas de feedback dos outros como críticas injustas, e não como contribuições construtivas. Nos sentimos atacados e, em resposta, contra-atacamos.
 
-#### 3. Organize Your Team and Establish Roles { #3-organize-your-team-and-establish-roles }
+#### 3. Organizem a equipe e definam os papéis { #3-organize-your-team-and-establish-roles }
 
-Diverse ideas and experiences lead to powerful insights and new solutions. Collaboration is key. Consider establishing the following roles and making sure members work in teams to share responsibilities, ensure smooth delivery and prevent exhaustion:
+Ideias e experiências diversas levam a percepções poderosas e a novas soluções. A colaboração é fundamental. Considerem criar os papéis abaixo e garantam que os membros trabalhem em equipes, para dividir responsabilidades, garantir uma realização tranquila e evitar o esgotamento:
 
-- **Event Lead:** Responsible for the overall organisation of the event bringing out the best in each hub member. They maintain team coordination, energy and focus.
-- **Programme Lead:** Responsible for facilitating the co-design process with the hub to develop strategic learning content and activities throughout the event.
-- **Logistics Lead:** Responsible for securing sustainable venues, catering, accommodation and transportation for the SHAPE. This requires strong attention to detail.
-- **Participants Lead:** Responsible for coordination and interaction with participants. For example, providing regular updates to Shapers and leading registration.
-- **Communications Lead:** Responsible for developing a website, media materials and social media activities, as well as promoting the SHAPE Event on TopLink to all regional hubs.
-- **Finance Lead:** Responsible for grant management, including budget preparation and reporting. If additional funds are needed, design fundraising strategies.
+- **Líder do evento:** Responsável pela organização geral do evento, tirando o melhor de cada membro do Hub. Mantém a coordenação, a energia e o foco da equipe.
+- **Líder de programação:** Responsável por facilitar o processo de cocriação com o Hub para desenvolver conteúdos e atividades estratégicas de aprendizado ao longo do evento.
+- **Líder de logística:** Responsável por garantir locais, alimentação, hospedagem e transporte sustentáveis para o SHAPE. Exige muita atenção aos detalhes.
+- **Líder de participantes:** Responsável pela coordenação e pela interação com os participantes. Por exemplo, enviar atualizações regulares aos Shapers e conduzir as inscrições.
+- **Líder de comunicação:** Responsável por desenvolver o site, os materiais de imprensa e as ações nas redes sociais, além de divulgar o evento SHAPE no TopLink para todos os Hubs da região.
+- **Líder financeiro:** Responsável pela gestão dos recursos, incluindo a preparação do orçamento e a prestação de contas. Se for preciso mais dinheiro, planeja estratégias de captação.
 
-#### 4. Schedule Regular Meetings and Check-ins { #4-schedule-regular-meetings-and-check-ins }
+#### 4. Marquem reuniões e alinhamentos regulares { #4-schedule-regular-meetings-and-check-ins }
 
-Your team should organize regular meetings – ideally weekly or at least twice a month to exchange updates and align on deliverables. Members should attend 90% of meetings and report back to the hub regularly. **These meetings should be separate from hub meetings.**
+A sua equipe deve fazer reuniões regulares (de preferência semanais ou pelo menos duas vezes por mês) para trocar atualizações e alinhar as entregas. Os membros devem participar de 90% das reuniões e informar o Hub regularmente. **Essas reuniões devem ser separadas das reuniões do Hub.**
 
-During your first meeting, discuss how you want to show up as a team and for one another. Explore the above requirements of a well-functioning team, including value-building behaviours and destructive behaviours. Set collective commitments as a hub for how you will treat one another when things are going well (and when things are not going well).
+Na primeira reunião, conversem sobre como querem se comportar como equipe e uns com os outros. Explorem os requisitos de uma equipe que funciona bem, descritos acima, incluindo os comportamentos que fortalecem e os que prejudicam a equipe. Definam compromissos coletivos como Hub sobre como vão se tratar quando as coisas estiverem indo bem (e quando não estiverem).
 
-#### 5. Collaborate with other Global Shapers { #5-collaborate-with-other-global-shapers }
+#### 5. Colaborem com outros Global Shapers { #5-collaborate-with-other-global-shapers }
 
-All SHAPE and Retreat hosts should:
+Todos os anfitriões de SHAPEs e Retiros devem:
 
-- Contact your [Community Champion](governance-bodies.md#4-community-champions) for support collaborating with other hubs
-- Work with your regional [Advisory Council](governance-bodies.md#3-advisory-council) members to uphold our Charter
-- Reach out to previous SHAPE hosts to exchange best practices and receive guidance
-- Schedule a meeting with all Curators in your region and identify concrete means of support: I.e. encouraging registrations, facilitating sessions, identifying speakers and more
+- Entrar em contato com o seu [Community Champion](governance-bodies.md#4-community-champions) para ter apoio na colaboração com outros Hubs
+- Trabalhar com os membros do [Advisory Council](governance-bodies.md#3-advisory-council) da sua região para garantir o respeito à nossa Carta
+- Procurar anfitriões anteriores de SHAPEs para trocar boas práticas e receber orientação
+- Marcar uma reunião com todos os Curators da sua região e identificar formas concretas de apoio: por exemplo, incentivar inscrições, facilitar sessões, indicar palestrantes e muito mais.
 
-#### 6. Work Closely with Global Shapers HQ { #6-work-closely-with-global-shapers-hq }
+#### 6. Trabalhem em sintonia com a sede dos Global Shapers { #6-work-closely-with-global-shapers-hq }
 
-Your Community Manager is available to support you every step of the way. Specifically, they can offer specialized support and mentorship including:
+O seu Community Manager está disponível para apoiar vocês em todas as etapas. Mais especificamente, pode oferecer apoio e mentoria especializados, incluindo:
 
-- Specialized knowledge of design processes and leading collaborative work in your hub.
-- Mentorship through regular design calls and drafting your SHAPE design document.
-- Advice on logistics related to booking venues, hotels, room set-up and materials.
-- Advice from World Economic Forum experts in security, fundraising, media and more.
-- Mass-communications to members including event invitations and newsletter content.
-- Review of branding, logos and design materials based on the [official Communications and Branding](communication-and-branding.md) guidelines.
-- Support with TopLink registration, outreach and engagement to participants and speakers.
-- Involvement of our sister communities (Young Global Leaders and Schwab Foundation Social Entrepreneurs) and other constituents and experts of the World Economic Forum.
+- Conhecimento especializado sobre processos de planejamento e sobre como conduzir o trabalho colaborativo no seu Hub.
+- Mentoria por meio de reuniões regulares de planejamento e da elaboração do documento de planejamento do SHAPE.
+- Conselhos sobre a logística de reserva de locais e hotéis, montagem das salas e materiais.
+- Conselhos de especialistas do Fórum Econômico Mundial em segurança, captação de recursos, imprensa e mais.
+- Comunicações em massa para os membros, incluindo convites para o evento e conteúdo para a newsletter.
+- Revisão de marca, logotipos e materiais gráficos com base nas diretrizes [oficiais de Comunicação e Marca](communication-and-branding.md).
+- Apoio com inscrições no TopLink e com o contato e o engajamento de participantes e palestrantes.
+- Envolvimento das nossas comunidades irmãs (Young Global Leaders e Schwab Foundation Social Entrepreneurs) e de outros públicos e especialistas do Fórum Econômico Mundial.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/b65f3fcf-3ef0-43ad-b04e-65a6c2c8308f.jpg){ loading=lazy width=659 height=236 }](assets/images/b65f3fcf-3ef0-43ad-b04e-65a6c2c8308f.jpg)
 </figure>
 
-#### Structure involves the critical logistical elements of planning a sustainable and inclusive event. { #structure-involves-the-critical-logistical-elements-of-planning-a-sustainable-and-inclusive-event }
+#### A estrutura envolve os elementos logísticos essenciais para planejar um evento sustentável e inclusivo. { #structure-involves-the-critical-logistical-elements-of-planning-a-sustainable-and-inclusive-event }
 
 <div class="gsc-photo-grid gsc-cols-3" markdown>
 
@@ -336,293 +332,293 @@ Your Community Manager is available to support you every step of the way. Specif
 
 </div>
 
-#### 7. Book a Meeting Venue(s) { #7-book-a-meeting-venues }
+#### 7. Reservem o(s) local(is) do evento { #7-book-a-meeting-venues }
 
-When exploring a venue, be sure to understand its strengths and weaknesses. Ideal venues:
+Ao avaliar um local, entendam bem os seus pontos fortes e fracos. Os locais ideais:
 
-- Allow plenary sessions to bring all participants together and breakouts for smaller groups.
-- Enable Shapers to see something unique and memorable in your city.
-- Are accessible to Shapers of all abilities (for example, are wheelchair friendly, facilitate easy mobility between session rooms and have visible signage).
-- Are in close proximity to hotels, public transit and other key locations (like airports) to ease participant travel and reduce transportation costs and C02 emissions.
-- Have sustainability practices in place (for example waste diversion or energy and water conservation) and work with environmentally conscious suppliers and caterers
-- Have a safety and security protocol in place.
+- Permitem sessões plenárias com todos os participantes e sessões paralelas para grupos menores.
+- Permitem que os Shapers vejam algo único e memorável na sua cidade.
+- São acessíveis a Shapers com qualquer tipo de deficiência (por exemplo, acessíveis para cadeira de rodas, com circulação fácil entre as salas e sinalização visível).
+- Ficam perto de hotéis, do transporte público e de outros pontos importantes (como aeroportos), para facilitar o deslocamento dos participantes e reduzir os custos de transporte e as emissões de CO2.
+- Adotam práticas de sustentabilidade (por exemplo, separação de resíduos ou economia de energia e água) e trabalham com fornecedores e bufês ambientalmente responsáveis
+- Têm um protocolo de segurança.
 
-#### 8. Ensure the Right Furniture and Materials { #8-ensure-the-right-furniture-and-materials }
+#### 8. Garantam os móveis e materiais certos { #8-ensure-the-right-furniture-and-materials }
 
-When selecting a venue, think about how the space can help achieve your event objectives and desired outcomes. For example:
+Ao escolher um local, pensem em como o espaço pode ajudar a alcançar os objetivos e os resultados esperados do evento. Por exemplo:
 
-- What kind of furniture will help get participants to connect, collaborate and take action?
-- What kind of seating do you need: high stools, moveable chairs or no seating at all?
-- Do you need tables? Furniture types will inform your design. We recommend no tables.
-- What tools are available for your use? Are there whiteboards and flipcharts?
-- Is there a low-consumption screen or projector to share [Shapers Videos](https://www.youtube.com/c/GlobalShapers)?
-- What kind of ambience is there? Does it have natural light to keep Shapers awake?
-- Is there a sound system to set the vibe through music and build momentum for plenaries?
-- Does noise from the outside risk affecting the session? Is the environment too hot or cold?
-- Will the environment over heat or be too cold?
-- Can you set the temperature or avoid air-conditioning to reduce electricity usage?
+- Que tipo de mobiliário vai ajudar os participantes a se conectar, colaborar e agir?
+- Que tipo de assento vocês precisam: banquetas altas, cadeiras móveis ou nenhum assento?
+- Vocês precisam de mesas? O tipo de mobiliário vai orientar o planejamento. Recomendamos não usar mesas.
+- Que ferramentas estão disponíveis? Há quadros brancos e flipcharts?
+- Há uma tela ou projetor de baixo consumo para exibir os [vídeos dos Shapers](https://www.youtube.com/c/GlobalShapers)?
+- Como é o ambiente? Tem luz natural para manter os Shapers despertos?
+- Há um sistema de som para criar o clima com música e dar energia às plenárias?
+- O barulho de fora pode atrapalhar a sessão? O ambiente é quente ou frio demais?
+- O ambiente vai esquentar demais ou ficar frio demais?
+- Dá para ajustar a temperatura ou evitar o ar-condicionado para economizar energia?
 
-#### 9. Communicate Accommodation Options { #9-communicate-accommodation-options }
+#### 9. Informem as opções de hospedagem { #9-communicate-accommodation-options }
 
-What is the optimal SHAPE or Retreat accommodation? Reserve a group booking for participants at a local hotel and/or residence (staying at a university or hosting Shapers at your homes are easy ways to reduce costs). Accommodation should be in walking distance of the SHAPE venue. If you go the hotel route, ask hotels if they have sustainability and security measures in place such as:
+Qual é a hospedagem ideal para um SHAPE ou Retiro? Façam uma reserva em grupo para os participantes em um hotel e/ou residência local (ficar em uma universidade ou hospedar os Shapers nas suas casas são formas fáceis de reduzir custos). A hospedagem deve ficar a uma distância que dê para fazer a pé até o local do SHAPE. Se optarem por hotel, perguntem se ele tem medidas de sustentabilidade e segurança, como:
 
-- Energy, waste and water reduction measures.
-- Environmentally responsible purchasing decisions (for example green bath amenities, room keys, cleaning products, suppliers, catering services, etc).
-- 24-hour on-site security services and/or personnel.
-- Clear emergency plans developed and communicated.
+- Medidas de redução do consumo de energia, de resíduos e de água.
+- Compras ambientalmente responsáveis (por exemplo, amenidades de banho sustentáveis, cartões-chave, produtos de limpeza, fornecedores, serviços de alimentação etc.).
+- Serviço e/ou equipe de segurança no local 24 horas.
+- Planos de emergência claros, elaborados e comunicados.
 
-#### 10. Plan Ahead for Food and Meals { #10-plan-ahead-for-food-and-meals }
+#### 10. Planejem com antecedência a alimentação e as refeições { #10-plan-ahead-for-food-and-meals }
 
-What is the best catering option? Catering is a nice-to-have not a need-to-have. If your budget is limited, walk participants to a nearby restaurant, canteen or food hall and let participants buy their own meals. If you do select a caterer, ask for well-balanced and sustainable options. Potluck dinners with host Hub members bringing their favorite local meals to a local green space or a common area in one of local shapers residence always proved to be the most valuable bonding experiences. Should you have difficulty with bringing all participants to one place for mealtime, having separate small group dinners at shaper homes or small diners also work. Remember, fancy or expensive options are rarely the most memorable comparing to more intimate and authentic experiences.
+Qual é a melhor opção de alimentação? Um bufê é desejável, mas não indispensável. Se o orçamento for limitado, leve os participantes a pé até um restaurante, cantina ou praça de alimentação próxima e deixe que cada um compre a sua refeição. Se escolherem um bufê, peçam opções equilibradas e sustentáveis. Jantares colaborativos, em que os membros do Hub anfitrião levam as suas comidas locais preferidas para uma área verde ou um espaço comum na casa de um dos Shapers locais, sempre se mostraram as experiências de integração mais valiosas. Se for difícil reunir todos os participantes em um só lugar para as refeições, jantares separados em pequenos grupos nas casas dos Shapers ou em restaurantes pequenos também funcionam. Lembrem-se: opções sofisticadas ou caras raramente são as mais memoráveis em comparação com experiências mais íntimas e autênticas.
 
-Propose seasonal, local and certified products. Consider vegetarian or vegan options to reduce C02 emissions. Request no packaging or single-use plastics (use water fountains with glasses and proper dishes instead of plastic bottles or disposable plates). Monitor the quantity of food ordered to reduce waste and work with a non-profit organization to redistribute unused food.
+Proponham produtos sazonais, locais e certificados. Considerem opções vegetarianas ou veganas para reduzir as emissões de CO2. Peçam que não haja embalagens nem plásticos descartáveis (usem bebedouros com copos e louça de verdade, em vez de garrafas plásticas ou pratos descartáveis). Controlem a quantidade de comida pedida para reduzir o desperdício e trabalhem com uma organização sem fins lucrativos para redistribuir a comida que sobrar.
 
-#### 11. Put in Place a Sustainability Strategy { #11-put-in-place-a-sustainability-strategy }
+#### 11. Adotem uma estratégia de sustentabilidade { #11-put-in-place-a-sustainability-strategy }
 
-Your hub should following the following recommendations:
+O seu Hub deve seguir as recomendações abaixo:
 
-- Ensure meal options provide healthy food, integrating low-impact ingredients and offer vegetarian choices (support food systems that are compatible with the planet's limits).
-- Optimize energy consumption and foster sustainable resource use (aim for a zero-waste event, refuse single-use plastics and collective surprise goods to reuse at other events).
-- Prioritize circularity in sourcing decisions and sustainability education (tell participants clearly how they can support you to achieve your event's sustainability objectives).
-- Minimize the CO2 emissions and the impact on biodiversity of your event (limit the use of transportation, prioritize hybrid or electric travel or ensure venues are in walking distance).
-- For CO2 emissions you cannot eliminate, consider offsetting SHAPE emissions (including participant travel) through a local project in your city and continue to iterate/improve. *For example at [SHAPE APAC in 2018](https://www.globalshapers.org/news-updates/shape-asia-pacific-2018), Bangkok Hub planted 22 trees per participant to offset the 84 tonnes of CO2 produced by the event to achieve a net zero carbon footprint.*
-- Strengthen engagement with local communities and stakeholders in your city on sustainability (including vendors like hotels, caterers, transport providers and more).
-- Ensure SHAPE activities are inclusive of all populations and that they are managed in a way that provides dignity for all. SHAPE events should benefit people and planet.
+- Garantir que as refeições ofereçam comida saudável, com ingredientes de baixo impacto e opções vegetarianas (apoiar sistemas alimentares compatíveis com os limites do planeta).
+- Otimizar o consumo de energia e promover o uso sustentável de recursos (buscar um evento lixo zero, recusar plásticos descartáveis e guardar os materiais que sobrarem para reutilizar em outros eventos).
+- Priorizar a circularidade nas decisões de compra e a educação para a sustentabilidade (dizer claramente aos participantes como eles podem ajudar a alcançar os objetivos de sustentabilidade do evento).
+- Minimizar as emissões de CO2 e o impacto do evento na biodiversidade (limitar o uso de transporte, priorizar deslocamentos híbridos ou elétricos ou garantir que os locais fiquem a uma distância que dê para fazer a pé).
+- Para as emissões de CO2 que não puderem ser eliminadas, considerem compensar as emissões do SHAPE (incluindo as viagens dos participantes) por meio de um projeto local na sua cidade, e continuem aprimorando. *Por exemplo, no [SHAPE APAC 2018](https://www.globalshapers.org/news-updates/shape-asia-pacific-2018), o Bangkok Hub plantou 22 árvores por participante para compensar as 84 toneladas de CO2 geradas pelo evento e zerar a sua pegada de carbono.*
+- Fortalecer o engajamento com as comunidades e as partes interessadas locais da sua cidade em torno da sustentabilidade (incluindo fornecedores como hotéis, bufês, empresas de transporte e outros).
+- Garantir que as atividades do SHAPE sejam inclusivas para todas as pessoas e conduzidas de forma a garantir dignidade para todos. Os eventos SHAPE devem beneficiar as pessoas e o planeta.
 
-Ask your Community Manager for a meeting with our partners at The Climate Reality Project for support to create your sustainability strategy.
+Peçam ao seu Community Manager uma reunião com os nossos parceiros do The Climate Reality Project para ter apoio na criação da sua estratégia de sustentabilidade.
 
-#### 12. Secure Transportation Partners, if Needed { #12-secure-transportation-partners-if-needed }
+#### 12. Garantam parceiros de transporte, se necessário { #12-secure-transportation-partners-if-needed }
 
-Consider how participants will travel to your event.
+Pensem em como os participantes vão chegar ao evento.
 
-- Arrival: Travelling by train generates up to 10 times fewer carbon emissions than airplane.
-- If possible, encourage participants to take the train or alternatively an eco-friendly airline.
-- Look for a carrier that uses sustainable aviation biofuel — like United, Qantas, and KLM.
-- Onsite, select venues and hotels that are within walking distance. Or use public transit.
-- For emissions that cannot be reduced, consider compensating for the SHAPE's associated CO2 emissions including travel (this [free website](https://www.myclimate.org/compensate/) can help track your event's emissions).
+- Chegada: viajar de trem gera até 10 vezes menos emissões de carbono do que de avião.
+- Se possível, incentivem os participantes a ir de trem ou, como alternativa, por uma companhia aérea mais sustentável.
+- Procurem uma companhia que use biocombustível sustentável de aviação, como United, Qantas e KLM.
+- No local, escolham locais e hotéis a uma distância que dê para fazer a pé. Ou usem o transporte público.
+- Para as emissões que não puderem ser reduzidas, considerem compensar as emissões de CO2 associadas ao SHAPE, incluindo as viagens (este [site gratuito](https://www.myclimate.org/compensate/) pode ajudar a calcular as emissões do evento).
 
-#### 13. Put in Place a Health and Safety Plan { #13-put-in-place-a-health-and-safety-plan }
+#### 13. Tenham um plano de saúde e segurança { #13-put-in-place-a-health-and-safety-plan }
 
-Consider the safety of hotels, venues, transportation routes and surrounding areas and how this may change depending on time of day. Remember that medical emergencies can happen, so as hosts have a plan in place to facilitate medical care and make sure all members on delivery team know the exact protocol to follow. Have ready contact details for medical services, hotel security and local police and make sure to include it in all participants materials. Communicate safety precautions to Shapers before arrival. For example, appropriate dress, speech, behaviour or norms in your city/country.
+Avaliem a segurança dos hotéis, dos locais do evento, dos trajetos e das áreas ao redor, e como isso pode mudar conforme o horário. Lembrem-se de que emergências médicas podem acontecer; por isso, como anfitriões, tenham um plano para facilitar o atendimento médico e garantam que todos os membros da equipe organizadora conheçam exatamente o protocolo a seguir. Tenham à mão os contatos dos serviços médicos, da segurança do hotel e da polícia local e incluam essas informações em todos os materiais dos participantes. Comuniquem as precauções de segurança aos Shapers antes da chegada. Por exemplo: vestimenta, linguagem, comportamento ou normas adequadas na sua cidade/país.
 
-**Clearly communicate your health and safety protocol to Global Shapers HQ for approval.** Update these measures regularly to adapt to any changes and based on ongoing consultations with authorities and experts, and share them in advance with all participants.
+**Comuniquem claramente o seu protocolo de saúde e segurança à sede dos Global Shapers para aprovação.** Atualizem essas medidas regularmente para se adaptar a mudanças e com base em consultas contínuas a autoridades e especialistas, e compartilhem-nas com antecedência com todos os participantes.
 
-#### 14. Prioritize Accessibility { #14-prioritize-accessibility }
+#### 14. Priorizem a acessibilidade { #14-prioritize-accessibility }
 
-It is our expectation that all SHAPE events are accessible to Global Shapers with disabilities. Taking care to create an accessible event benefits not only individuals with visible or known disabilities, but also helps to ensure that all participants, including individuals with non-obvious disabilities and/or chronic health conditions, are able to fully engage in all SHAPE activities.
+Esperamos que todos os eventos SHAPE sejam acessíveis a Global Shapers com deficiência. Cuidar da acessibilidade do evento beneficia não só as pessoas com deficiências visíveis ou conhecidas, mas também ajuda a garantir que todos os participantes, incluindo pessoas com deficiências não aparentes e/ou condições crônicas de saúde, possam participar plenamente de todas as atividades do SHAPE.
 
-- Include in your communications plan an invitation for participants to contact you about personal accessibility needs (i.e. assistive listening device, captioning, reserved front row seat, large printed materials, advance copy of slides to be projected, wheelchair access, scent-free room, lactation room, gender neutral bathroom, dietary restrictions and other).
-- Follow-up on all requests received. If it appears that you are unable to meet a specific need, let the Global Shaper who make the request know and plan ahead accordingly.
-- Check event venues in advance for visibility (for those with impaired sight): Does it have clear signage, well-lit meeting spaces and projection screens visible from all seats?
-- Consider acoustics (for those with hearing impairment): Does the venue have roving microphones, can unnecessary background noise be limited, is there onsite interpretation?
-- Prioritize mobility (for those in a wheelchair or who have other mobility limitations: Is there accessible parking near the venue, proximity to public transportation, ramp and/or elevator access, accessible bathrooms, barrier-free pathways, wide doorways, etc?
-- At the event, ensure speakers deliver their presentations with accessibility in mind (i.e. sub materials in advance so they can be forwarded to individuals who may not be able to view screens, verbally describe visual materials, have printed copies available in large font, ensure speakers always use a microphone, activate captions in any videos used, etc.)
-- Encourage hourly breaks to ensure members have time to rest and reenergize. Facilitate small breakouts to ensure meaningful participation of introverted Global Shapers.
-- Designate a hub member to be responsible for accessibility at the event, as well as help with seating, ensuring captioning, maintaining clear pathways or other needs.
-- Clearly indicate allergens and gluten-free, vegan, vegetarian or other options.
+- Incluam no plano de comunicação um convite para que os participantes entrem em contato sobre necessidades pessoais de acessibilidade (por exemplo, aparelho de apoio auditivo, legendas, assento reservado na primeira fila, materiais impressos em fonte grande, cópia antecipada dos slides que serão projetados, acesso para cadeira de rodas, sala sem fragrâncias, sala de amamentação, banheiro sem distinção de gênero, restrições alimentares e outras).
+- Deem retorno a todos os pedidos recebidos. Se perceberem que não vão conseguir atender a alguma necessidade específica, avisem o Global Shaper que fez o pedido e planejem com antecedência.
+- Verifiquem os locais com antecedência quanto à visibilidade (para pessoas com deficiência visual): há sinalização clara, espaços bem iluminados e telas de projeção visíveis de todos os assentos?
+- Pensem na acústica (para pessoas com deficiência auditiva): o local tem microfones volantes, é possível limitar ruídos de fundo desnecessários, há interpretação no local?
+- Priorizem a mobilidade (para pessoas em cadeira de rodas ou com outras limitações de mobilidade): há estacionamento acessível perto do local, proximidade do transporte público, rampa e/ou elevador, banheiros acessíveis, caminhos sem obstáculos, portas largas etc.?
+- No evento, garantam que os palestrantes façam as suas apresentações pensando na acessibilidade (por exemplo, enviar os materiais com antecedência para que sejam repassados a quem talvez não consiga ver as telas, descrever verbalmente os materiais visuais, ter cópias impressas em fonte grande, garantir que os palestrantes sempre usem microfone, ativar legendas nos vídeos usados etc.).
+- Incentivem pausas a cada hora, para que os membros possam descansar e recarregar as energias. Façam pequenas sessões em grupo para garantir a participação significativa de Global Shapers mais introvertidos.
+- Designem um membro do Hub como responsável pela acessibilidade no evento, ajudando com os assentos, as legendas, a manutenção de caminhos livres e outras necessidades.
+- Indiquem claramente os alérgenos e as opções sem glúten, veganas, vegetarianas ou outras.
 
-#### 15. Promote Your Event Widely { #15-promote-your-event-widely }
+#### 15. Divulguem amplamente o evento { #15-promote-your-event-widely }
 
-Ensure appropriate branding in your event space. For example, when a photo is taken by a participant what logo is visible? We want your hub logo to be visible, not a company or hotel logo. Appropriate branding must be applied to any material (printed and audio-visual) used or produced during the event. Ask Global Shapers HQ for high resolution logos for printed and promotional materials. **All branded materials must be approved by HQ.** **Use of the World Economic Forum's or Global Shapers Community logo is strictly prohibited for retreats or Hub activities.**
+Garantam a identidade visual adequada no espaço do evento. Por exemplo: quando um participante tira uma foto, que logotipo aparece? Queremos que o logotipo do seu Hub apareça, e não o de uma empresa ou hotel. A identidade visual adequada deve ser aplicada a todo material (impresso e audiovisual) usado ou produzido durante o evento. Peçam à sede dos Global Shapers os logotipos em alta resolução para materiais impressos e de divulgação. **Todos os materiais com a marca devem ser aprovados pela sede.** **O uso do logotipo do Fórum Econômico Mundial ou da Global Shapers Community é estritamente proibido em Retiros ou atividades de Hub.**
 
-#### 18. Establish a Clear Funding and Fundraising Plan { #18-establish-a-clear-funding-and-fundraising-plan }
+#### 18. Tenham um plano claro de financiamento e captação { #18-establish-a-clear-funding-and-fundraising-plan }
 
-Funding is an important structural element of any event. Set a budget and share it with HQ. Make it as sustainable, responsible and inclusive as possible.
+O financiamento é um elemento estrutural importante de qualquer evento. Definam um orçamento e compartilhem-no com a sede. Façam com que ele seja o mais sustentável, responsável e inclusivo possível.
 
-The Forum provides grants to support the development of SHAPEs. Grant funds may only be used for charitable or educational purposes. The Forum will disburse grants in one instalment to be deposited into hub bank accounts. Hubs shall provide receipts and documents detailing the use of funds within 30 days of the conclusion of SHAPE.
+O Fórum concede verbas para apoiar a realização dos SHAPEs. Essas verbas só podem ser usadas para fins beneficentes ou educacionais. O Fórum vai repassar a verba em uma única parcela, depositada na conta bancária do Hub. Os Hubs devem apresentar recibos e documentos detalhando o uso dos recursos em até 30 dias após o encerramento do SHAPE.
 
-Retreats do not get funding from the Global Shapers HQ or World Economic Forum.
+Os Retiros não recebem financiamento da sede dos Global Shapers nem do Fórum Econômico Mundial.
 
-If your event requires additional funding, your hub is responsible to find local sponsors. Inform HQ before you contact sponsors or finalize any agreements. Coordinate with the Forum's Business Engagement Team to identify regional constituents who may be able to support you.
+Se o seu evento precisar de recursos adicionais, o seu Hub é responsável por encontrar patrocinadores locais. Informem a sede antes de contatar patrocinadores ou fechar qualquer acordo. Coordenem com a equipe de Business Engagement do Fórum para identificar públicos da região que possam apoiar vocês.
 
-- **Register Your Hub as a Non-profit Organization So You Can Receive Grant Funds or Sponsorship:** To do this, you will need to have governance and financial controls in place and hub members who are willing to commit time to hub administration.
-- **Clarify the Issue That Your Event Will Explore:** Depending on issue area, consider how your event will inspire change. Make a connection to how your event reinforces the mission of the community and meets the needs of a target audience or donor.
-- **Timeline and Budget Planning:** Draft a detailed budget to estimate costs and demonstrate to funders your expectations and commitment to transparency. Develop a plan for allocating resources, including contingency plans for unexpected expenses.
-- **Search for Grants:** Conduct research on corporate and foundation websites to find a potential fit for your funding needs. In some countries, websites are available that provide a search directory for grants. For example, [Foundation Centre](https://fconline.foundationcenter.org/) and Grant Space host databases that allow you to look for available grants by purpose, issue area, amount and timeline. This [webinar](https://learning.candid.org/training/courses/introduction-to-finding-grants/?_ga=2.79064852.1046327054.1513248488-1348749107.1509454223) explains how to begin a grant search.
-- **Storytelling is Crucial:** In order to search for, inspire and maintain the interest of donors, build a narrative around your event to make it relevant and relatable. By encouraging donors to become part of your story, you can create a sense of ownership. [Read more](https://www.causevox.com/blog/how-to-get-started-in-storytelling-for-fundraising-cara-jones-interview/) about the power of storytelling for a social cause.
-- **Draft a Strong Proposal:** Create a template and adapt it based on a particular funder’s preferences. Watch this tutorial on [how to write a proposal](https://learning.candid.org/resources/knowledge-base/grant-proposals/) and start by looking at grant proposal examples. Ask HQ for an email template to send to sponsors.
+- **Registrem o Hub como organização sem fins lucrativos para poder receber doações ou patrocínios:** Para isso, vocês vão precisar de governança e controles financeiros e de membros do Hub dispostos a dedicar tempo à administração do Hub.
+- **Deixem clara a questão que o evento vai explorar:** Dependendo da área temática, pensem em como o evento vai inspirar mudanças. Mostrem como o evento reforça a missão da comunidade e atende às necessidades de um público-alvo ou doador.
+- **Cronograma e orçamento:** Elaborem um orçamento detalhado para estimar os custos e mostrar aos financiadores as suas expectativas e o seu compromisso com a transparência. Façam um plano de alocação de recursos, incluindo planos de contingência para despesas inesperadas.
+- **Procurem financiamentos:** Pesquisem nos sites de empresas e fundações para encontrar oportunidades que atendam às suas necessidades. Em alguns países, há sites com diretórios de busca de financiamentos. Por exemplo, o [Foundation Centre](https://fconline.foundationcenter.org/) e o Grant Space mantêm bases de dados que permitem buscar financiamentos disponíveis por finalidade, área temática, valor e prazo. Este [webinar](https://learning.candid.org/training/courses/introduction-to-finding-grants/?_ga=2.79064852.1046327054.1513248488-1348749107.1509454223) explica como começar a buscar financiamentos.
+- **Contar histórias é fundamental:** Para encontrar, inspirar e manter o interesse dos doadores, construam uma narrativa em torno do evento que o torne relevante e próximo. Ao convidar os doadores a fazer parte da sua história, vocês criam um senso de pertencimento. [Leia mais](https://www.causevox.com/blog/how-to-get-started-in-storytelling-for-fundraising-cara-jones-interview/) sobre o poder do storytelling para uma causa social.
+- **Escrevam uma proposta forte:** Criem um modelo e adaptem-no às preferências de cada financiador. Assistam a este tutorial sobre [como escrever uma proposta](https://learning.candid.org/resources/knowledge-base/grant-proposals/) e comecem olhando exemplos de propostas. Peçam à sede um modelo de e-mail para enviar aos patrocinadores.
 
-Important aspects to keep in mind:
+Pontos importantes para ter em mente:
 
-- Your hub **cannot** pursue commercial interests or at any time try to obtain funding from [community partners](https://www.globalshapers.org/partnerships). Supporters should know that association with your hub does not imply endorsement by the Global Shapers Community or the World Economic Forum.
-- When referencing your event in grant proposals, marketing materials or media, practice the following standard. For example you can say that your retreat is an event of your Hub and your Hub is part of the Global Shapers Community, while the Global Shapers Community is an initiative of the World Economic Forum. You cannot say that the event is an event of the Forum.
-- **Use the following language about the community:** *Founded by the [World Economic Forum](https://www.weforum.org/), the [Global Shapers Community](https://www.globalshapers.org/) is a network of 10,000 young people under the age of 30 driving dialogue, action and change in 500 city-based hubs in over 150 countries.*
+- O seu Hub **não pode** buscar interesses comerciais nem, em momento algum, tentar obter financiamento de [parceiros da comunidade](https://www.globalshapers.org/partnerships). Os apoiadores devem saber que a associação com o seu Hub não significa endosso da Global Shapers Community nem do Fórum Econômico Mundial.
+- Ao mencionar o evento em propostas de financiamento, materiais de divulgação ou na imprensa, sigam este padrão. Por exemplo, vocês podem dizer que o Retiro é um evento do seu Hub e que o seu Hub faz parte da Global Shapers Community, sendo a Global Shapers Community uma iniciativa do Fórum Econômico Mundial. Vocês não podem dizer que o evento é um evento do Fórum.
+- **Usem este texto sobre a comunidade:** *Fundada pelo [Fórum Econômico Mundial](https://www.weforum.org/), a [Global Shapers Community](https://www.globalshapers.org/) é uma rede de 10.000 jovens com menos de 30 anos que promovem diálogo, ação e mudança em 500 Hubs, sediados em cidades de mais de 150 países.*
 
-#### 17. Ensure You Are Covered by Reliable Insurance { #17-ensure-you-are-covered-by-reliable-insurance }
+#### 17. Garantam um seguro confiável { #17-ensure-you-are-covered-by-reliable-insurance }
 
-Most venues and hotels will be covered by commercial liability insurance to cover against risks at in-house events. Check with your venue and hotel to see what is covered. In addition, seek legal advice about third-party liability insurance. This differs by country. You may need supplementary insurance to cover claims for compensation from participants for property damage or personal injury (for example, injuries during transport, illness related to catering or accidents due to inadequate safety precautions). Ask an expert to ensure you are protected.
+A maioria dos locais de eventos e hotéis tem seguro de responsabilidade civil que cobre os riscos de eventos realizados nas suas instalações. Verifiquem com o local e o hotel o que está coberto. Além disso, busquem orientação jurídica sobre seguro de responsabilidade civil perante terceiros, que varia de país para país. Talvez vocês precisem de um seguro complementar para cobrir pedidos de indenização de participantes por danos materiais ou pessoais (por exemplo, lesões durante o transporte, problemas de saúde ligados à alimentação ou acidentes causados por precauções de segurança insuficientes). Consultem um especialista para garantir que vocês estejam protegidos.
 
-> To avoid any unfortunate situations for your Hub members, we strongly recommend you establish a clear policy with regards to liability for injuries and other damages liability. Make sure all participants acknowledged they read and understood/signed a notice on their own responsibility for any injuries and damages and do not expect the Hub to cover related expenses etc.
+> Para evitar situações desagradáveis para os membros do seu Hub, recomendamos fortemente que vocês definam uma política clara sobre a responsabilidade por lesões e outros danos. Garantam que todos os participantes confirmem que leram e entenderam/assinaram um termo de responsabilidade pessoal por quaisquer lesões e danos e que não esperam que o Hub cubra as despesas relacionadas etc.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/19fb09c1-0fd2-4328-ad51-bdd44ee85153.jpg){ loading=lazy width=588 height=241 }](assets/images/19fb09c1-0fd2-4328-ad51-bdd44ee85153.jpg)
 </figure>
 
-#### Process refers to your event's programme and the series of activities that will help achieve your objectives.Remember, you are designing for young people who are diverse in expertise, education, income and race – but are united by their desire to catalyze positive change. Your program should reflect this. { #process-refers-to-your-events-programme-and-the-series-of-activities-that-will-help-achieve-your-objectivesremember-you-are-designing-for-young-people-who-are-diverse-in-expertise-education-income-and-race--but-are-united-by-their-desire-to-catalyze-positive-change-your-program-should-reflect-this }
+#### O processo é a programação do evento e a sequência de atividades que vão ajudar a alcançar os seus objetivos. Lembrem-se: vocês estão planejando para jovens diversos em especialidade, formação, renda e raça, mas unidos pelo desejo de catalisar mudanças positivas. A programação deve refletir isso. { #process-refers-to-your-events-programme-and-the-series-of-activities-that-will-help-achieve-your-objectivesremember-you-are-designing-for-young-people-who-are-diverse-in-expertise-education-income-and-race--but-are-united-by-their-desire-to-catalyze-positive-change-your-program-should-reflect-this }
 
-- **PARTICIPANTS:** Remember, 75% of participants must be from your region and no more than 15% can be Alumni. You may wish to develop a waitlist for additional participants.
-- **EVENT DURATION:** Most SHAPE events begin on Friday evening with a welcome reception and end mid-day on Sunday with a closing plenary. Optional activities are sometimes organized before or after the official programme. For Retreats, you can also plan for a shorter program with a welcome dinner and one full day event.
+- **PARTICIPANTES:** Lembrem-se: 75% dos participantes devem ser da sua região, e no máximo 15% podem ser Alumni. Vocês podem criar uma lista de espera para participantes adicionais.
+- **DURAÇÃO DO EVENTO:** A maioria dos eventos SHAPE começa na sexta-feira à noite com uma recepção de boas-vindas e termina no domingo ao meio-dia com uma plenária de encerramento. Às vezes são organizadas atividades opcionais antes ou depois da programação oficial. Nos Retiros, vocês também podem planejar uma programação mais curta, com um jantar de boas-vindas e um dia inteiro de evento.
 
-#### 18. Include Core Sessions in Your Programme { #18-include-core-sessions-in-your-programme }
+#### 18. Incluam as sessões obrigatórias na programação { #18-include-core-sessions-in-your-programme }
 
-Each event must include the following sessions:
+Todo evento deve incluir as seguintes sessões:
 
-- **Orientation Session Led by Global Shapers HQ:** This session explores the mission of the community – why we were created and what we stand for. This is a 60-minute session.
-- **Project Marketplace or Workshop:** At each SHAPE or Retreat event, at least one session must showcase and strengthen the latest impact initiatives and projects of hubs in the region.
-- **Leadership Sessions:** One or more sessions must focus on strengthening youth leadership and our values of passion, integrity, service, cooperation and commitment.
-- **Opening/Closing Plenaries:** Plenaries bring Shapers together around a common purpose and shared actions. Plenaries serve to connect the dots and help Shapers reflect on their experience.
+- **Sessão de orientação conduzida pela sede dos Global Shapers:** Essa sessão explora a missão da comunidade: por que fomos criados e o que defendemos. É uma sessão de 60 minutos.
+- **Feira ou workshop de projetos:** Em cada SHAPE ou Retiro, pelo menos uma sessão deve apresentar e fortalecer as iniciativas e os projetos de impacto mais recentes dos Hubs da região.
+- **Sessões de liderança:** Uma ou mais sessões devem focar no fortalecimento da liderança jovem e dos nossos valores de paixão, integridade, serviço, cooperação e compromisso.
+- **Plenárias de abertura/encerramento:** As plenárias reúnem os Shapers em torno de um propósito comum e de ações compartilhadas. Servem para ligar os pontos e ajudar os Shapers a refletir sobre a sua experiência.
 
-#### 19. Learn From Successful Sessions From the Past { #19-learn-from-successful-sessions-from-the-past }
+#### 19. Aprendam com sessões bem-sucedidas do passado { #19-learn-from-successful-sessions-from-the-past }
 
-You can be daring and design your own sessions (ensure this process is collaborative) and there are also best practices and ideas that you can replicate.
+Vocês podem ousar e criar as suas próprias sessões (garantam que o processo seja colaborativo), e também há boas práticas e ideias que podem ser replicadas.
 
-- **Learning Journeys:** Push participants outside their comfort zones and explore what makes your city unique. Discover innovative responses to local challenges, organizations disrupting the status quo or places of historical or cultural significance.
-- **Shaper Stories:** Listen to the voices of Shapers. Select 3 Shapers from your region who have powerful stories to tell about inspiring impact or leadership in 5-10 minute talks.
-- **Shaper-led Interviews:** Instead of a panel or a keynote speaker, try interviews where leaders share their insights. Create up-close and personal experiences with speakers.
-- **Knowledge xChange:** Create groups of 8-10 Shapers for in-depth conversations on the issues that matter. Whether exploring regional or hub challenges, this intimate setting is designed to inspire participants with new insights and ideas and spark new connections.
-- **#Shape-a-thon:** Consider a hackathon where Shapers work in small groups with local non-profits to identify solutions to their challenges. Create a call for applications. This is a way for hubs to build awareness and credibility with local stakeholders.
-- **Power of Vulnerability:** Create space for Shapers to share their personal leadership challenges. By introducing the notion of vulnerability, you can radically alter how Shapers interact and relate to one another. Real emotions are what people remember!
-- **Mindfulness Exercises:** The world is changing fast and performing at full potential is hard. Create opportunities for participants to focus on their health and wellbeing.
-- **Immersive Lunch or Dinner Sessions:** Introduce Shapers to your city through local cuisine. Have hub members host Shapers at their home or favourite local restaurant for a shared meal. The more personal your activities are, the more memorable it will be.
+- **Jornadas de aprendizado:** Tirem os participantes da zona de conforto e explorem o que torna a sua cidade única. Descubram respostas inovadoras a desafios locais, organizações que estão mudando o status quo ou lugares de importância histórica ou cultural.
+- **Histórias de Shapers:** Ouçam as vozes dos Shapers. Escolham 3 Shapers da sua região que tenham histórias marcantes sobre impacto ou liderança inspiradores para falas de 5 a 10 minutos.
+- **Entrevistas conduzidas por Shapers:** Em vez de um painel ou de uma palestra principal, experimentem entrevistas em que os líderes compartilhem as suas percepções. Criem experiências próximas e pessoais com os palestrantes.
+- **Knowledge xChange:** Formem grupos de 8 a 10 Shapers para conversas aprofundadas sobre os temas que importam. Seja para explorar desafios regionais ou do Hub, esse formato intimista foi pensado para inspirar os participantes com novas ideias e percepções e gerar novas conexões.
+- **#Shape-a-thon:** Considerem um hackathon em que os Shapers trabalhem em pequenos grupos com organizações sem fins lucrativos locais para encontrar soluções para os seus desafios. Abram uma chamada para inscrições. É uma forma de os Hubs ganharem visibilidade e credibilidade junto às partes interessadas locais.
+- **O poder da vulnerabilidade:** Criem espaço para que os Shapers compartilhem os seus desafios pessoais de liderança. Ao introduzir a ideia de vulnerabilidade, vocês podem mudar radicalmente a forma como os Shapers interagem e se relacionam. São as emoções verdadeiras que as pessoas lembram!
+- **Exercícios de mindfulness:** O mundo está mudando rápido, e render no máximo do potencial é difícil. Criem oportunidades para os participantes cuidarem da saúde e do bem-estar.
+- **Almoços ou jantares imersivos:** Apresentem a sua cidade aos Shapers pela culinária local. Peçam aos membros do Hub que recebam Shapers em casa ou no seu restaurante local preferido para uma refeição em conjunto. Quanto mais pessoais forem as atividades, mais memoráveis elas serão.
 
-#### 20. Avoid Keynote Speeches or Panel Discussions { #20-avoid-keynote-speeches-or-panel-discussions }
+#### 20. Evitem palestras principais ou painéis { #20-avoid-keynote-speeches-or-panel-discussions }
 
-These sessions enable external guests to share insights at the expense of Shapers. At worst, they are un-engaging and self-promotional. If you do decide to include panels or speeches, keep presentations to a maximum of 10 minutes. Don’t include slides and select Shapers as moderators to draw out insights from the audience.
+Essas sessões dão espaço para convidados externos compartilharem as suas visões em detrimento dos Shapers. Na pior das hipóteses, são pouco envolventes e autopromocionais. Se decidirem incluir painéis ou palestras, limitem as apresentações a no máximo 10 minutos. Não usem slides e escolham Shapers como moderadores para trazer as percepções do público.
 
-#### 21. Track and Share Your Progress { #21-track-and-share-your-progress }
+#### 21. Acompanhem e compartilhem o progresso { #21-track-and-share-your-progress }
 
-Create a design document that outlines each session including start and end times, titles, short descriptions, team responsible, speakers and set-up requirements. Here is an example. Update this document after every meeting and share it with the hub (feel free to ask your Community Manager for a template). This document is for internal use only. Create a simplified agenda or programme-at-a-glance for Shapers.
+Criem um documento de planejamento que descreva cada sessão, incluindo horários de início e fim, títulos, descrições curtas, equipe responsável, palestrantes e necessidades de montagem. Veja um exemplo. Atualizem esse documento depois de cada reunião e compartilhem-no com o Hub (fiquem à vontade para pedir um modelo ao seu Community Manager). Esse documento é apenas para uso interno. Criem uma agenda simplificada ou uma programação resumida para os Shapers.
 
-#### 22. Ensure That All Sessions in the Programme Fit Together { #22-ensure-that-all-sessions-in-the-programme-fit-together }
+#### 22. Garantam que todas as sessões da programação se encaixem { #22-ensure-that-all-sessions-in-the-programme-fit-together }
 
-Walk through your programme and put yourself in the shoes of participants. Ask yourself:
+Percorram a programação e coloquem-se no lugar dos participantes. Perguntem-se:
 
-- When is check-in? How will they get to the venue?
-- Do they need to pre-select sessions that run in parallel? What will they need to know to go from one session to the next?
-- Is there enough time for transitions and bio breaks?
-- Is there individual work or big/small group work?
-- Will they work with their hands, hearts or heads?
-- Who will guide them throughout the day?
-- How will they get back to the hotel?
+- Quando é o credenciamento? Como eles vão chegar ao local?
+- Eles precisam escolher com antecedência sessões que acontecem em paralelo? O que precisam saber para ir de uma sessão para a outra?
+- Há tempo suficiente para as transições e para idas ao banheiro?
+- Há trabalho individual ou em grupos grandes/pequenos?
+- Eles vão trabalhar com as mãos, o coração ou a cabeça?
+- Quem vai guiá-los ao longo do dia?
+- Como eles vão voltar para o hotel?
 
-Going to this level of detail is needed when planning logistics and designing your programme. Share your design document with your Community Manager who can help you identify the small details that matter.
+Esse nível de detalhe é necessário ao planejar a logística e desenhar a programação. Compartilhem o documento de planejamento com o seu Community Manager, que pode ajudar a identificar os pequenos detalhes que fazem diferença.
 
-#### 23. Use TopLink to Plan Your Event { #23-use-toplink-to-plan-your-event }
+#### 23. Usem o TopLink para planejar o evento { #23-use-toplink-to-plan-your-event }
 
-- Centralize event registration and useful information in a **Meeting Overview and Interest Survey** shared in the TopLink page of your event (For SHAPEs only)
-- See the [list of Shapers](https://www.globalshapers.org/shapers) and search by country or insight area to find Shapers near you.
-- See the [list of hubs](https://www.globalshapers.org/hubs) and search by country.
-- Access the list of [Social Innovators](https://toplink.weforum.org/communities/a0eb0000000CwPNAA0/schwab-foundation-for-social-entrepreneurship/members#objectType=member&from=0&size=12&query=kenza.mhaimdat@weforum.org) and [YGLs](https://toplink.weforum.org/communities/a0eb0000000CwS6AAK/the-forum-of-young-global-leaders/members) and search by country.
-- [Explore projects](https://toplink.weforum.org/initiatives/explore) by hub, region and impact area. Send direct messages to project leads..
+- Centralizem as inscrições e as informações úteis do evento em um **Meeting Overview and Interest Survey** (resumo do encontro e pesquisa de interesse) compartilhado na página do evento no TopLink (somente para SHAPEs)
+- Vejam a [lista de Shapers](https://www.globalshapers.org/shapers) e busquem por país ou área temática para encontrar Shapers perto de vocês.
+- Vejam a [lista de Hubs](https://www.globalshapers.org/hubs) e busquem por país.
+- Acessem a lista de [Social Innovators](https://toplink.weforum.org/communities/a0eb0000000CwPNAA0/schwab-foundation-for-social-entrepreneurship/members#objectType=member&from=0&size=12&query=kenza.mhaimdat@weforum.org) e de [YGLs](https://toplink.weforum.org/communities/a0eb0000000CwS6AAK/the-forum-of-young-global-leaders/members) e busquem por país.
+- [Explorem projetos](https://toplink.weforum.org/initiatives/explore) por Hub, região e área de impacto. Enviem mensagens diretas aos líderes dos projetos.
 
-#### 24. Create a Robust Communication Plan { #24-create-a-robust-communication-plan }
+#### 24. Criem um plano de comunicação sólido { #24-create-a-robust-communication-plan }
 
-- Ask HQ to send a save-the-date and official invitations to all regional members.
-- Consider the creation of a SHAPE or Retreat event WhatsApp and add your Community Manager.
-- Share a Meeting Overview, Useful Information Guide and Programme with participants.
-- Promote your event on social media and consider a participant-led campaign.
-- Send a welcome message to participants including how to get to the hotel, when and where registration will take place and what participants should bring with them.
-- Send nightly messages with programme highlights and key information participants need to know for the next day (like what time the bus will leave in the morning or sessions start).
-- Send a thank you message to Shapers as soon as you can. Include a post-event survey and ask participants to give honest feedback.
+- Peçam à sede que envie um save-the-date e os convites oficiais a todos os membros da região.
+- Considerem criar um grupo de WhatsApp do SHAPE ou Retiro e adicionem o seu Community Manager.
+- Compartilhem com os participantes o resumo do encontro, um guia de informações úteis e a programação.
+- Divulguem o evento nas redes sociais e considerem uma campanha conduzida pelos participantes.
+- Enviem uma mensagem de boas-vindas aos participantes, explicando como chegar ao hotel, quando e onde será o credenciamento e o que eles devem levar.
+- Enviem mensagens todas as noites com os destaques da programação e as informações importantes para o dia seguinte (como o horário de saída do ônibus pela manhã ou de início das sessões).
+- Enviem uma mensagem de agradecimento aos Shapers o quanto antes. Incluam uma pesquisa pós-evento e peçam aos participantes um feedback honesto.
 
-> HQ reserves the right, at its sole discretion, to cancel a SHAPE or Retreat if hosts do not comply with the terms of agreement or do not have the capacity to organize the event. We will send five days written notice to your hub.
+> A sede se reserva o direito de, a seu exclusivo critério, cancelar um SHAPE ou Retiro se os anfitriões não cumprirem os termos do acordo ou não tiverem capacidade de organizar o evento. Enviaremos ao seu Hub um aviso por escrito com cinco dias de antecedência.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/c10ff534-d4ee-42ab-a9f7-25419eb9a7d3.jpg){ loading=lazy width=786 height=269 }](assets/images/c10ff534-d4ee-42ab-a9f7-25419eb9a7d3.jpg)
 </figure>
 
-#### Facilitation refers to the delivery of event, including how your hub organizes itself to bring the program to life. Your hub must embody the behaviors you want to see in participants. The way each member of the team focuses, collaborates, listens, responds, engages and speaks will be copied by participants. { #facilitation-refers-to-the-delivery-of-event-including-how-your-hub-organizes-itself-to-bring-the-program-to-life-your-hub-must-embody-the-behaviors-you-want-to-see-in-participants-the-way-each-member-of-the-team-focuses-collaborates-listens-responds-engages-and-speaks-will-be-copied-by-participants }
+#### A facilitação é a realização do evento, incluindo a forma como o seu Hub se organiza para dar vida à programação. O seu Hub deve incorporar os comportamentos que quer ver nos participantes. A forma como cada membro da equipe se concentra, colabora, ouve, responde, se envolve e fala será copiada pelos participantes. { #facilitation-refers-to-the-delivery-of-event-including-how-your-hub-organizes-itself-to-bring-the-program-to-life-your-hub-must-embody-the-behaviors-you-want-to-see-in-participants-the-way-each-member-of-the-team-focuses-collaborates-listens-responds-engages-and-speaks-will-be-copied-by-participants }
 
-#### 25. Ensure That Team Members Are in Sync { #25-ensure-that-team-members-are-in-sync }
+#### 25. Garantam que a equipe esteja em sintonia { #25-ensure-that-team-members-are-in-sync }
 
-24 hours before your event takes place, walk through the programme session by session with all hub members. Ensure every team member knows their responsibilities and visit the venue as a team to bring the event to life. Once the event begins, organize regular circle-ups with team members to revisit the agenda, coordinate set-up, support one another to complete tasks and share highlights for the day. Invite your Community Champion and Community Manager to attend circle-ups.
+24 horas antes do evento, percorram a programação sessão por sessão com todos os membros do Hub. Garantam que cada membro da equipe conheça as suas responsabilidades e visitem o local em equipe para visualizar o evento. Depois que o evento começar, façam rodas de alinhamento regulares com a equipe para revisar a agenda, coordenar a montagem, ajudar uns aos outros a concluir as tarefas e compartilhar os destaques do dia. Convidem o seu Community Champion e o seu Community Manager para essas rodas.
 
-#### 26. Assign Clear Facilitation Roles { #26-assign-clear-facilitation-roles }
+#### 26. Definam papéis claros de facilitação { #26-assign-clear-facilitation-roles }
 
-As you start planning your event and not later than 1 month prior to its start, assign the following roles:
+Ao começar a planejar o evento, e no máximo 1 mês antes do início, definam os seguintes papéis:
 
-- **Process Facilitator** (event lead): Responsible for coordinating the work of the hub, scheduling circle-ups and maintaining team energy and focus.
-- **Logistics Lead:** Responsible for time-keeping to ensure all activities and sessions run on-time, including the arrival of transportation and catering.
-- **Registration Lead:** Responsible for coordinating registration, including distributing badges and welcome packs, and collecting registration fees if applicable.
-- **Environment Lead:** Responsible for room setup and the overall look and feel of the event, coordinating the team to design and refresh spaces as needed.
-- **Production Lead:** Responsible for creating and sharing knowledge objects and session assignments when needed and capturing participants' ideas to share after.
-- **Speakers Manager:** Responsible for ensuring speakers arrive on time and reminding them of the audience and specific features of the session.
-- **Session Lead(s):** Responsible for ensuring sessions run smoothly, responding to any requests from participants or challenges that may arrise.
-- **Music:** Responsible for selecting and playing music that fits the theme of the event as well as the tone or insights emerging from the work of participants.
-- **Photography:** Responsible for capturing clear, high-resolution digital photographs of participants and work outputs to safe after (often someone external).
+- **Facilitador do processo** (líder do evento): Responsável por coordenar o trabalho do Hub, marcar as rodas de alinhamento e manter a energia e o foco da equipe.
+- **Líder de logística:** Responsável por controlar o tempo, garantindo que todas as atividades e sessões aconteçam no horário, incluindo a chegada do transporte e da alimentação.
+- **Líder de credenciamento:** Responsável por coordenar o credenciamento, incluindo a entrega de crachás e kits de boas-vindas e a cobrança das taxas de inscrição, se houver.
+- **Líder de ambiente:** Responsável pela montagem das salas e pelo visual geral do evento, coordenando a equipe para preparar e renovar os espaços conforme necessário.
+- **Líder de produção:** Responsável por criar e compartilhar materiais de conhecimento e tarefas das sessões, quando necessário, e por registrar as ideias dos participantes para compartilhar depois.
+- **Gestor de palestrantes:** Responsável por garantir que os palestrantes cheguem no horário e por lembrá-los do público e das características específicas da sessão.
+- **Líder(es) de sessão:** Responsável(is) por garantir que as sessões aconteçam sem problemas, respondendo a pedidos dos participantes ou a desafios que possam surgir.
+- **Música:** Responsável por escolher e tocar músicas que combinem com o tema do evento e com o tom ou as ideias que surgirem do trabalho dos participantes.
+- **Fotografia:** Responsável por fazer fotos digitais nítidas e em alta resolução dos participantes e dos trabalhos produzidos, para guardar depois (muitas vezes, uma pessoa de fora).
 
-#### 27. Maintain a Standard of Excellence for Your Team and Ensure a Positive Hub Experience { #27-maintain-a-standard-of-excellence-for-your-team-and-ensure-a-positive-hub-experience }
+#### 27. Mantenham um padrão de excelência na equipe e garantam uma experiência positiva no Hub { #27-maintain-a-standard-of-excellence-for-your-team-and-ensure-a-positive-hub-experience }
 
-Members of the host hub are the secret to hosting a successful event. As a hub aim for the following traits:
+Os membros do Hub anfitrião são o segredo de um evento bem-sucedido. Como Hub, busquem as seguintes características:
 
-- **Commitment to Learning and Teaching:** There are many moving parts to an event. Take time to help team members understand their role upfront and share what you know with others.
-- **Initiative and Self-Starting:** Hub members must recognize and take advantage of the opportunities to learn, try new things and step up to new roles. See what needs to be done – and just do it!
-- **Context and Understanding:** Team members need to understand the event's objectives to see the big picture and see how their role fits into the work of others and the overall success of the event.
-- **Flexibility and Service-Orientation:** Be comfortable with change. Things won't always go according to plan and this is ok. Stay focused on achieving your objectives and meeting the needs of participants.
-- **Commitment to Fun:** The ability to maintain one's sense of humour in spite of long-hours, short deadlines and high-pressure situations is essential.
+- **Compromisso com aprender e ensinar:** Um evento tem muitas partes em movimento. Reservem tempo para ajudar os membros da equipe a entender o seu papel desde o início e compartilhem o que sabem com os outros.
+- **Iniciativa e autonomia:** Os membros do Hub devem reconhecer e aproveitar as oportunidades de aprender, experimentar coisas novas e assumir novos papéis. Vejam o que precisa ser feito e façam!
+- **Contexto e compreensão:** Os membros da equipe precisam entender os objetivos do evento para ver o quadro geral e como o seu papel se encaixa no trabalho dos outros e no sucesso do evento.
+- **Flexibilidade e espírito de serviço:** Lidem bem com mudanças. Nem sempre as coisas vão sair como planejado, e tudo bem. Mantenham o foco em alcançar os objetivos e atender às necessidades dos participantes.
+- **Compromisso com a diversão:** É essencial manter o bom humor apesar das longas jornadas, dos prazos curtos e das situações de pressão.
 
-#### 28. Prioritize Shapers When Selecting Speakers, Moderators or Facilitators for Sessions { #28-prioritize-shapers-when-selecting-speakers-moderators-or-facilitators-for-sessions }
+#### 28. Priorizem Shapers na escolha de palestrantes, moderadores ou facilitadores { #28-prioritize-shapers-when-selecting-speakers-moderators-or-facilitators-for-sessions }
 
-Our community members are remarkable. Ask your Community Manager for a list of remarkable speakers in your region. Keep external guests to a minimum. **If you do plan to invite external speakers, request approval from your Community Manager.** Ensure guests know their audience: young leaders who expect high-impact, interactive and personal remarks. Make sure they are open to Q/A formats. Shapers often value the questions they get to ask at the end of the session more the remarks themselves – this is the content that relates directly to their interests.
+Os membros da nossa comunidade são extraordinários. Peçam ao seu Community Manager uma lista de palestrantes de destaque na sua região. Reduzam ao mínimo os convidados externos. **Se pretenderem convidar palestrantes externos, peçam a aprovação do seu Community Manager.** Garantam que os convidados conheçam o público: jovens líderes que esperam falas de alto impacto, interativas e pessoais. Verifiquem se eles estão abertos a formatos de perguntas e respostas. Muitas vezes os Shapers valorizam mais as perguntas que podem fazer no fim da sessão do que a fala em si, porque esse é o conteúdo diretamente ligado aos seus interesses.
 
-#### 29. Schedule Briefings for Speakers { #29-schedule-briefings-for-speakers }
+#### 29. Marquem conversas de alinhamento com os palestrantes { #29-schedule-briefings-for-speakers }
 
-Schedule a speakers briefing call prior to the event to introduce the session and your objectives. During the event, asks speakers, moderators and facilitators to arrive to the session 30-minutes prior to meet one another and rehearse. You may wish to show them the time signal you will use to let them know when the session should be wrapping up.
+Marquem uma chamada de alinhamento com os palestrantes antes do evento para apresentar a sessão e os seus objetivos. Durante o evento, peçam aos palestrantes, moderadores e facilitadores que cheguem à sessão 30 minutos antes para se conhecerem e ensaiarem. Vocês podem mostrar a eles o sinal que vão usar para avisar quando a sessão deve começar a ser encerrada.
 
-#### 30. Promote Sustainability and Accessibility Strategies { #30-promote-sustainability-and-accessibility-strategies }
+#### 30. Divulguem as estratégias de sustentabilidade e acessibilidade { #30-promote-sustainability-and-accessibility-strategies }
 
-When starting the event, include your hub's hard work in your opening remarks especially when it comes to the safety, sustainability and accessibility strategies you have put in place. Your Community Manager can help you to write compelling and compassionate opening remarks that set the tone for your SHAPE event and kick things off on the right foot.
+Na abertura do evento, mencionem o trabalho do seu Hub, especialmente as estratégias de segurança, sustentabilidade e acessibilidade que vocês adotaram. O seu Community Manager pode ajudar a escrever um discurso de abertura envolvente e acolhedor, que dê o tom do seu evento SHAPE e comece tudo com o pé direito.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/31689329-c077-43b9-8937-a7757d3082db.jpg){ loading=lazy width=600 height=230 }](assets/images/31689329-c077-43b9-8937-a7757d3082db.jpg)
 </figure>
 
-#### Once your event finishes, be sure to communicate the results with the entire Global Shapers Community. Documenting what went well and the challenges you faced, helps us to improve SHAPEs and Retreats from year to year and provide the right support to future hosts. { #once-your-event-finishes-be-sure-to-communicate-the-results-with-the-entire-global-shapers-community-documenting-what-went-well-and-the-challenges-you-faced-helps-us-to-improve-shapes-and-retreats-from-year-to-year-and-provide-the-right-support-to-future-hosts }
+#### Quando o evento terminar, comuniquem os resultados a toda a Global Shapers Community. Documentar o que deu certo e os desafios enfrentados nos ajuda a melhorar os SHAPEs e Retiros a cada ano e a dar o apoio certo aos próximos anfitriões. { #once-your-event-finishes-be-sure-to-communicate-the-results-with-the-entire-global-shapers-community-documenting-what-went-well-and-the-challenges-you-faced-helps-us-to-improve-shapes-and-retreats-from-year-to-year-and-provide-the-right-support-to-future-hosts }
 
-#### 31. Send a feedback survey to participants { #31-send-a-feedback-survey-to-participants }
+#### 31. Enviem uma pesquisa de feedback aos participantes { #31-send-a-feedback-survey-to-participants }
 
-Send participants a feedback survey to assess what went well and what could be improved. You may want to ask some of the following questions:
+Enviem aos participantes uma pesquisa de feedback para avaliar o que deu certo e o que pode melhorar. Vocês podem fazer algumas destas perguntas:
 
-- Did you make meaningful connections?
-- Did you learn something new about the community?
-- Did you learn new leadership skills or values?
-- Did you accelerate or strengthen a hub project?
-- What was your favourite session or highlight?
-- What is one thing that would you have changed?
-- Were you satisfied with the hotel, food and venues?
+- Você fez conexões significativas?
+- Você aprendeu algo novo sobre a comunidade?
+- Você aprendeu novas habilidades ou valores de liderança?
+- Você acelerou ou fortaleceu um projeto de Hub?
+- Qual foi a sua sessão ou o seu momento preferido?
+- Que coisa você teria mudado?
+- Você ficou satisfeito com o hotel, a comida e os locais?
 
-#### 32. Debrief the Experience as a Team { #32-debrief-the-experience-as-a-team }
+#### 32. Façam um balanço da experiência em equipe { #32-debrief-the-experience-as-a-team }
 
-After the event, organize a comprehensive debrief as a hub and with your Community Champion and Community Manager. This is an important moment to thank team members and recognize the work that was put into the event. Ask hub members:
+Depois do evento, façam um balanço completo como Hub e com o seu Community Champion e o seu Community Manager. É um momento importante para agradecer aos membros da equipe e reconhecer o trabalho dedicado ao evento. Perguntem aos membros do Hub:
 
-- Were the objectives we set as a team met?
-- Was the event insightful, memorable and inspiring?
-- What new ideas, projects or initiatives emerged?
-- Did the hub work well together as a team?
-- What could the team have done better?
+- Os objetivos que definimos como equipe foram alcançados?
+- O evento foi enriquecedor, memorável e inspirador?
+- Que novas ideias, projetos ou iniciativas surgiram?
+- O Hub trabalhou bem em equipe?
+- O que a equipe poderia ter feito melhor?
 
-#### 33. Share Highlights with HQ { #33-share-highlights-with-hq }
+#### 33. Compartilhem os destaques com a sede { #33-share-highlights-with-hq }
 
-Host hubs must provide HQ a highlights report within 60 days of the conclusion. Draft a summary of the event, including number of participants and program highlights, and send it to your Community Manager with all the official photos and videos.
+Os Hubs anfitriões devem enviar à sede um relatório de destaques em até 60 dias após o encerramento. Escrevam um resumo do evento, incluindo o número de participantes e os destaques da programação, e enviem ao seu Community Manager com todas as fotos e vídeos oficiais.
 
-By sharing this information with us, we can help to promote your hard work in the Global Shapers Community's monthly [Newsletter](newsletter-and-live-show-repository.md), [website](https://express.adobe.com/slate-web/www.globalshapers.org) and on our social media. We can also help you to promote your efforts with local media or by [writing for the Agenda](https://www.weforum.org/agenda/2020/12/write-for-agenda) (the Forum's blog).
+Ao compartilhar essas informações conosco, podemos ajudar a divulgar o seu trabalho na [Newsletter](newsletter-and-live-show-repository.md) mensal da Global Shapers Community, no [site](https://express.adobe.com/slate-web/www.globalshapers.org) e nas nossas redes sociais. Também podemos ajudar a divulgar os seus esforços na imprensa local ou por meio de [artigos para a Agenda](https://www.weforum.org/agenda/2020/12/write-for-agenda) (o blog do Fórum).
 
-#### 34. Submit all Receipts and Financial Documents (For SHAPEs Only) { #34-submit-all-receipts-and-financial-documents-for-shapes-only }
+#### 34. Enviem todos os recibos e documentos financeiros (somente para SHAPEs) { #34-submit-all-receipts-and-financial-documents-for-shapes-only }
 
-Hubs must provide receipts and documents detailing the use of all funds provided by the Forum and/or The Climate Reality Project within 30 days of the conclusion of SHAPE.
+Os Hubs devem apresentar recibos e documentos detalhando o uso de todos os recursos repassados pelo Fórum e/ou pelo The Climate Reality Project em até 30 dias após o encerramento do SHAPE.
 
-#### 35. Leave a Legacy Locally { #35-leave-a-legacy-locally }
+#### 35. Deixem um legado local { #35-leave-a-legacy-locally }
 
-Hosting a SHAPE or a Retreat is a unique opportunity to build your brand and demonstrate your hub's impact to city stakeholders.
+Sediar um SHAPE ou um Retiro é uma oportunidade única de construir a sua marca e mostrar o impacto do seu Hub às partes interessadas da cidade.
 
-- Invite your mayor, city officials, potential partners, business leaders or donors to see first-hand the power of young people to affect positive change. Share event highlights with local stakeholders or consider a project that you can continue post-event to give back to your community or contributors to your event. Ensure the SHAPE has a positive legacy in your hub and that all members feel like they have something new to look forward to.
-- Complete a local project with participants.
+- Convidem o prefeito, autoridades municipais, possíveis parceiros, líderes empresariais ou doadores para ver de perto a força dos jovens para gerar mudanças positivas. Compartilhem os destaques do evento com as partes interessadas locais ou considerem um projeto que possa continuar depois do evento, para retribuir à comunidade ou a quem contribuiu com o evento. Garantam que o SHAPE deixe um legado positivo no seu Hub e que todos os membros sintam que têm algo novo pela frente.
+- Realizem um projeto local com os participantes.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/ffdcf439-2326-4b0d-8c65-b36c58eea06c.jpg){ loading=lazy width=1024 height=247 }](assets/images/ffdcf439-2326-4b0d-8c65-b36c58eea06c.jpg)
 </figure>
 
-> We believe in a world where young people are central to solution-building, policy-making and lasting change. Our community is a saleable solution for organizing and mobilizing the full potential of young people. Thank you for building this movement with us by dedicating your time and energy to hosting a memorable retreat.
+> Acreditamos em um mundo em que os jovens são centrais na construção de soluções, na formulação de políticas e em mudanças duradouras. A nossa comunidade é uma solução escalável para organizar e mobilizar todo o potencial dos jovens. Obrigado por construir este movimento conosco, dedicando o seu tempo e a sua energia para sediar um Retiro memorável.
 
-[Return to Homepage](index.md){ .md-button }
+[Voltar à página inicial](index.md){ .md-button }
 { .gsc-center }

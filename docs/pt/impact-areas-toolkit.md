@@ -1,277 +1,274 @@
 ---
-title: Impact Areas Toolkit
+title: Kit de Ferramentas das Áreas de Impacto
 source_url: https://new.express.adobe.com/webpage/mOSiQtExJz2A9
 source_id: mOSiQtExJz2A9
 scraped_at: '2026-12-07'
-description: 'Last update: June 2023'
+description: 'Última atualização: junho de 2023'
+translated: true
 translation_of_hash: 3ccb9753d0105887
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/a2693d5d-4c0a-42ef-b81a-9784eb741d81.jpg){ .gsc-hero-bg }
 
-# Impact Areas Toolkit
+# Kit de Ferramentas das Áreas de Impacto
 
-<p class="gsc-hero-subtitle">Last update: June 2023</p>
+<p class="gsc-hero-subtitle">Última atualização: junho de 2023</p>
 
 </div>
 
-### Areas of Impact { #areas-of-impact }
+### Áreas de impacto { #areas-of-impact }
 
-From addressing climate change, to expanding the rights of women and girls, to demanding economic justice – the next generation faces complex global challenges. These problems cannot be tackled by traditional approaches, and responsibility for solving them cannot rest in the hands of a few. Instead, we need broad movements that place all citizens, especially young people, at the heart of solution-building and lasting change.
+Do enfrentamento da mudança climática à ampliação dos direitos de mulheres e meninas e à luta por justiça econômica, a próxima geração enfrenta desafios globais complexos. Esses problemas não podem ser resolvidos com abordagens tradicionais, e a responsabilidade de resolvê-los não pode ficar nas mãos de poucos. Precisamos, em vez disso, de movimentos amplos que coloquem todos os cidadãos, especialmente os jovens, no centro da construção de soluções e de mudanças duradouras.
 
-That’s why at the Global Shapers Annual Summit 2018, hub leaders determined three priority impact areas to mobilise the community and create transformational change: Climate and Environment, Education and Employment, Equity and Inclusion. Recognizing the need to build on the foundation on this work, the community's [10-Year Anniversary](https://widgets.weforum.org/gsc-10-year-anniversary/index.html) in 2021 marked the launch of six new impact areas.
+Por isso, no Global Shapers Annual Summit 2018, as lideranças dos Hubs definiram três áreas de impacto prioritárias para mobilizar a comunidade e gerar uma mudança transformadora: Clima e Meio Ambiente, Educação e Emprego, Equidade e Inclusão. Reconhecendo a necessidade de avançar a partir dessa base, o [aniversário de 10 anos](https://widgets.weforum.org/gsc-10-year-anniversary/index.html) da comunidade, em 2021, marcou o lançamento de seis novas áreas de impacto.
 
-Help us build a movement for a better future by advancing hub projects and bold actions in one or more of our areas of impact. [Share your impact](https://spark.adobe.com/page/QEcGUDAXoYtlT/) with us on TopLink.
+Ajude-nos a construir um movimento por um futuro melhor, fazendo avançar projetos de Hub e ações ousadas em uma ou mais das nossas áreas de impacto. [Compartilhe o seu impacto](https://spark.adobe.com/page/QEcGUDAXoYtlT/) conosco no TopLink.
 
-#### Explore the Impact Areas { #explore-the-impact-areas }
+#### Conheça as áreas de impacto { #explore-the-impact-areas }
 
-When thinking about the community's new impact areas, keep in mind this helpful acronym: **I-SHAPE**
+Ao pensar nas novas áreas de impacto da comunidade, lembre-se desta sigla: **I-SHAPE**
 
-- ***I for Inclusion*** - Create inclusive communities: Advocate for human rights, modernize social norms and disrupt harmful stereotypes related to gender, race, sexual orientation, disability, homelessness, statelessness, and more.
-- ***S for Skills*** - Reskill for the future: Provide all people with better education, skills and jobs to ensure no one is left behind in the Fourth Industrial Revolution, along with promoting new standards of work, digital literacy, online safety, and more.
-- ***H for Health*** - Improve health and well-being: Achieve health equality, ensure access to health services, address the social determinants of health, advance youth mental health support, respond to pandemics, and more.
-- ***A for Aid -*** Deliver basic needs: Respond to local disasters, take humanitarian action, end hunger, fight extreme poverty, and more, to support the world’s most vulnerable communities.
-- ***P for Planet*** - Protect the planet: Reduce emissions, hold political and business leaders accountable, promote sustainable consumption, preserve biodiversity, protect nature, and more.
-- ***E for Engagement*** - Strengthen civic engagement: Empower minority leadership, mobilize citizen voting, inspire youth to run for local politics, ensure representation in decision-making and solution-building at all levels of society, and more.
+- ***I de Inclusion (inclusão)*** - Criar comunidades inclusivas: Defender os direitos humanos, modernizar normas sociais e combater estereótipos nocivos relacionados a gênero, raça, orientação sexual, deficiência, situação de rua, apatridia e muito mais.
+- ***S de Skills (habilidades)*** - Requalificar para o futuro: Oferecer a todas as pessoas educação, habilidades e empregos melhores, para que ninguém fique para trás na Quarta Revolução Industrial, além de promover novos padrões de trabalho, alfabetização digital, segurança online e muito mais.
+- ***H de Health (saúde)*** - Melhorar a saúde e o bem-estar: Alcançar a igualdade em saúde, garantir o acesso a serviços de saúde, enfrentar os determinantes sociais da saúde, ampliar o apoio à saúde mental dos jovens, responder a pandemias e muito mais.
+- ***A de Aid (ajuda) -*** Atender às necessidades básicas: Responder a desastres locais, promover ações humanitárias, acabar com a fome, combater a pobreza extrema e muito mais, para apoiar as comunidades mais vulneráveis do mundo.
+- ***P de Planet (planeta)*** - Proteger o planeta: Reduzir emissões, cobrar responsabilidade de líderes políticos e empresariais, promover o consumo sustentável, preservar a biodiversidade, proteger a natureza e muito mais.
+- ***E de Engagement (engajamento)*** - Fortalecer o engajamento cívico: Fortalecer a liderança de minorias, mobilizar a participação eleitoral, inspirar jovens a disputar a política local, garantir representação na tomada de decisões e na construção de soluções em todos os níveis da sociedade e muito mais.
 
-There is so much that the community is working on to advance our Impact Areas. In the rest of this guide, you will find a **selection of initiatives and hub projects** to inspire you - we encourage you to learn more and engage. You will also find **examples of KPIs** (Key Performance Indicators) to help you set your impact targets and know what you will measure to determine your project's success.
+A comunidade está fazendo muita coisa para avançar nas nossas áreas de impacto. No restante deste guia, você encontra uma **seleção de iniciativas e projetos de Hub** para se inspirar; incentivamos você a saber mais e se envolver. Também há **exemplos de KPIs** (indicadores-chave de desempenho) para ajudar a definir as suas metas de impacto e o que você vai medir para avaliar o sucesso do projeto.
 
-#### General Key Performance Indicators { #general-key-performance-indicators }
+#### Indicadores-chave de desempenho gerais { #general-key-performance-indicators }
 
-- number of people directly benefited (non-Shapers)
-- number of organizations or communities directly benefited (e.g. NGOs/schools)
-- number of people reached or mobilized (e.g. through pledges made, social media/news/articles/blog views)
-- number of classes, sessions, trainings or workshops held
-- number of donations made by the project (e.g. books, information pamphlets, health kits)
-- amount of funds raised or in kind support (in USD)
-- number of policies changed (e.g. laws, organizational policies)
+- número de pessoas beneficiadas diretamente (que não sejam Shapers)
+- número de organizações ou comunidades beneficiadas diretamente (por exemplo, ONGs/escolas)
+- número de pessoas alcançadas ou mobilizadas (por exemplo, por meio de compromissos assumidos, redes sociais/notícias/artigos/visualizações de blog)
+- número de aulas, sessões, capacitações ou workshops realizados
+- número de doações feitas pelo projeto (por exemplo, livros, folhetos informativos, kits de saúde)
+- valor arrecadado ou apoio em espécie recebido (em USD)
+- número de políticas alteradas (por exemplo, leis, políticas organizacionais)
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/2039ef9a-8003-4928-867e-8e0e65f8f1a3.jpg){ loading=lazy width=2560 height=1706 }](assets/images/2039ef9a-8003-4928-867e-8e0e65f8f1a3.jpg)
 </figure>
 
-### Create Inclusive Communities { #create-inclusive-communities }
+### Criar comunidades inclusivas { #create-inclusive-communities }
 
-#### Gender Equity { #gender-equity }
+#### Equidade de gênero { #gender-equity }
 
-Gender equity is not only a fundamental human right, but also a necessary foundation for more peaceful and prosperous societies. Transforming discriminatory gender norms and stereotypes and providing women and girls with equal access to education, healthcare, decent work, and representation are crucial to support global economic development and protect human rights for all. Whether it’s [addressing the gender gap in the tech industry in Cape Town, South Africa](https://toplink.weforum.org/initiatives/explore/a0s0X00000EUlxiQAD/overview) or [improving access to menstrual hygiene for women in marginalized communities in Navi Mumbai, India](https://toplink.weforum.org/initiatives/explore/a0s0X00000RQwT6QAL/overview), Shapers are committed to building a more equitable and inclusive future.
+A equidade de gênero não é só um direito humano fundamental, mas também uma base necessária para sociedades mais pacíficas e prósperas. Transformar normas e estereótipos de gênero discriminatórios e garantir a mulheres e meninas acesso igual à educação, à saúde, ao trabalho digno e à representação é essencial para apoiar o desenvolvimento econômico global e proteger os direitos humanos de todos. Seja [reduzindo a desigualdade de gênero no setor de tecnologia na Cidade do Cabo, África do Sul](https://toplink.weforum.org/initiatives/explore/a0s0X00000EUlxiQAD/overview), ou [ampliando o acesso à higiene menstrual para mulheres de comunidades marginalizadas em Navi Mumbai, Índia](https://toplink.weforum.org/initiatives/explore/a0s0X00000RQwT6QAL/overview), os Shapers têm o compromisso de construir um futuro mais justo e inclusivo.
 
-#### Social Inclusion { #social-inclusion }
+#### Inclusão social { #social-inclusion }
 
-In every country there are certain groups that confront barriers preventing them from fully participating in political, economic and social life—including but not limited to migrants, indigenous peoples, sexual and gender minorities, people with disabilities, and people experiencing homelessness. Whether it’s [creating workplace opportunities for the transgender community in Belo Horizonte, Brazil](https://toplink.weforum.org/initiatives/explore/a0s0X00000EUl8aQAD/overview) or [providing support to people with disabilities](https://toplink.weforum.org/initiatives/explore/a0s0X00000RR8k0QAD/overview), Shapers take action to protect the rights and dignity of disadvantaged groups and accelerate inclusion around the world.
+Em todos os países, alguns grupos enfrentam barreiras que os impedem de participar plenamente da vida política, econômica e social, incluindo, entre outros, migrantes, povos indígenas, minorias sexuais e de gênero, pessoas com deficiência e pessoas em situação de rua. Seja [criando oportunidades de trabalho para a comunidade trans em Belo Horizonte, Brasil](https://toplink.weforum.org/initiatives/explore/a0s0X00000EUl8aQAD/overview), ou [apoiando pessoas com deficiência](https://toplink.weforum.org/initiatives/explore/a0s0X00000RR8k0QAD/overview), os Shapers agem para proteger os direitos e a dignidade de grupos em desvantagem e acelerar a inclusão no mundo todo.
 
-#### Racial Equity { #racial-equity }
+#### Equidade racial { #racial-equity }
 
-Achieving racial equity will be one of the most important issues our community will tackle in the coming decade. One way to achieve social change in organizations or societies is to incorporate racial equity and inclusion at every stage of work. Global Shapers are taking action against racial injustice whether it be by [developing a racial justice toolkit](https://toplink.weforum.org/initiatives/explore/a0s0X00000RQxA2QAL/overview) or [creating a template letter to demand change in companies and organizations](https://toplink.weforum.org/initiatives/explore/a0s0X00000RR9HeQAL/overview).
+Alcançar a equidade racial será uma das questões mais importantes que a nossa comunidade vai enfrentar na próxima década. Uma forma de gerar transformação social em organizações ou sociedades é incorporar a equidade e a inclusão racial em todas as etapas do trabalho. Os Global Shapers estão agindo contra a injustiça racial, seja [desenvolvendo um kit de ferramentas sobre justiça racial](https://toplink.weforum.org/initiatives/explore/a0s0X00000RQxA2QAL/overview) ou [criando um modelo de carta para exigir mudanças em empresas e organizações](https://toplink.weforum.org/initiatives/explore/a0s0X00000RR9HeQAL/overview).
 
-#### Cross-hub Initiatives { #cross-hub-initiatives }
+#### Iniciativas entre Hubs { #cross-hub-initiatives }
 
-- **Shaping Disability** seeks to reinforce Global Shaper efforts to address inequalities and recognize persons with disabilities in the social-economic strata. The collaboration started in 2020 and includes a series of online activities, web-based discussions, offline events and more around disability inclusion. [Learn more and get involved.](https://toplink.weforum.org/initiatives/explore/a0s0X00000RR8k0QAD/overview)
+- **Shaping Disability** busca fortalecer os esforços dos Global Shapers para enfrentar desigualdades e dar reconhecimento às pessoas com deficiência em todas as camadas socioeconômicas. A colaboração começou em 2020 e inclui uma série de atividades online, discussões pela internet, eventos presenciais e mais sobre a inclusão de pessoas com deficiência. [Saiba mais e participe.](https://toplink.weforum.org/initiatives/explore/a0s0X00000RR8k0QAD/overview)
 
-#### KPI Examples { #kpi-examples }
+#### Exemplos de KPIs { #kpi-examples }
 
-- number of courses focused on raising awareness about discrimination
-- number of informative campaigns focused on raising awareness about discrimination
-- number of leadership courses offered to people from marginalized communities
-- number of initiatives orientated to empower and promote social, economic, and political inclusion
-- number of activities focused on the inclusion of people with disabilities
-- number of girls and women given menstrual health education
+- número de cursos voltados à conscientização sobre discriminação
+- número de campanhas informativas voltadas à conscientização sobre discriminação
+- número de cursos de liderança oferecidos a pessoas de comunidades marginalizadas
+- número de iniciativas voltadas a fortalecer e promover a inclusão social, econômica e política
+- número de atividades voltadas à inclusão de pessoas com deficiência
+- número de meninas e mulheres que receberam educação sobre saúde menstrual
 
-#### Get involved { #get-involved }
+#### Participe { #get-involved }
 
-Join the [Create inclusive communities](https://toplink.weforum.org/groups/7c8d08c0-b186-4fa0-af52-bed9854784b6/create-inclusive-communities) group on TopLink to join the discussion! Contribute to and learn from what other hubs are doing in this impact area.
+Entre no grupo [Create inclusive communities](https://toplink.weforum.org/groups/7c8d08c0-b186-4fa0-af52-bed9854784b6/create-inclusive-communities) no TopLink para participar da discussão! Contribua e aprenda com o que outros Hubs estão fazendo nesta área de impacto.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/3f8982d8-3bc7-45fa-981a-04fbf4258b12.jpg){ loading=lazy width=2560 height=1706 }](assets/images/3f8982d8-3bc7-45fa-981a-04fbf4258b12.jpg)
 </figure>
 
-### Reskill for the Future { #reskill-for-the-future }
+### Requalificar para o futuro { #reskill-for-the-future }
 
-#### Market-Ready Skills { #market-ready-skills }
+#### Habilidades para o mercado { #market-ready-skills }
 
-Skills of the future more commonly referred to as 21st century skills is a widely cited term used to describe a whole set of skills that are conducive to employment in today’s market. While technology-based proficiencies around coding, machine learning and artificial intelligence often take precedence, the skills required to succeed in the future also include soft skills around communication that are often imparted through successful mentoring. Shapers are working on bridging the skills gap with projects ranging from [providing young people with effective career guidance in Thimphu, Bhutan](https://toplink.weforum.org/initiatives/explore/a0s680000004CA6AAM/overview) to [equipping teachers with new skills on communications, technology and leadership in Surat, India](https://toplink.weforum.org/initiatives/explore/a0s680000004QLfAAM/overview).
+As habilidades do futuro, mais conhecidas como habilidades do século 21, são um termo muito usado para descrever um conjunto de competências que favorecem a empregabilidade no mercado atual. Embora as competências tecnológicas, como programação, aprendizado de máquina e inteligência artificial, costumem ter prioridade, as habilidades necessárias para ter sucesso no futuro também incluem habilidades comportamentais de comunicação, muitas vezes transmitidas por meio de uma boa mentoria. Os Shapers estão trabalhando para reduzir a lacuna de habilidades com projetos que vão de [oferecer aos jovens uma orientação profissional eficaz em Thimphu, Butão](https://toplink.weforum.org/initiatives/explore/a0s680000004CA6AAM/overview), a [capacitar professores em comunicação, tecnologia e liderança em Surat, Índia](https://toplink.weforum.org/initiatives/explore/a0s680000004QLfAAM/overview).
 
-#### Digital Equity { #digital-equity }
+#### Equidade digital { #digital-equity }
 
-Thanks to the increased role of technology in society, digital literacy is increasingly cited as the most important and valuable skill of our time. Digital literacy is often assumed to be synonymous for internet equity - that is to provide internet access to the remaining 4 billion people who are currently disconnected. While this is an important component, digital literacy also covers other less known aspects including online privacy and security, which remains a growing priority for governments and technology companies throughout the world so that users can interact safely and securely on the worldwide web. [Whether it's giving underprivileged teenagers access to technology, formative digital literacy and market-ready skills for employment in Lagos, Nigeria](https://toplink.weforum.org/initiatives/explore/a0s0X00000OMUNeQAP/overview), or [creating a programme to spread awareness on cybercrime and protect citizens in Coimbatore, India](https://toplink.weforum.org/initiatives/explore/a0s680000004DuFAAU/overview), Shapers are working on advancing digital equity around the world.
+Com o papel cada vez maior da tecnologia na sociedade, a alfabetização digital é cada vez mais apontada como a habilidade mais importante e valiosa do nosso tempo. Muitas vezes, a alfabetização digital é vista como sinônimo de equidade no acesso à internet, ou seja, levar internet aos 4 bilhões de pessoas que hoje estão desconectadas. Embora esse seja um componente importante, a alfabetização digital também abrange outros aspectos menos conhecidos, como a privacidade e a segurança online, que seguem como prioridade crescente para governos e empresas de tecnologia do mundo todo, para que os usuários possam interagir com segurança na internet. [Seja dando a adolescentes em situação de vulnerabilidade acesso à tecnologia, formação em alfabetização digital e habilidades para o mercado de trabalho em Lagos, Nigéria](https://toplink.weforum.org/initiatives/explore/a0s0X00000OMUNeQAP/overview), ou [criando um programa para conscientizar sobre crimes cibernéticos e proteger os cidadãos em Coimbatore, Índia](https://toplink.weforum.org/initiatives/explore/a0s680000004DuFAAU/overview), os Shapers estão trabalhando para promover a equidade digital no mundo todo.
 
-#### Quality Education { #quality-education }
+#### Educação de qualidade { #quality-education }
 
-While half of all employees will need reskilling by 2025, ensuring that the global population has the right skills for the future of work starts with the millions of children that head to school everyday. Equal access to quality education should be available for every child. Whether it's by [creating reading rooms to empower young people in rural communities in Pakistan](https://toplink.weforum.org/initiatives/explore/a0s0X00000RRAcsQAH/overview) or [providing solar lamps to rural communities to enable children to improve their school performance in Kenya](https://toplink.weforum.org/initiatives/explore/a0s680000004Gn2AAE/overview), Shapers are focusing their efforts to support quality education for all.
+Embora metade de todos os trabalhadores vá precisar de requalificação até 2025, garantir que a população mundial tenha as habilidades certas para o futuro do trabalho começa pelos milhões de crianças que vão à escola todos os dias. Todas as crianças devem ter acesso igual a uma educação de qualidade. Seja [criando salas de leitura para fortalecer jovens de comunidades rurais no Paquistão](https://toplink.weforum.org/initiatives/explore/a0s0X00000RRAcsQAH/overview) ou [levando lâmpadas solares a comunidades rurais para ajudar as crianças a melhorar o desempenho escolar no Quênia](https://toplink.weforum.org/initiatives/explore/a0s680000004Gn2AAE/overview), os Shapers estão concentrando esforços para apoiar uma educação de qualidade para todos.
 
-#### KPI Examples { #kpi-examples_1 }
+#### Exemplos de KPIs { #kpi-examples_1 }
 
-- number of trainings focused on relevant skills for employment
-- number of participants of the employment trainings
-- number of teachers trained
-- number of students supported to attend school (e.g. help with enrollment, school supplies, school meals, etc.)
-- number of schools constructed
-- number of schools improved
+- número de capacitações focadas em habilidades relevantes para o emprego
+- número de participantes das capacitações para o emprego
+- número de professores capacitados
+- número de alunos apoiados para frequentar a escola (por exemplo, ajuda com matrícula, material escolar, merenda etc.)
+- número de escolas construídas
+- número de escolas melhoradas
 
-#### Get Involved { #get-involved_1 }
+#### Participe { #get-involved_1 }
 
-Join the [Reskill for the future](https://toplink.weforum.org/groups/bdbce484-10c4-4b2f-b8a5-d49636bb7cd9/reskill-for-the-future) group on TopLink to join the discussion! Contribute to and learn from what other hubs are doing in this impact area.
+Entre no grupo [Reskill for the future](https://toplink.weforum.org/groups/bdbce484-10c4-4b2f-b8a5-d49636bb7cd9/reskill-for-the-future) no TopLink para participar da discussão! Contribua e aprenda com o que outros Hubs estão fazendo nesta área de impacto.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/da79f45d-76e5-46cc-815d-7eddb801f53e.jpg){ loading=lazy width=2560 height=1706 }](assets/images/da79f45d-76e5-46cc-815d-7eddb801f53e.jpg)
 </figure>
 
-### Improve Health and Well-being { #improve-health-and-well-being }
+### Melhorar a saúde e o bem-estar { #improve-health-and-well-being }
 
-#### Health and Healthcare { #health-and-healthcare }
+#### Saúde e atendimento de saúde { #health-and-healthcare }
 
-In all countries, wide disparities remain in the access to healthcare of various groups, with social factors such as education, employment status, income level, gender, race and ethnicity having a considerable influence on health outcomes. Whether it’s [organizing blood donation drives](https://toplink.weforum.org/initiatives/explore/a0s0X00000LmbB9QAJ/overview) or [educating children on how smoking is harmful to their health while also engaging with government to enforce under-age smoking regulations in Nabulus, Palestine](https://toplink.weforum.org/initiatives/explore/a0s0X00000Spf0ZQAR/overview), Shapers are committed to addressing inequities in health, and ensuring healthier and more prosperous lives for all.
+Em todos os países, ainda há grandes desigualdades no acesso de diferentes grupos à saúde, e fatores sociais como escolaridade, situação de emprego, renda, gênero, raça e etnia têm grande influência nos resultados de saúde. Seja [organizando campanhas de doação de sangue](https://toplink.weforum.org/initiatives/explore/a0s0X00000LmbB9QAJ/overview) ou [ensinando crianças sobre os danos do cigarro à saúde e, ao mesmo tempo, trabalhando com o governo para fazer cumprir as regras contra o fumo de menores em Nablus, Palestina](https://toplink.weforum.org/initiatives/explore/a0s0X00000Spf0ZQAR/overview), os Shapers têm o compromisso de enfrentar as desigualdades em saúde e garantir vidas mais saudáveis e prósperas para todos.
 
-#### Mental Health and Well-being { #mental-health-and-well-being }
+#### Saúde mental e bem-estar { #mental-health-and-well-being }
 
-Although the importance of mental health is being increasingly recognized worldwide particularly with the alarming unrest triggered by COVID-19, harmful stigmas around mental health still exist in many countries. There is still much that needs to be done in order to break down barriers around the topic of mental health and to ensure that everyone in need has access to mental health services. Whether it’s [training community members in Psychological First Aid to provide mental health support](https://toplink.weforum.org/initiatives/explore/a0s0X00000OMV0sQAH/overview) or [advocating for policy change for young people in need of support in Manizales, Colombia](https://toplink.weforum.org/initiatives/explore/a0s0X00000RQwsWQAT/overview), Shapers are passionate about helping those in need and promoting mental health and well-being for all.
+Embora a importância da saúde mental seja cada vez mais reconhecida no mundo todo, especialmente com a preocupante instabilidade causada pela COVID-19, estigmas nocivos sobre saúde mental ainda existem em muitos países. Ainda há muito a fazer para derrubar as barreiras em torno do tema e garantir que todos que precisam tenham acesso a serviços de saúde mental. Seja [capacitando membros da comunidade em Primeiros Socorros Psicológicos para oferecer apoio em saúde mental](https://toplink.weforum.org/initiatives/explore/a0s0X00000OMV0sQAH/overview) ou [defendendo mudanças de políticas para jovens que precisam de apoio em Manizales, Colômbia](https://toplink.weforum.org/initiatives/explore/a0s0X00000RQwsWQAT/overview), os Shapers se dedicam a ajudar quem precisa e a promover a saúde mental e o bem-estar de todos.
 
-#### Cross-hub initiatives { #cross-hub-initiatives_1 }
+#### Iniciativas entre Hubs { #cross-hub-initiatives_1 }
 
-- **Shapers for Mental Health**’s main goal is to provide mental health support for people around the world who would otherwise not have access to it. The primary means to achieve this objective is to train volunteers to give psychological first aid to members of their community who need support. [Learn more and get involved](https://toplink.weforum.org/initiatives/explore/a0s0X00000OMV0sQAH/overview).
-- **#Blood4All** aims to spark a conversation about the importance of blood donations, increase the amount of blood donors, and coordinate community-driven blood donations through multi-stakeholder collaborations around the world. Since it was launched in 2016, more than 60 hubs have developed #Blood4All activities in their cities. [Learn more and get involved](https://toplink.weforum.org/initiatives/explore/a0s0X00000LmbB9QAJ/overview).
+- O principal objetivo do **Shapers for Mental Health** é oferecer apoio em saúde mental a pessoas do mundo todo que, de outra forma, não teriam acesso a ele. O principal meio para isso é capacitar voluntários para oferecer primeiros socorros psicológicos a membros da sua comunidade que precisam de apoio. [Saiba mais e participe](https://toplink.weforum.org/initiatives/explore/a0s0X00000OMV0sQAH/overview).
+- O **#Blood4All** busca estimular a conversa sobre a importância da doação de sangue, aumentar o número de doadores e coordenar doações de sangue organizadas pela comunidade por meio de colaborações entre diferentes setores no mundo todo. Desde o lançamento, em 2016, mais de 60 Hubs desenvolveram atividades do #Blood4All nas suas cidades. [Saiba mais e participe](https://toplink.weforum.org/initiatives/explore/a0s0X00000LmbB9QAJ/overview).
 
-#### KPI Examples { #kpi-examples_2 }
+#### Exemplos de KPIs { #kpi-examples_2 }
 
-- number of informative campaigns focused on promoting mental health and well-being
-- number of individuals benefited with healthcare access
-- number of individuals supported on the access of medications
-- amount of blood collected (L)
-- number of people trained to provide mental health support
+- número de campanhas informativas voltadas à promoção da saúde mental e do bem-estar
+- número de pessoas beneficiadas com acesso à saúde
+- número de pessoas apoiadas no acesso a medicamentos
+- quantidade de sangue coletada (L)
+- número de pessoas capacitadas para oferecer apoio em saúde mental
 
-#### Get Involved { #get-involved_2 }
+#### Participe { #get-involved_2 }
 
-Join the [Improve health and well-being](https://toplink.weforum.org/groups/22f2b017-bea5-431d-bc23-355866f4d05a/improve-health-and-well-being) group on TopLink to join the discussion! Contribute to and learn from what other hubs are doing in this impact area.
+Entre no grupo [Improve health and well-being](https://toplink.weforum.org/groups/22f2b017-bea5-431d-bc23-355866f4d05a/improve-health-and-well-being) no TopLink para participar da discussão! Contribua e aprenda com o que outros Hubs estão fazendo nesta área de impacto.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/e9abca1d-8542-47e6-81ee-5852db07915a.jpg){ loading=lazy width=2560 height=1706 }](assets/images/e9abca1d-8542-47e6-81ee-5852db07915a.jpg)
 </figure>
 
-### Deliver Basic Needs { #deliver-basic-needs }
+### Atender às necessidades básicas { #deliver-basic-needs }
 
-Communities in crisis often need urgent, life-saving assistance like food, shelter, medical supplies, and financial support. Whether it’s [helping coordinate humanitarian efforts for Venezuelans](https://toplink.weforum.org/initiatives/explore/a0s0X00000H99dUQAR/overview) or [delivering essential care packages to vulnerable communities whose livelihood were severely disrupted due to the COVID-19 pandemic in Bangkok, Thailand](https://toplink.weforum.org/initiatives/explore/a0s680000004GV8AAM/overview), Shapers routinely unite across countries to help victims of conflict, natural disaster, and other crises around the world.
+Comunidades em crise muitas vezes precisam de ajuda urgente, capaz de salvar vidas, como alimentos, abrigo, suprimentos médicos e apoio financeiro. Seja [ajudando a coordenar os esforços humanitários para venezuelanos](https://toplink.weforum.org/initiatives/explore/a0s0X00000H99dUQAR/overview) ou [entregando kits de itens essenciais a comunidades vulneráveis cujo sustento foi duramente afetado pela pandemia de COVID-19 em Bangkok, Tailândia](https://toplink.weforum.org/initiatives/explore/a0s680000004GV8AAM/overview), os Shapers se unem com frequência, entre países, para ajudar vítimas de conflitos, desastres naturais e outras crises no mundo todo.
 
-#### KPI Examples { #kpi-examples_3 }
+#### Exemplos de KPIs { #kpi-examples_3 }
 
-- number of individuals supported out of poverty
-- number of households supported living below poverty line (USD 1.90)
-- number of individuals supported with access to services
-- number of meals provided to individuals in vulnerable situations
-- number of individuals with access to safe drinking water
+- número de pessoas que saíram da pobreza com apoio
+- número de famílias apoiadas que vivem abaixo da linha da pobreza (USD 1,90)
+- número de pessoas apoiadas no acesso a serviços
+- número de refeições oferecidas a pessoas em situação de vulnerabilidade
+- número de pessoas com acesso a água potável
 
-#### Get Involved { #get-involved_3 }
+#### Participe { #get-involved_3 }
 
-Join the [Deliver basic needs](https://toplink.weforum.org/groups/7b6fdda0-c653-400d-9d88-5d4d7e3c2965/deliver-basic-needs) group on TopLink to join the discussion! Contribute to and learn from what other hubs are doing in this impact area.
+Entre no grupo [Deliver basic needs](https://toplink.weforum.org/groups/7b6fdda0-c653-400d-9d88-5d4d7e3c2965/deliver-basic-needs) no TopLink para participar da discussão! Contribua e aprenda com o que outros Hubs estão fazendo nesta área de impacto.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/ddd75287-5684-4b69-94ee-ca207de33be6.jpg){ loading=lazy width=2560 height=1706 }](assets/images/ddd75287-5684-4b69-94ee-ca207de33be6.jpg)
 </figure>
 
-### Protect the planet { #protect-the-planet }
+### Proteger o planeta { #protect-the-planet }
 
-#### Climate Action { #climate-action }
+#### Ação climática { #climate-action }
 
-Mitigating pollution levels while not compromising economic growth is one of the challenges of our time, yet efforts must be multiplied to safeguard our home and our future. Whether its by [countering air pollution through citizen engagements and policy change in Kolkata, India](https://toplink.weforum.org/initiatives/explore/a0s0X00000LmfwhQAB/overview) or [through reforestation efforts in Caracas, Venezuela](https://toplink.weforum.org/initiatives/explore/a0s0X00000RR4jnQAD/overview), Global Shapers are leading the way by encouraging better alternatives and inciting world leaders to act for our planet.
+Reduzir os níveis de poluição sem comprometer o crescimento econômico é um dos desafios do nosso tempo, mas é preciso multiplicar os esforços para proteger a nossa casa e o nosso futuro. Seja [combatendo a poluição do ar com engajamento cidadão e mudanças de políticas em Calcutá, Índia](https://toplink.weforum.org/initiatives/explore/a0s0X00000LmfwhQAB/overview), ou [com ações de reflorestamento em Caracas, Venezuela](https://toplink.weforum.org/initiatives/explore/a0s0X00000RR4jnQAD/overview), os Global Shapers estão abrindo caminho, incentivando alternativas melhores e pressionando os líderes mundiais a agir pelo planeta.
 
-#### Sustainable Consumption { #sustainable-consumption }
+#### Consumo sustentável { #sustainable-consumption }
 
-When we consume, small choices have big environmental consequences. Shapers around the world work to raise awareness on the often-unknown consequences of our daily habits, advocating for restructuring production and distribution systems as well as smarter elimination mechanisms to limit the impact on the environment and human health. Be it through [a global initiative to scale sustainable transformations in the fashion industry](https://toplink.weforum.org/initiatives/explore/a0s0X000008uv8PQAQ/overview) or [the creation of effective waste management systems in colleges in Pune, India](https://toplink.weforum.org/initiatives/explore/a0s0X00000LmbdjQAB/overview), Global Shapers challenge everyone to live more responsibly and protect our planet.
+No consumo, pequenas escolhas têm grandes consequências ambientais. Shapers do mundo todo trabalham para conscientizar sobre as consequências, muitas vezes desconhecidas, dos nossos hábitos diários, defendendo a reestruturação dos sistemas de produção e distribuição e mecanismos de descarte mais inteligentes para limitar o impacto no meio ambiente e na saúde humana. Seja por meio de [uma iniciativa global para ampliar transformações sustentáveis na indústria da moda](https://toplink.weforum.org/initiatives/explore/a0s0X000008uv8PQAQ/overview) ou da [criação de sistemas eficientes de gestão de resíduos em faculdades de Pune, Índia](https://toplink.weforum.org/initiatives/explore/a0s0X00000LmbdjQAB/overview), os Global Shapers desafiam todos a viver de forma mais responsável e proteger o planeta.
 
 #### Circular Shapers { #circular-shapers }
 
-Global Shapers are driving the circular economy transition with World Economic Forum initiative Scale360° Circular Innovation. Cohorts of 10 Shaper hubs are selected to apply Scale360°’s tried and tested methodology – the [Scale360° Circular Innovation Playbook](https://www.weforum.org/scale360-circular-innovation/scale360-circular-innovation-playbook) – to fast-track Fourth Industrial Revolution Impact (4IR). [Their initiatives](https://toplink.weforum.org/initiatives/explore/a0s680000004SzjAAE/overview) explore ways to apply circular design principles, improve reuse, and to eliminate waste, all while strengthening economies and boosting job growth. Circular Shapers are supported by a global leadership team of Shapers, Circular Economy experts and the Scale360° team, while being brought into the larger Scale360° ecosystem.
+Os Global Shapers estão impulsionando a transição para a economia circular com a iniciativa Scale360° Circular Innovation, do Fórum Econômico Mundial. Grupos de 10 Hubs de Shapers são selecionados para aplicar a metodologia testada e aprovada do Scale360°, o [Scale360° Circular Innovation Playbook](https://www.weforum.org/scale360-circular-innovation/scale360-circular-innovation-playbook), para acelerar o impacto da Quarta Revolução Industrial (4IR). [As suas iniciativas](https://toplink.weforum.org/initiatives/explore/a0s680000004SzjAAE/overview) exploram formas de aplicar princípios de design circular, aumentar a reutilização e eliminar resíduos, ao mesmo tempo em que fortalecem as economias e impulsionam a geração de empregos. Os Circular Shapers contam com o apoio de uma equipe global de liderança formada por Shapers, especialistas em economia circular e a equipe do Scale360°, e são integrados ao ecossistema mais amplo do Scale360°.
 
 #### Climate Journey { #climate-journey }
 
-The Global Shapers Community partnership with [The Climate Reality Project](https://www.climaterealityproject.org/) provides Global Shapers with the training and tools to better understand climate science and drive environmental change in their home cities. To date, more than 700 Global Shapers from over 200 hubs have participated in their Leadership Corps Training led by Al Gore. Over the coming years, our partnership will take Shapers through a transformative Climate Journey, navigating the Climate Reality Leadership Corps Trainings, hub project ideation and project implementation, to eventually become influential change-makers in their communities and expert advisors to fellow Global Shapers. Climate Journey activities include:
+A parceria da Global Shapers Community com o [The Climate Reality Project](https://www.climaterealityproject.org/) oferece aos Global Shapers capacitação e ferramentas para entender melhor a ciência do clima e promover mudanças ambientais nas suas cidades. Até hoje, mais de 700 Global Shapers de mais de 200 Hubs participaram da Leadership Corps Training conduzida por Al Gore. Nos próximos anos, a nossa parceria vai levar os Shapers por uma Climate Journey (jornada climática) transformadora, passando pelas capacitações do Climate Reality Leadership Corps, pela concepção e pela implementação de projetos de Hub, até se tornarem agentes de mudança influentes nas suas comunidades e conselheiros especializados para outros Global Shapers. As atividades da Climate Journey incluem:
 
-- Climate Reality Training (Equip)
-- Climate Project Incubator (Inspire and create)
-- Climate Grant Challenge (Scale)
-- Climate Track (at Future of leader summit + Shaper Summits) (Share)
-- Join our Climate Expert Network (Connect)
+- Climate Reality Training (capacitar)
+- Climate Project Incubator (inspirar e criar)
+- Climate Grant Challenge (ampliar)
+- Climate Track (no Future of leader summit + Shaper Summits) (compartilhar)
+- Participe da nossa Climate Expert Network (conectar)
 
-#### Cross-hub Initiatives { #cross-hub-initiatives_2 }
+#### Iniciativas entre Hubs { #cross-hub-initiatives_2 }
 
-- **Shaping Fashion** is a global initiative to scale sustainable transformations in the fashion industry. Since its launch in 2018, the cross-hub collaboration has included over 55 hubs. Every year during Fashion Revolution Week in April, hubs collaborate with local teams of industry experts to organize events, workshops, clothes swaps and film screenings to push for change in their communities. [Learn more and get involved.](https://toplink.weforum.org/initiatives/explore/a0s0X000008uv8PQAQ/overview)
-- **Treelionaire** is a citizen-led tree-planting drive that has a plan to plant a trillion trees. Since the project started in 2017, it has mobilized and collaborated with 27 hubs across South Asia and planted over 10,000 trees. By increasing the number of trees in the city, the initiative has reduced carbon footprint and created awareness among school students regarding the importance of tree plantation. [Learn more and get involved.](https://toplink.weforum.org/initiatives/explore/a0s0X000008uhFIQAY/overview)
+- **Shaping Fashion** é uma iniciativa global para ampliar transformações sustentáveis na indústria da moda. Desde o lançamento, em 2018, a colaboração entre Hubs já reuniu mais de 55 Hubs. Todo ano, durante a Fashion Revolution Week, em abril, os Hubs trabalham com equipes locais de especialistas do setor para organizar eventos, workshops, trocas de roupas e sessões de filmes que pressionem por mudanças nas suas comunidades. [Saiba mais e participe.](https://toplink.weforum.org/initiatives/explore/a0s0X000008uv8PQAQ/overview)
+- **Treelionaire** é uma campanha de plantio de árvores liderada por cidadãos, com o plano de plantar um trilhão de árvores. Desde o início do projeto, em 2017, ela mobilizou e colaborou com 27 Hubs no Sul da Ásia e plantou mais de 10.000 árvores. Ao aumentar o número de árvores na cidade, a iniciativa reduziu a pegada de carbono e conscientizou estudantes sobre a importância do plantio de árvores. [Saiba mais e participe.](https://toplink.weforum.org/initiatives/explore/a0s0X000008uhFIQAY/overview)
 
-#### KPI Examples { #kpi-examples_4 }
+#### Exemplos de KPIs { #kpi-examples_4 }
 
-- number of environmental clean-ups activities
-- number of trees planted
-- amount of waste collected/recycled/upcycled (Kg)
-- number of initiatives focused on raising awareness about climate change and sustainable development
-- number of initiatives centered on improving the air quality in cities
-- number of initiatives centered on improving waste management
-- number of activities centered on conserving ocean ecosystems
+- número de ações de limpeza ambiental
+- número de árvores plantadas
+- quantidade de resíduos coletados/reciclados/reaproveitados (kg)
+- número de iniciativas voltadas à conscientização sobre mudança climática e desenvolvimento sustentável
+- número de iniciativas voltadas à melhoria da qualidade do ar nas cidades
+- número de iniciativas voltadas à melhoria da gestão de resíduos
+- número de atividades voltadas à conservação dos ecossistemas marinhos
 
-#### Get Involved { #get-involved_4 }
+#### Participe { #get-involved_4 }
 
-Join the [Protect the planet](https://toplink.weforum.org/groups/f6785a65-47b5-459b-9077-ea27e9840a0d/climate-environment) group on TopLink to join the discussion! Contribute to and learn from what other hubs are doing in this impact area.
+Entre no grupo [Protect the planet](https://toplink.weforum.org/groups/f6785a65-47b5-459b-9077-ea27e9840a0d/climate-environment) no TopLink para participar da discussão! Contribua e aprenda com o que outros Hubs estão fazendo nesta área de impacto.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/261351c5-1206-48a8-8a2d-532bd21c72af.jpg){ loading=lazy width=2560 height=1706 }](assets/images/261351c5-1206-48a8-8a2d-532bd21c72af.jpg)
 </figure>
 
-### Strengthen Civic Engagement { #strengthen-civic-engagement }
+### Fortalecer o engajamento cívico { #strengthen-civic-engagement }
 
-Fifty percent of the world’s population is under the age of 30—the largest youth population in history. While they have a powerful voice, they are often not listened to by decision-makers and remain underrepresented in positions of power. At the same time, young people understand civic engagement as core to being an active citizen. Whether it’s by [raising the voice of young people to influence policymakers and private companies](https://toplink.weforum.org/initiatives/explore/a0s0X00000H99TZQAZ/overview) or [organizing events to inform young voters about the presidential candidates in Mexico](https://toplink.weforum.org/initiatives/explore/a0s0X00000EUgXdQAL/overview), Shapers are committed to making sure young people have a seat at the table and to educating and empowering their communities to be more civically engaged. Their collective action is helping to create a world where young people drive policymaking and systems change, and inspire collective action towards a more equitable future for all.
+Cinquenta por cento da população mundial tem menos de 30 anos, a maior população jovem da história. Embora tenham uma voz poderosa, os jovens muitas vezes não são ouvidos pelos tomadores de decisão e continuam sub-representados em posições de poder. Ao mesmo tempo, os jovens entendem o engajamento cívico como essencial para uma cidadania ativa. Seja [amplificando a voz dos jovens para influenciar formuladores de políticas e empresas privadas](https://toplink.weforum.org/initiatives/explore/a0s0X00000H99TZQAZ/overview) ou [organizando eventos para informar jovens eleitores sobre os candidatos à presidência no México](https://toplink.weforum.org/initiatives/explore/a0s0X00000EUgXdQAL/overview), os Shapers têm o compromisso de garantir que os jovens tenham lugar à mesa e de educar e fortalecer as suas comunidades para um maior engajamento cívico. A sua ação coletiva está ajudando a criar um mundo em que os jovens impulsionam a formulação de políticas e a mudança de sistemas e inspiram a ação coletiva rumo a um futuro mais justo para todos.
 
-#### Cross-hub Initiatives { #cross-hub-initiatives_3 }
+#### Iniciativas entre Hubs { #cross-hub-initiatives_3 }
 
-- **#EUnite** was born as a collective effort of 30+ hubs to celebrate Unity in Diversity on the annual Europe Day in May 2020. Within the project, over 120 Shapers have created contents for a social media campaign, developed educational materials for high schools, and organized a number of digital events spanning interviews, contests, artistic performances and social gatherings. [Learn more and get involved](https://toplink.weforum.org/initiatives/explore/a0s0X00000SphzfQAB/overview).
-- **Shaping AI** was launched in late 2021 to stimulate the global Shapers' excitement and expertise towards shaping AI as a responsible and ethical technology and utilizing AI as a tool to shape a just, prosperous, and compassionate future. The project focuses on empowering youth by providing the knowledge, resources, and connections to build impactful AI projects, spanning both policy and technology development alike. [Learn more and get involved](https://toplink.weforum.org/initiatives/explore/a0s680000004ZYyAAM/overview).
+- **#EUnite** nasceu como um esforço coletivo de mais de 30 Hubs para celebrar a Unidade na Diversidade no Dia da Europa, em maio de 2020. No projeto, mais de 120 Shapers criaram conteúdos para uma campanha nas redes sociais, desenvolveram materiais educativos para escolas de ensino médio e organizaram vários eventos digitais, com entrevistas, concursos, apresentações artísticas e encontros sociais. [Saiba mais e participe](https://toplink.weforum.org/initiatives/explore/a0s0X00000SphzfQAB/overview).
+- **Shaping AI** foi lançado no fim de 2021 para despertar o entusiasmo e a experiência dos Shapers do mundo todo para tornar a IA uma tecnologia responsável e ética e usá-la como ferramenta para construir um futuro justo, próspero e humano. O projeto busca fortalecer os jovens oferecendo conhecimento, recursos e conexões para criar projetos de IA de impacto, tanto em políticas públicas quanto em desenvolvimento tecnológico. [Saiba mais e participe](https://toplink.weforum.org/initiatives/explore/a0s680000004ZYyAAM/overview).
 
-#### KPI Examples { #kpi-examples_5 }
+#### Exemplos de KPIs { #kpi-examples_5 }
 
-- number of youth and minorities registered to vote
-- number of downloads of voter guides
-- number of activities centered on promoting equal access to justice for all
-- number of activities centered on promoting and supporting the development of effective, accountable and transparent institutions
+- número de jovens e pessoas de minorias registrados para votar
+- número de downloads de guias para eleitores
+- número de atividades voltadas a promover o acesso igual à justiça para todos
+- número de atividades voltadas a promover e apoiar o desenvolvimento de instituições eficazes, responsáveis e transparentes
 
-#### Get Involved { #get-involved_5 }
+#### Participe { #get-involved_5 }
 
-Join the [Strengthen civic engagement](https://toplink.weforum.org/groups/17bcb1c7-6b93-426d-bb04-e87094da5d00/strengthen-civic-engagement) group on TopLink to join the discussion! Contribute to and learn from what other hubs are doing in this impact area.
+Entre no grupo [Strengthen civic engagement](https://toplink.weforum.org/groups/17bcb1c7-6b93-426d-bb04-e87094da5d00/strengthen-civic-engagement) no TopLink para participar da discussão! Contribua e aprenda com o que outros Hubs estão fazendo nesta área de impacto.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/1e147a18-211a-4f81-9135-38592962280e.jpg){ loading=lazy width=2560 height=1706 }](assets/images/1e147a18-211a-4f81-9135-38592962280e.jpg)
 </figure>
 
-### Frequently Asked Questions { #frequently-asked-questions }
+### Perguntas frequentes { #frequently-asked-questions }
 
-#### How were these Impact Areas chosen? { #how-were-these-impact-areas-chosen }
+#### Como essas áreas de impacto foram escolhidas? { #how-were-these-impact-areas-chosen }
 
-After analyzing the top concerns of young people in the Global Shapers Annual Survey, the useful outputs of the [Impact Council Survey](https://weforum.ent.box.com/file/506627336088) and the expertise of the World Economic Forum [Strategic Intelligence](https://www.weforum.org/strategic-intelligence/), the community launched its first areas of impact at the Global Shapers Annual Summit 2018: Climate and Environment, Education and Employment, Equity and Inclusion. Based on the experience and feedback from these first Impact Areas and in light of the community's 10-Year Anniversary, these initial Impact Areas were further developed into the six that are detailed in this guide.
+Depois de analisar as principais preocupações dos jovens na Global Shapers Annual Survey, os resultados úteis da [Impact Council Survey](https://weforum.ent.box.com/file/506627336088) e o conhecimento do [Strategic Intelligence](https://www.weforum.org/strategic-intelligence/) do Fórum Econômico Mundial, a comunidade lançou as suas primeiras áreas de impacto no Global Shapers Annual Summit 2018: Clima e Meio Ambiente, Educação e Emprego, Equidade e Inclusão. Com base na experiência e no feedback dessas primeiras áreas de impacto e por ocasião do aniversário de 10 anos da comunidade, essas áreas iniciais foram desenvolvidas nas seis detalhadas neste guia.
 
-#### Does the community have an Impact Council? { #does-the-community-have-an-impact-council }
+#### A comunidade tem um Impact Council? { #does-the-community-have-an-impact-council }
 
-In order to better support hubs, the Impact, Alumni and Advisory councils were merged into a unique body in 2023. The new structure of the [Advisory Council](governance-bodies.md#3-advisory-council) will allow for a more connected and concerted effort. The council will continue to be a source for Shapers to reach out to for support on the development of high-quality hub projects with measurable impact.
+Para apoiar melhor os Hubs, os conselhos de Impacto, de Alumni e o Advisory Council foram unificados em um único órgão em 2023. A nova estrutura do [Advisory Council](governance-bodies.md#3-advisory-council) vai permitir um esforço mais conectado e coordenado. O conselho continuará sendo uma fonte de apoio para os Shapers no desenvolvimento de projetos de Hub de alta qualidade e com impacto mensurável.
 
-#### Does the community have Steering Committees? { #does-the-community-have-steering-committees }
+#### A comunidade tem Steering Committees? { #does-the-community-have-steering-committees }
 
-The Global Shapers Community had there Steering Committees, one for each of the 2018-2021 Impact Areas: Climate and Environment, Education and Employment, Equity and Inclusion. The objective of the Steering Committees was to support the work and collaboration of Shapers in each Impact Area. The [Impact Council](https://spark.adobe.com/page/PiHYYslVctW3U/) is now taking on the responsibility of supporting projects under our new Impact Areas.
+A Global Shapers Community tinha três Steering Committees (comitês diretores), um para cada área de impacto de 2018-2021: Clima e Meio Ambiente, Educação e Emprego, Equidade e Inclusão. O objetivo dos comitês era apoiar o trabalho e a colaboração dos Shapers em cada área de impacto. O [Impact Council](https://spark.adobe.com/page/PiHYYslVctW3U/) agora assume a responsabilidade de apoiar os projetos nas nossas novas áreas de impacto.
 
-#### How do we monitor, measure and showcase our impact in these areas? { #how-do-we-monitor-measure-and-showcase-our-impact-in-these-areas }
+#### Como acompanhamos, medimos e mostramos o nosso impacto nessas áreas? { #how-do-we-monitor-measure-and-showcase-our-impact-in-these-areas }
 
-Each Impact Area has examples of the indicators (KPIs) you should consider when ideating and planning a hub project. To support the tracking and impact measurement of projects, each hub has an appointed [Impact Officer](https://spark.adobe.com/page/N7v40sLPhXjpM/).
+Cada área de impacto tem exemplos dos indicadores (KPIs) que você deve considerar ao idealizar e planejar um projeto de Hub. Para apoiar o acompanhamento e a medição do impacto dos projetos, cada Hub tem um [Impact Officer](https://spark.adobe.com/page/N7v40sLPhXjpM/) designado.
 
-To showcase the impact of projects, we encourage hubs to:
+Para mostrar o impacto dos projetos, incentivamos os Hubs a:
 
-- Upload and update your project on TopLink: Please read carefully all the steps described in the [TopLink Project Submission Guide](https://spark.adobe.com/page/QEcGUDAXoYtlT/).
-- Showcase your project on the Global Shapers website: Note that only the best hub projects submitted to TopLink will be showcased on your hub’s page on our website. Reach out to your Community Manager if you have a project you would like to showcase.
-- Write for the Forum Agenda: If your hub has an incredible story worth sharing with the 5M+ readers of the World Economic Forum Agenda, [submit a blog pitch](https://www.weforum.org/agenda/2020/12/write-for-agenda).
+- Cadastrar e atualizar o projeto no TopLink: Leia com atenção todos os passos descritos no [TopLink Project Submission Guide](https://spark.adobe.com/page/QEcGUDAXoYtlT/).
+- Divulgar o projeto no site dos Global Shapers: Observe que só os melhores projetos de Hub cadastrados no TopLink serão exibidos na página do seu Hub no nosso site. Fale com o seu Community Manager se tiver um projeto que gostaria de divulgar.
+- Escrever para a Forum Agenda: Se o seu Hub tem uma história incrível que vale a pena compartilhar com os mais de 5 milhões de leitores da World Economic Forum Agenda, [envie uma proposta de post](https://www.weforum.org/agenda/2020/12/write-for-agenda).
 
-#### Where can I get more information about hub projects? { #where-can-i-get-more-information-about-hub-projects }
+#### Onde encontro mais informações sobre projetos de Hub? { #where-can-i-get-more-information-about-hub-projects }
 
-In the [Hub Projects and Impact](hub-projects-and-reporting.md) guide, you can find all the information and resources regarding what a hub project is, what it is not, what are the hub project phases and other tips to ensure you are truly impacting your local community.
+No guia [Projetos e Relatórios do Hub](hub-projects-and-reporting.md), você encontra todas as informações e recursos sobre o que é e o que não é um projeto de Hub, quais são as fases de um projeto de Hub e outras dicas para garantir que vocês estejam realmente impactando a sua comunidade local.
 
-#### What are the cross-hub initiatives I can join? { #what-are-the-cross-hub-initiatives-i-can-join }
+#### De quais iniciativas entre Hubs posso participar? { #what-are-the-cross-hub-initiatives-i-can-join }
 
-There are many local issues that are shared across different cities around the world. Cross-hub initiatives are projects involving multiple hubs that help ensure we learn from each other and maximize our impact. Learn more about [cross-hub initiatives](hub-projects-and-reporting.md#cross-hub-initiatives) and how to get involved. To see the full list of current cross-hub initiatives, head to the TopLink Initiatives and use the filter "[Initiatives Led by: Global Shapers Community](https://toplink.weforum.org/initiatives/explore-global-shapers#owners=Global%20Shapers%20Community)".
+Muitas questões locais se repetem em diferentes cidades do mundo. As iniciativas entre Hubs são projetos que envolvem vários Hubs e nos ajudam a aprender uns com os outros e a maximizar o nosso impacto. Saiba mais sobre as [iniciativas entre Hubs](hub-projects-and-reporting.md#cross-hub-initiatives) e como participar. Para ver a lista completa das iniciativas entre Hubs atuais, acesse as Initiatives do TopLink e use o filtro "[Initiatives Led by: Global Shapers Community](https://toplink.weforum.org/initiatives/explore-global-shapers#owners=Global%20Shapers%20Community)".

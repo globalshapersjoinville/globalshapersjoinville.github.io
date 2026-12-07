@@ -3,13 +3,10 @@ title: Innovation Prize
 source_url: https://new.express.adobe.com/webpage/E7YzuCMRZ2cn1
 source_id: E7YzuCMRZ2cn1
 scraped_at: '2026-12-07'
-description: 'Last updated: June 2026'
+description: 'Última atualização: junho de 2026'
+translated: true
 translation_of_hash: 8902fe30fdfef799
-translated: false
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
@@ -17,105 +14,105 @@ translated: false
 
 # Innovation Prize
 
-<p class="gsc-hero-subtitle">Last updated: June 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: junho de 2026</p>
 
 </div>
 
-### In collaboration with Accenture and the Global Alliance for YOUth, we are proud to launch the Global Shapers Innovation Prize 2026. { #in-collaboration-with-accenture-and-the-global-alliance-for-youth-we-are-proud-to-launch-the-global-shapers-innovation-prize-2026 }
+### Em colaboração com a Accenture e a Global Alliance for YOUth, temos o orgulho de lançar o Global Shapers Innovation Prize 2026. { #in-collaboration-with-accenture-and-the-global-alliance-for-youth-we-are-proud-to-launch-the-global-shapers-innovation-prize-2026 }
 
-The **[Innovation Prize](https://www.globalshapers.org/innovation-prize)** empowers young changemakers to accelerate positive and lasting change through collective action. The prize recognizes inspiring, uplifting, impactful hub projects with grant funding, training, and mentorship.
+O **[Innovation Prize](https://www.globalshapers.org/innovation-prize)** fortalece jovens agentes de mudança para acelerar transformações positivas e duradouras por meio da ação coletiva. O prêmio reconhece projetos de Hub inspiradores, motivadores e de impacto com financiamento, capacitação e mentoria.
 
 <div class="gsc-toc" markdown>
 
-- [Overview](#overview)
-- [Eligibility](#eligibility)
-- [Application Process](#application-process)
-- [Scoring Criteria](#scoring-criteria)
-- [Funding and In-kind Support](#funding-and-in-kind-support)
+- [Visão geral](#overview)
+- [Elegibilidade](#eligibility)
+- [Processo de inscrição](#application-process)
+- [Critérios de avaliação](#scoring-criteria)
+- [Financiamento e apoio em espécie](#funding-and-in-kind-support)
 
 </div>
 
-## Overview { #overview }
+## Visão geral { #overview }
 
-The Innovation Prize represents a significant step forward in our efforts to support youth-led projects capable of driving meaningful social change. Innovation Prize grants support the most promising projects aiming to transform, amplify, and accelerate the impact of Global Shapers. The prize offers:
+O Innovation Prize representa um avanço importante nos nossos esforços para apoiar projetos liderados por jovens capazes de gerar mudanças sociais significativas. As verbas do Innovation Prize apoiam os projetos mais promissores que buscam transformar, ampliar e acelerar o impacto dos Global Shapers. O prêmio oferece:
 
-- **Funding for Promising Projects:** Projects will be selected to receive grant funding based on their potential to deliver significant, lasting impact in local communities and beyond.
-- **In-kind Support:** Projects will receive tailored non-monetary support (e.g., access to training, digital tools, and advisory expertise) based on their potential.
-- **Linkages Between Generations:** The prize creates invaluable linkages and learning opportunities between experienced business leaders and young changemakers. By fostering collaboration, we harness the combined power of experience and fresh ideas to drive change.
+- **Financiamento para projetos promissores:** Os projetos serão selecionados para receber verbas com base no seu potencial de gerar impacto significativo e duradouro nas comunidades locais e além delas.
+- **Apoio em espécie:** Os projetos receberão apoio não financeiro sob medida (por exemplo, acesso a capacitações, ferramentas digitais e consultoria especializada) de acordo com o seu potencial.
+- **Conexões entre gerações:** O prêmio cria conexões e oportunidades de aprendizado valiosas entre líderes empresariais experientes e jovens agentes de mudança. Ao estimular a colaboração, unimos a força da experiência e das ideias novas para gerar mudanças.
 
-## Eligibility { #eligibility }
+## Elegibilidade { #eligibility }
 
-- Only projects validated on Forum Spaces (previously TopLink) will be considered. Projects must be up to date and fulfill the community’s standard project criteria.
-- Endorsement by your community Champion is required.
-- Only one project per Hub will be considered each year.
-- Hubs that won the prize in the previous year are not eligible to apply again in consecutive years.\*
-- Cross-Hub initiatives are eligible, but only one grant will be awarded, with a clear plan for fund distribution among participating Hubs.
-- Your Hub must be able to receive charitable funds from Switzerland as a registered legal entity or in partnership with a fiscal sponsor.
+- Só serão considerados projetos validados no Forum Spaces (antigo TopLink). Os projetos devem estar atualizados e cumprir os critérios padrão de projetos da comunidade.
+- É necessário o endosso do seu Community Champion.
+- Só será considerado um projeto por Hub a cada ano.
+- Hubs que ganharam o prêmio no ano anterior não podem se inscrever novamente em anos consecutivos.\*
+- Iniciativas entre Hubs podem participar, mas será concedida apenas uma verba, com um plano claro de distribuição dos recursos entre os Hubs participantes.
+- O seu Hub deve poder receber recursos beneficentes da Suíça, como pessoa jurídica registrada ou em parceria com um patrocinador fiscal.
 
-*\* Hubs that have previously won the prize are not eligible to apply in 2026, ensuring a fair opportunity for other Hubs to participate and be recognized.*
+*\* Hubs que já ganharam o prêmio não podem se inscrever em 2026, garantindo uma oportunidade justa para que outros Hubs participem e sejam reconhecidos.*
 
-*\*\* A cross-Hub initiative is eligible to apply, but only one grant will be awarded for the project. Make sure you are very clear in the application about how the funds will be distributed to other Hubs that are participating in the cross-Hub initiative, if applicable.*
+*\*\* Uma iniciativa entre Hubs pode se inscrever, mas será concedida apenas uma verba para o projeto. Deixem bem claro na inscrição como os recursos serão distribuídos aos outros Hubs que participam da iniciativa, se for o caso.*
 
-## Application Process { #application-process }
+## Processo de inscrição { #application-process }
 
-Starting in 2026, the Innovation Prize selection process will be integrated into the annual Project Showcase, a more inclusive and participatory approach to identifying and elevating impactful projects across the our community.
+A partir de 2026, o processo de seleção do Innovation Prize será integrado ao Project Showcase anual, uma abordagem mais inclusiva e participativa para identificar e dar destaque a projetos de impacto em toda a nossa comunidade.
 
-- **Project validation (23 November 2025)** - Hubs must ensure that the projects are updated and validated on Forum Spaces before the project showcase
-- **Regional project showcases (December - 15 January 2026)** - Community Champions host regional showcases where Hubs present their most impactful initiatives
-- **Community Champion nominations (January 2026)** - Only projects nominated by Community Champions during or after the Showcase will be considered for the Innovation Prize
-- **Formal application deadline (27 February 2026)** - Shortlisted Hubs will receive documents to complete a detailed proposal including: a) a comprehensive project summary aligned with eligibility criteria; b) Proposed budget and funding request; c) Proof of legal registration or fiscal sponsorship
-- **Interviews and Final Selection (March–April 2026)** - Shortlisted Hubs will participate in an interview to clarify project plans and impact.
-- **Prize announcement (July 2026)** - Winners will be announced at the Global Shapers Annual Summit 2026
+- **Validação dos projetos (23 de novembro de 2025)** - Os Hubs devem garantir que os projetos estejam atualizados e validados no Forum Spaces antes do Project Showcase
+- **Showcases regionais de projetos (dezembro a 15 de janeiro de 2026)** - Os Community Champions organizam showcases regionais em que os Hubs apresentam as suas iniciativas de maior impacto
+- **Indicações dos Community Champions (janeiro de 2026)** - Só serão considerados para o Innovation Prize os projetos indicados pelos Community Champions durante ou depois do Showcase
+- **Prazo da inscrição formal (27 de fevereiro de 2026)** - Os Hubs pré-selecionados receberão documentos para preencher uma proposta detalhada, incluindo: a) um resumo completo do projeto alinhado aos critérios de elegibilidade; b) orçamento proposto e valor solicitado; c) comprovante de registro jurídico ou de patrocínio fiscal
+- **Entrevistas e seleção final (março a abril de 2026)** - Os Hubs pré-selecionados participarão de uma entrevista para esclarecer os planos e o impacto do projeto.
+- **Anúncio do prêmio (julho de 2026)** - Os vencedores serão anunciados no Global Shapers Annual Summit 2026
 
-Selected Hubs will be required to answer the following questions in the short application form:
+Os Hubs selecionados deverão responder às seguintes perguntas no formulário de inscrição resumido:
 
-- **Sponsors:** Provide at least 3 Hub members who are championing this Hub project.
-- **Grant Type:** New solution (5'000 CHF) or proven solution (10'000 CHF).
-- **TopLink ID:** To be eligible, projects must have been submitted on TopLink.
-- **Project Name:** This should reflect the essence of your solution and be compelling.
-- **Impact Area:** Select up to two of our community's six [impact areas](impact-areas-toolkit.md).
-- **Project Solution:** Describe a local challenge and how your solution will address it.
-- **Project Pitch:** If you had 1 minute to pitch your project, what would you say?
-- **Impact:** Outline your impact goals including measurable outcomes and targets.
-- **Criteria:** How is your solution innovative, inclusive, feasible and scalable?
-- **Funding:** How will you use the funding to achieve your objectives?
-- **Mentorship:** Which type of training or mentorship would be most helpful to you?
+- **Apoiadores:** Indique pelo menos 3 membros do Hub que estão à frente deste projeto.
+- **Tipo de verba:** Solução nova (5.000 CHF) ou solução comprovada (10.000 CHF).
+- **ID no TopLink:** Para serem elegíveis, os projetos devem ter sido cadastrados no TopLink.
+- **Nome do projeto:** Deve refletir a essência da sua solução e chamar a atenção.
+- **Área de impacto:** Escolha até duas das seis [áreas de impacto](impact-areas-toolkit.md) da comunidade.
+- **Solução do projeto:** Descreva um desafio local e como a sua solução vai enfrentá-lo.
+- **Pitch do projeto:** Se você tivesse 1 minuto para apresentar o projeto, o que diria?
+- **Impacto:** Apresente as suas metas de impacto, incluindo resultados e metas mensuráveis.
+- **Critérios:** Por que a sua solução é inovadora, inclusiva, viável e escalável?
+- **Financiamento:** Como você vai usar o dinheiro para alcançar os seus objetivos?
+- **Mentoria:** Que tipo de capacitação ou mentoria seria mais útil para você?
 
-## Scoring Criteria { #scoring-criteria }
+## Critérios de avaliação { #scoring-criteria }
 
-A panel of experienced judges will review applications using the below criteria and a discussion-based process to select this year’s winners.
+Uma banca de jurados experientes vai analisar as inscrições com base nos critérios abaixo e em um processo de discussão para escolher os vencedores deste ano.
 
-- **Impact:** Projects have the potential to make a positive, measurable, and lasting impact on a targeted group of people or the planet.
-- **Innovation:** Projects apply a transformative approach, new technology, creative impact model or unique partnership for solving a local challenge.
-- **Inclusivity:** Projects are designed with and for underserved and/or diverse populations, and Hubs demonstrate a deep understanding of these needs.
-- **Feasibility:** Hub members of submitted projects have a realistic, practical and collective plan for implementing the solution locally, including funding it.
-- **Scalability:** Projects have the potential to scale or be replicated across communities and geographies.
+- **Impacto:** Os projetos têm potencial para gerar um impacto positivo, mensurável e duradouro em um público-alvo ou no planeta.
+- **Inovação:** Os projetos aplicam uma abordagem transformadora, uma nova tecnologia, um modelo de impacto criativo ou uma parceria única para resolver um desafio local.
+- **Inclusão:** Os projetos são pensados com e para populações vulneráveis e/ou diversas, e os Hubs demonstram profundo entendimento dessas necessidades.
+- **Viabilidade:** Os membros do Hub têm um plano realista, prático e coletivo para implementar a solução localmente, incluindo o seu financiamento.
+- **Escalabilidade:** Os projetos têm potencial para ser ampliados ou replicados em outras comunidades e regiões.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/4dbe61a9-d7f7-4c1a-81ab-8e68e0b2cdce.jpg){ loading=lazy width=1702 height=269 }](assets/images/4dbe61a9-d7f7-4c1a-81ab-8e68e0b2cdce.jpg)
 </figure>
 
-We are looking for projects across our community's six impact areas, including:
+Buscamos projetos nas seis áreas de impacto da comunidade, incluindo:
 
-- **Reskilling for the Future:** Projects that increase access to education, skills, jobs and the internet, and promote entrepreneurship, ethical innovation, or digital literacy.
-- **Protecting the Planet:** Projects that reduce emissions, fight drought, preserve biodiversity, conserve nature or promote circular economy solutions and sustainability.
-- **Creating Inclusive Communities:** Projects that advocate for human rights, advance social justice or disrupt harmful stereotypes related to gender, race or disability.
-- **Improving Health and Wellbeing:** Projects that improve access to services for mental health, reproductive health and infectious diseases to achieve better health outcomes.
-- **Strengthening Civic Engagement:** Projects that aim to strengthen democracy, mobilize voters, influence policy change or inspire young people to run for office.
-- **Delivering Basic Needs:** Projects that are combating hunger, poverty, homelessness or providing other necessary support to vulnerable groups.
+- **Requalificar para o futuro:** Projetos que ampliam o acesso à educação, às habilidades, ao emprego e à internet e promovem o empreendedorismo, a inovação ética ou a alfabetização digital.
+- **Proteger o planeta:** Projetos que reduzem emissões, combatem a seca, preservam a biodiversidade, conservam a natureza ou promovem soluções de economia circular e sustentabilidade.
+- **Criar comunidades inclusivas:** Projetos que defendem os direitos humanos, promovem a justiça social ou combatem estereótipos nocivos relacionados a gênero, raça ou deficiência.
+- **Melhorar a saúde e o bem-estar:** Projetos que ampliam o acesso a serviços de saúde mental, saúde reprodutiva e doenças infecciosas para alcançar melhores resultados de saúde.
+- **Fortalecer o engajamento cívico:** Projetos que buscam fortalecer a democracia, mobilizar eleitores, influenciar mudanças de políticas ou inspirar jovens a se candidatar a cargos públicos.
+- **Atender às necessidades básicas:** Projetos que combatem a fome, a pobreza e a falta de moradia ou oferecem outros apoios necessários a grupos vulneráveis.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/1bbe3f5d-56e9-45b0-b8a2-9900aa79c4ea.jpg){ loading=lazy width=2560 height=1706 }](assets/images/1bbe3f5d-56e9-45b0-b8a2-9900aa79c4ea.jpg)
 </figure>
 
-## Funding and In-kind Support { #funding-and-in-kind-support }
+## Financiamento e apoio em espécie { #funding-and-in-kind-support }
 
-Innovation Prize winners will unlock access to:
+Os vencedores do Innovation Prize terão acesso a:
 
-- **Seed Grants:** Prize Winners will receive grant funding to bring their projects to fruition or scale, enabling them to make a positive impact on the world. New solutions will be eligible for 5'000 CHF (Incubation Prize) and proven solutions will be eligible for 10'000 CHF (Accelerator Prize), depending on the project's unique needs and status.
-- **Upskilling Opportunities:** We are committed to nurturing and enhancing the skills of our Prize Winners through training and mentorship opportunities. Winners will receive support depending on their needs (e.g. project management, monitoring and evaluation, fundraising, and storytelling support).
+- **Verbas iniciais:** Os vencedores receberão verbas para tirar os seus projetos do papel ou ampliá-los, gerando impacto positivo no mundo. Soluções novas poderão receber 5.000 CHF (Incubation Prize) e soluções comprovadas, 10.000 CHF (Accelerator Prize), conforme as necessidades e a situação de cada projeto.
+- **Oportunidades de capacitação:** Temos o compromisso de desenvolver e aprimorar as habilidades dos vencedores por meio de capacitações e mentorias. Os vencedores receberão apoio conforme as suas necessidades (por exemplo, gestão de projetos, monitoramento e avaliação, captação de recursos e storytelling).
 
-As soon as the prize finalists are confirmed, we will initiate the process of signing a grant agreement and transferring funds to your Hub or fiscal sponsor.
+Assim que os finalistas forem confirmados, daremos início à assinatura do acordo de financiamento e à transferência dos recursos para o seu Hub ou patrocinador fiscal.
 
-[Return to Homepage](index.md){ .md-button }
+[Voltar à página inicial](index.md){ .md-button }
 { .gsc-center }

@@ -1,0 +1,6 @@
+.venv/
+.cache/
+site/
+docs/pt/assets/
+__pycache__/
+.scrape-cache/

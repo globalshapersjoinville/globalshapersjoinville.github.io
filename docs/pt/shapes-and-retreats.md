@@ -2,8 +2,9 @@
 title: SHAPEs and Retreats
 source_url: https://new.express.adobe.com/webpage/21pjdIOF7HWZD
 source_id: 21pjdIOF7HWZD
+scraped_at: '2026-12-07'
 description: 'Last updated: July 2024'
-translation_of_hash: 6a25c4e3fcd0b773
+translation_of_hash: bff078778d33330d
 translated: false
 ---
 
@@ -625,5 +626,3 @@ Hosting a SHAPE or a Retreat is a unique opportunity to build your brand and dem
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/21pjdIOF7HWZD">https://new.express.adobe.com/webpage/21pjdIOF7HWZD</a></p>

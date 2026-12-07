@@ -2,6 +2,7 @@
 title: Hub Engagement
 source_url: https://new.express.adobe.com/webpage/A2FtSdNYwph7U
 source_id: A2FtSdNYwph7U
+scraped_at: '2026-12-07'
 description: 'Last update: June 2026'
 ---
 
@@ -494,5 +495,3 @@ The following archive includes past Curatorship and Impact curriculum sessions f
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/A2FtSdNYwph7U">https://new.express.adobe.com/webpage/A2FtSdNYwph7U</a></p>

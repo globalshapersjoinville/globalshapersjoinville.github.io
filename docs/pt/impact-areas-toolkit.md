@@ -2,8 +2,9 @@
 title: Impact Areas Toolkit
 source_url: https://new.express.adobe.com/webpage/mOSiQtExJz2A9
 source_id: mOSiQtExJz2A9
+scraped_at: '2026-12-07'
 description: 'Last update: June 2023'
-translation_of_hash: 67c076467645946d
+translation_of_hash: 3ccb9753d0105887
 translated: false
 ---
 
@@ -274,5 +275,3 @@ In the [Hub Projects and Impact](hub-projects-and-reporting.md) guide, you can f
 #### What are the cross-hub initiatives I can join? { #what-are-the-cross-hub-initiatives-i-can-join }
 
 There are many local issues that are shared across different cities around the world. Cross-hub initiatives are projects involving multiple hubs that help ensure we learn from each other and maximize our impact. Learn more about [cross-hub initiatives](hub-projects-and-reporting.md#cross-hub-initiatives) and how to get involved. To see the full list of current cross-hub initiatives, head to the TopLink Initiatives and use the filter "[Initiatives Led by: Global Shapers Community](https://toplink.weforum.org/initiatives/explore-global-shapers#owners=Global%20Shapers%20Community)".
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/mOSiQtExJz2A9">https://new.express.adobe.com/webpage/mOSiQtExJz2A9</a></p>

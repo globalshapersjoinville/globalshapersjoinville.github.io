@@ -2,6 +2,7 @@
 title: Impact Strategy
 source_url: https://new.express.adobe.com/webpage/vXPa7fBkOImGh
 source_id: vXPa7fBkOImGh
+scraped_at: '2026-12-07'
 description: 'Last Update: June 2026'
 ---
 
@@ -94,5 +95,3 @@ Dive into the Global Shapers Community’s full [indicator framework matrix](htt
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/vXPa7fBkOImGh">https://new.express.adobe.com/webpage/vXPa7fBkOImGh</a></p>

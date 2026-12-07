@@ -2,8 +2,9 @@
 title: Forum Meetings and Logistics
 source_url: https://new.express.adobe.com/webpage/tol8Z6w1mj7uy
 source_id: tol8Z6w1mj7uy
+scraped_at: '2026-12-07'
 description: 'Last updated: June 2026'
-translation_of_hash: 286900253a7e2a4c
+translation_of_hash: b331a4060e409edc
 translated: false
 ---
 
@@ -302,5 +303,3 @@ Credits:
 Created with an image by angelonz - "passports with visa stamps for asia"
 
 </div>
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/tol8Z6w1mj7uy">https://new.express.adobe.com/webpage/tol8Z6w1mj7uy</a></p>

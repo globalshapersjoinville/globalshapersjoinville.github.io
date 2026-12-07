@@ -2,8 +2,9 @@
 title: Newsletter and Liveshow Repository
 source_url: https://new.express.adobe.com/webpage/CcwFGJlYSDe0q
 source_id: CcwFGJlYSDe0q
+scraped_at: '2026-12-07'
 description: Global Shapers Community
-translation_of_hash: bda6870e5bafd290
+translation_of_hash: a6a3ea1df104bf5e
 translated: false
 ---
 
@@ -190,5 +191,3 @@ Share your **Hub project highlights** to be featured and your **feedback** to im
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/CcwFGJlYSDe0q">https://new.express.adobe.com/webpage/CcwFGJlYSDe0q</a></p>

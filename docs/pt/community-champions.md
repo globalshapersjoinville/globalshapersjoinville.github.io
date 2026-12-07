@@ -2,13 +2,11 @@
 title: Community Champions
 source_url: https://new.express.adobe.com/webpage/1X2TkeMt7wmKi
 source_id: 1X2TkeMt7wmKi
-description: 'Last updated: July 2026'
-translation_of_hash: dbe9f862f450d3e9
-translated: false
+description: 'Última atualização: julho de 2026'
+translated: true
+translation_of_hash: ee8b820433e06ca5
+scraped_at: '2026-12-07'
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
@@ -16,200 +14,200 @@ translated: false
 
 # Community Champions
 
-<p class="gsc-hero-subtitle">Last updated: July 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: julho de 2026</p>
 
 </div>
 
 <div class="gsc-toc" markdown>
 
-- [Community Champions Mission & Mandate](#community-champions-mission--mandate)
-- [Community Champions Responsibilities](#community-champions-responsibilities)
-- [Community Champions Annual Cycle](#community-champions-annual-cycle)
-- [Community Champions Support and Benefits](#community-champions-support-and-benefits)
+- [Missão e Mandato dos Community Champions](#community-champions-mission--mandate)
+- [Responsabilidades dos Community Champions](#community-champions-responsibilities)
+- [Ciclo Anual dos Community Champions](#community-champions-annual-cycle)
+- [Apoio e Benefícios para os Community Champions](#community-champions-support-and-benefits)
 - [Project Showcase](#project-showcase)
-- [Meet Our Champions 2026-2027](#meet-our-champions-2026-2027)
-- [Community Champions Term, Selection Process & Eligibility Criteria](#community-champions-term-selection-process--eligibility-criteria)
-- [Community Champions Cancellation](#community-champions-cancellation)
+- [Conheça os Nossos Champions 2026-2027](#meet-our-champions-2026-2027)
+- [Mandato, Processo Seletivo e Critérios de Elegibilidade dos Community Champions](#community-champions-term-selection-process--eligibility-criteria)
+- [Cancelamento do Mandato dos Community Champions](#community-champions-cancellation)
 
 </div>
 
-## Community Champions Mission & Mandate { #community-champions-mission--mandate }
+## Missão e Mandato dos Community Champions { #community-champions-mission--mandate }
 
-**Community Champions** are the **most trusted and experienced leaders** in our network. Operating at the frontlines of our **decentralized governance model**, Champions support the Global Shapers Community development across 40 sub-regions by strengthening **Hubs governance, accountability, and execution excellence**, advancing institutional maturity at both local and global levels. They enhance the community’s multi-stakeholder value by guiding Hubs to build meaningful initiatives that deliver lasting impact and **position Hubs as trusted youth actors in their cities**. Through mentorship and cross-Hub engagement, they foster **leadership development and a culture grounded in trust and collaboration**. By leveraging the community’s global footprint, they connect Hubs, amplify best practices, and **reinforce a cohesive, high-performing network**.
+Os **Community Champions** são as **lideranças mais experientes e de maior confiança** da nossa rede. Atuando na linha de frente do nosso **modelo de governança descentralizado**, os Champions apoiam o desenvolvimento da Global Shapers Community em 40 sub-regiões, fortalecendo a **governança, a responsabilidade e a excelência na execução dos Hubs** e promovendo o amadurecimento institucional nos níveis local e global. Eles ampliam o valor multissetorial da comunidade ao orientar os Hubs na construção de iniciativas significativas, que geram impacto duradouro e **posicionam os Hubs como atores jovens de confiança nas suas cidades**. Por meio de mentoria e do engajamento entre Hubs, promovem o **desenvolvimento de lideranças e uma cultura baseada na confiança e na colaboração**. Aproveitando a presença global da comunidade, conectam Hubs, ampliam boas práticas e **fortalecem uma rede coesa e de alto desempenho**.
 
-The regional Community Champions form our Advisory Group, placing support, knowledge-sharing, and key decisions directly in the hands of trusted members who understand the community from within.
+Os Community Champions regionais formam o nosso Advisory Group, colocando o apoio, a troca de conhecimento e as decisões-chave diretamente nas mãos de membros de confiança que conhecem a comunidade por dentro.
 
-## Community Champions Responsibilities { #community-champions-responsibilities }
+## Responsabilidades dos Community Champions { #community-champions-responsibilities }
 
-Community Champions play a critical role in advancing the Global Shapers Community’s mission on the ground. As trusted leaders operating at the forefront of our network, they leverage their experience to strengthen Hubs, elevate impact, and foster a culture of accountability and collaboration. Acting with integrity and safeguarding the trust of all members, their responsibilities focus on the following:
+Os Community Champions têm papel fundamental no avanço da missão da Global Shapers Community na prática. Como lideranças de confiança na linha de frente da nossa rede, eles usam a sua experiência para fortalecer os Hubs, elevar o impacto e promover uma cultura de responsabilidade e colaboração. Agindo com integridade e preservando a confiança de todos os membros, as suas responsabilidades são:
 
-- **Charter:** Ensure all Hubs and members understand and uphold our [Charter](global-shapers-community-charter.md), values and standards, intervening when members do not fulfill community expectations.
-- **Hub Governance and Sustainability:** Support Curators and Hubs in their sub-region to establish strong governance practices, including distributed leadership, conflict resolution mechanisms and local charters, while guiding their development to ensure long-term sustainability and prevent Hub closures.
-- **New Members:** Track the total # of Global Shapers per hub and support Hubs in their respective region to achieve and maintain 20 active Global Shapers as per our Charter through annual [recruitment](membership-journey.md#recruitment-overview).
-- **Projects and Reporting:** Support Hubs to deliver [at least 1 Hub project per year](hub-projects-and-reporting.md) that is shared on Forum Spaces and organize a yearly [Project Showcase](https://new.express.adobe.com/webpage/goPkl514ebdAH?#project-showcase) for their region in December.
-- **Share Progress**: Join regular check-ins with Global Shapers HQ to share sub-regional progress and learn about the latest community updates and priorities.
-- **Meetings and Updates:** Set up a sub-regional communication channel and organize frequent meetings with Hub Curatorship teams and members to share and solicit updates (at least monthly if possible).
-- **Newsletters and Liveshow:** Promote the monthly [Newsletter and Liveshow](newsletter-and-live-show-repository.md).
-- **Opportunities:** Promote [Membership Opportunities](membership-opportunities.md).
-- **Hub Elections:** Support Hubs with transparent [Curatorship Elections](curatorship-and-elections.md) process to ensure all Hubs in the region elect and submit new leadership teams before March 1st.
-- **Annual Review**: Maximize Annual Review responses.
-- **Global Shapers Annual Summit:** Contribute to the design and facilitation of the Global Shapers Annual Summit, and support the participation of Incoming Curators.
-- **Retreats:** Support the design and delivery of [Retreats](retreats.md) and ensure maximum representation and participation from their sub-region. Community Champions are eligible for reimbursement of travel and accommodation expenses, subject to approval by the Community Manager prior to the event and booking. Ensure organizing Hubs [submit a Highlights Story](http://wefglobal.eu.qualtrics.com/jfe/form/SV_4OeBYJVr5ZdQ0Ki) to share their events' outcomes.
+- **Carta:** Garantir que todos os Hubs e membros entendam e cumpram a nossa [Carta](global-shapers-community-charter.md), os nossos valores e padrões, intervindo quando os membros não atendem às expectativas da comunidade.
+- **Governança e sustentabilidade dos Hubs:** Apoiar os Curators e os Hubs da sua sub-região a estabelecer boas práticas de governança, incluindo liderança distribuída, mecanismos de resolução de conflitos e cartas locais, orientando o seu desenvolvimento para garantir a sustentabilidade de longo prazo e evitar o encerramento de Hubs.
+- **Novos membros:** Acompanhar o número total de Global Shapers por Hub e apoiar os Hubs da sua região a atingir e manter 20 Global Shapers ativos, conforme a nossa Carta, por meio do [recrutamento](membership-journey.md#recruitment-overview) anual.
+- **Projetos e relatórios:** Apoiar os Hubs a realizar [pelo menos 1 projeto do Hub por ano](hub-projects-and-reporting.md), registrado no Forum Spaces, e organizar um [Project Showcase](https://new.express.adobe.com/webpage/goPkl514ebdAH?#project-showcase) anual para a sua região em dezembro.
+- **Compartilhar o progresso**: Participar de conversas regulares com a Sede dos Global Shapers para compartilhar o progresso da sub-região e conhecer as novidades e prioridades mais recentes da comunidade.
+- **Reuniões e atualizações:** Criar um canal de comunicação sub-regional e organizar reuniões frequentes com as equipes de Curatorship e os membros dos Hubs para compartilhar e coletar atualizações (se possível, pelo menos mensalmente).
+- **Newsletters e Live Show:** Divulgar a [Newsletter e o Live Show](newsletter-and-live-show-repository.md) mensais.
+- **Oportunidades:** Divulgar as [Oportunidades para Membros](membership-opportunities.md).
+- **Eleições dos Hubs:** Apoiar os Hubs em um processo transparente de [eleições da Curatorship](curatorship-and-elections.md), para garantir que todos os Hubs da região elejam e enviem as novas equipes de liderança antes de 1º de março.
+- **Annual Review**: Maximizar as respostas à Annual Review.
+- **Global Shapers Annual Summit:** Contribuir para o planejamento e a facilitação do Global Shapers Annual Summit e apoiar a participação dos novos Curators.
+- **Retiros:** Apoiar o planejamento e a realização de [retiros](retreats.md) e garantir a máxima representação e participação da sua sub-região. Os Community Champions podem ser reembolsados por despesas de viagem e hospedagem, mediante aprovação do Community Manager antes do evento e da reserva. Garantir que os Hubs organizadores [enviem uma história de destaque](http://wefglobal.eu.qualtrics.com/jfe/form/SV_4OeBYJVr5ZdQ0Ki) para compartilhar os resultados dos seus eventos.
 
-> Community Champions who are active Global Shapers are still expected to fulfill Hub membership commitments and activities.
+> Os Community Champions que são Global Shapers ativos continuam responsáveis pelos compromissos e atividades de membro do seu Hub.
 
-These responsibilities come to life through a structured annual cycle ([shared below](#community-champions-annual-cycle)), illustrating how Community Champions drive impact across the year from alignment and execution to leadership and renewal.
+Essas responsabilidades ganham vida em um ciclo anual estruturado ([apresentado abaixo](#community-champions-annual-cycle)), que mostra como os Community Champions geram impacto ao longo do ano, do alinhamento e da execução à liderança e à renovação.
 
-## Community Champions Annual Cycle { #community-champions-annual-cycle }
+## Ciclo Anual dos Community Champions { #community-champions-annual-cycle }
 
-### 🟢 PRE-TERM | March – June { #pre-term--march--june }
+### 🟢 PRÉ-MANDATO | Março – Junho { #pre-term--march--june }
 
-**Focus:** Preparation & Transition  
-**Outcome:** Seamless handover and full readiness for the new cycle
+**Foco:** Preparação e transição  
+**Resultado:** Passagem de bastão tranquila e prontidão total para o novo ciclo
 
-**Key Actions:**
+**Ações principais:**
 
-- Accept nomination, register for Champions onboarding session & GSAS, plan one alignment session with your Community Manager before the Summit
-- Transition with outgoing Champion
-- Meet/greet incoming Curators of your sub-region before GSAS to offer support
-- Finalise takeover from outgoing Champion (documents, working groups, priorities)
+- Aceitar a indicação, inscrever-se na sessão de integração dos Champions e no GSAS, planejar uma sessão de alinhamento com o seu Community Manager antes do Summit
+- Fazer a transição com o Champion que está saindo
+- Conhecer os novos Curators da sua sub-região antes do GSAS para oferecer apoio
+- Concluir a passagem de bastão com o Champion que está saindo (documentos, grupos de trabalho, prioridades)
 
-### 🔵 Q1 | July – September { #q1--july--september }
+### 🔵 1º TRIMESTRE | Julho – Setembro { #q1--july--september }
 
-> July–August: Foundations & Governance
+> Julho–agosto: Fundamentos e governança
 
-**Outcome:** Alignment, relationships with new leadership teams & structure
+**Resultado:** Alinhamento, relação com as novas equipes de liderança e estrutura
 
-**Key Actions:**
+**Ações principais:**
 
-- GSAS: contribute to Advisory Group pre-summit meeting, facilitate leadership circles, meet your new Hub Curators at the regional sessions
-- Help Curators finalize their annual Hub roadmaps
-- Set communication channels & meeting cadence
-- Identify Hub strengths, challenges & decide on retreat hosts
-- Reimburse Annual Zoom Pro license/train tickets if any to GSAS
-- Boost annual review responses with your members
-- Encourage stellar members to apply to the AM27
+- GSAS: contribuir para a reunião pré-Summit do Advisory Group, facilitar os círculos de liderança, conhecer os novos Curators dos Hubs nas sessões regionais
+- Ajudar os Curators a finalizar os roteiros anuais dos Hubs
+- Definir os canais de comunicação e a frequência das reuniões
+- Identificar os pontos fortes e os desafios dos Hubs e decidir quem vai sediar os retiros
+- Solicitar o reembolso da licença anual do Zoom Pro e de passagens de trem para o GSAS, se houver
+- Aumentar as respostas à Annual Review entre os seus membros
+- Incentivar membros de destaque a se candidatarem à AM27
 
-> September: Hub Development & Sustainability
+> Setembro: Desenvolvimento e sustentabilidade dos Hubs
 
-**Outcome:** Stable, sustainable Hubs
+**Resultado:** Hubs estáveis e sustentáveis
 
-**Key Actions:**
+**Ações principais:**
 
-- Assess sustainability of all Hubs and assess the status of Hubs under review
-- Suggest Hubs with no visible progress for closure
-- Connect with Hubs that fail to meet minimum membership criteria
-- Support recruitment planning where needed (20+ active members target)
+- Avaliar a sustentabilidade de todos os Hubs e a situação dos Hubs em revisão
+- Sugerir o encerramento de Hubs sem progresso visível
+- Entrar em contato com os Hubs que não atendem aos critérios mínimos de membros
+- Apoiar o planejamento do recrutamento quando necessário (meta de mais de 20 membros ativos)
 
-### 🟣 Q2 | October – December { #q2--october--december }
+### 🟣 2º TRIMESTRE | Outubro – Dezembro { #q2--october--december }
 
-> October: Recruitment & Membership Growth
+> Outubro: Recrutamento e crescimento da base de membros
 
-**Outcome:** Strong, diverse, engaged membership
+**Resultado:** Base de membros forte, diversa e engajada
 
-**Key Actions:**
+**Ações principais:**
 
-- Support recruitment campaigns
-- Monitor diversity & composition
-- Promote community opportunities if any
+- Apoiar as campanhas de recrutamento
+- Acompanhar a diversidade e a composição dos Hubs
+- Divulgar oportunidades da comunidade, se houver
 
-> November: Projects & Reporting
+> Novembro: Projetos e relatórios
 
-**Outcome:** Visibility and accountability of impact
+**Resultado:** Visibilidade e responsabilidade sobre o impacto
 
-**Key Actions:**
+**Ações principais:**
 
-- Support project documentation
-- Collect projects for showcase
-- Ensure participation across Hubs
+- Apoiar a documentação dos projetos
+- Reunir projetos para o showcase
+- Garantir a participação de todos os Hubs
 
-> December: Showcase & Recognition
+> Dezembro: Showcase e reconhecimento
 
-**Outcome:** Celebration, learning, and momentum
+**Resultado:** Celebração, aprendizado e impulso
 
-**Key Actions:**
+**Ações principais:**
 
-- Deliver Regional Project Showcase (see details below)
+- Realizar o Regional Project Showcase (veja detalhes abaixo)
 - &nbsp;
-- Encourage future Curatorship candidates
+- Incentivar futuras candidaturas à Curatorship
 
-### 🟠 Q3 | January – March { #q3--january--march }
+### 🟠 3º TRIMESTRE | Janeiro – Março { #q3--january--march }
 
-> January: Elections & Transition Prep
+> Janeiro: Eleições e preparação da transição
 
-**Outcome:** Transparent and well-prepared elections
+**Resultado:** Eleições transparentes e bem preparadas
 
-**Key Actions:**
+**Ações principais:**
 
-- Support elections process & remind eligibility
-- Identify your successors if it is your last term
-- Promote Annual Meeting engagement opportunities
+- Apoiar o processo eleitoral e lembrar os critérios de elegibilidade
+- Identificar os seus sucessores, se for o seu último mandato
+- Divulgar as oportunidades de participação na Reunião Anual
 
-> February: Elections results submission
+> Fevereiro: Envio dos resultados das eleições
 
-**Outcome:** Ensure completion and compliant submissions
+**Resultado:** Garantir envios completos e dentro das regras
 
-**Key Actions:**
+**Ações principais:**
 
-- Verify Election results submissions
-- Identify Hubs with challenges and poor leadership pipeline
-- Support interviews of your potential successor & share your progress with your CM
+- Verificar o envio dos resultados das eleições
+- Identificar Hubs com dificuldades e sem novas lideranças em formação
+- Apoiar as entrevistas do seu possível sucessor e compartilhar o seu progresso com o seu CM
 
-> March: Leadership Transition & Hubs Review
+> Março: Transição de liderança e revisão dos Hubs
 
-**Outcome:** Strong new leadership + accountability
+**Resultado:** Nova liderança sólida + responsabilização
 
-**Key Actions:**
+**Ações principais:**
 
-- Finalise Hub evaluations & closure recommendations
-- Recommend Hubs for review
-- Prepare GSAS participation (logistics, readiness)
+- Concluir as avaliações dos Hubs e as recomendações de encerramento
+- Recomendar Hubs para revisão
+- Preparar a participação no GSAS (logística, prontidão)
 
-### 🟡 Q4 | April – June { #q4--april--june }
+### 🟡 4º TRIMESTRE | Abril – Junho { #q4--april--june }
 
-> April: Summit & Planning
+> Abril: Summit e planejamento
 
-**Outcome:** Alignment for next cycle
+**Resultado:** Alinhamento para o próximo ciclo
 
-**Key Actions:**
+**Ações principais:**
 
-- Support GSAS design/delivery
-- Assist Hubs spring recruitment
-- Recommend stellar Alumni to be showcased at Alumni Celebration session
+- Apoiar o planejamento e a realização do GSAS
+- Ajudar os Hubs no recrutamento do primeiro semestre
+- Recomendar Alumni de destaque para serem apresentados na sessão do Alumni Celebration
 
-> May: Community Re-Energisation
+> Maio: Renovação das energias da comunidade
 
-**Outcome:** Strong engagement & visibility
+**Resultado:** Engajamento e visibilidade fortes
 
-**Key Actions:**
+**Ações principais:**
 
-- Support retreats and end of year gatherings
-- Celebrate achievements
-- Make sure all your incoming curators are registered to the GSAS and know their role there
+- Apoiar retiros e encontros de fim de ano
+- Celebrar as conquistas
+- Garantir que todos os novos Curators estejam inscritos no GSAS e conheçam o seu papel no evento
 
-> June: Reflection & Next Cycle Planning
+> Junho: Reflexão e planejamento do próximo ciclo
 
-**Outcome:** Clean closure & strong transition
+**Resultado:** Encerramento organizado e transição sólida
 
-**Key Actions:**
+**Ações principais:**
 
-- Conduct end-of-cycle review (governance, membership, sustainability)
-- Ensure maximum participation of your members at GSC Annual Review
-- Make sure you have submitted all pre-approved expenses from retreats by the end of the month
+- Fazer a revisão de fim de ciclo (governança, membros, sustentabilidade)
+- Garantir a máxima participação dos seus membros na Annual Review da GSC
+- Garantir que todas as despesas pré-aprovadas dos retiros tenham sido enviadas até o fim do mês
 
-All Global Shapers are invited to give feedback about Champions to the Head of the Global Shapers Community. Curators are also invited to share information about their experience with their respective Community Champion in the Annual Review at the end of their mandate.
+Todos os Global Shapers estão convidados a dar feedback sobre os Champions ao Head of the Global Shapers Community. Os Curators também estão convidados a compartilhar a sua experiência com o respectivo Community Champion na Annual Review, ao fim do mandato.
 
-## Community Champions Support and Benefits { #community-champions-support-and-benefits }
+## Apoio e Benefícios para os Community Champions { #community-champions-support-and-benefits }
 
-To achieve this ambitious mandate and recognize the efforts and time required for this role, Global Shapers HQ provides the following support to Community Champions:
+Para cumprir esse mandato ambicioso e reconhecer o esforço e o tempo exigidos pela função, a Sede dos Global Shapers oferece o seguinte apoio aos Community Champions:
 
-- **Participation in the Global Shapers Annual Summit** to connect with their respective Hub Curators and fellow Community Champions to advance their mission and mandate.
-- **Regular touchpoints with Global Shapers HQ** to stay informed on the community’s latest initiatives, policies, practices and tools, alongside **support with mass communications to regional members** to strengthen engagement, including participation in retreats and project showcases.
-- **Travel grants** may be provided to support 1–3 engagement trips per year, typically for a retreat or a SHAPE event. These trips enable Community Champions to meet members in person, strengthen relationships across Hubs, and sustain momentum and motivation within their sub-region. Community Champions are **eligible for reimbursement of related travel (including flights) and accommodation expenses, subject to prior approval from the Community Manager.** Please note that reimbursements can only be made to a personal bank account and cannot be issued to third-party accounts.
-- **Reimbursement of an annual Zoom Pro License** to facilitate virtual communication with regional Hubs (requires a prior approval by Community Manager).
-- **Support** with the design, facilitation and programme of sub-regional **annual retreats.**
-- **Recommendation letters or references from the Community Manager** are available exclusively to Community Champions upon request.
-- **Priority access to available trainings and capacity building modules.**
+- **Participação no Global Shapers Annual Summit** para se conectar com os Curators dos seus Hubs e com outros Community Champions e avançar na sua missão e mandato.
+- **Contatos regulares com a Sede dos Global Shapers** para se manter informado sobre as iniciativas, políticas, práticas e ferramentas mais recentes da comunidade, além de **apoio com comunicações em massa aos membros da região** para fortalecer o engajamento, incluindo a participação em retiros e project showcases.
+- **Auxílios de viagem** podem ser oferecidos para apoiar de 1 a 3 viagens de engajamento por ano, normalmente para um retiro ou um evento SHAPE. Essas viagens permitem que os Community Champions encontrem os membros pessoalmente, fortaleçam as relações entre os Hubs e mantenham o ritmo e a motivação na sua sub-região. Os Community Champions **podem ser reembolsados pelas despesas de viagem (incluindo passagens aéreas) e hospedagem, mediante aprovação prévia do Community Manager.** Atenção: os reembolsos só podem ser feitos em conta bancária pessoal e não podem ser pagos a contas de terceiros.
+- **Reembolso de uma licença anual do Zoom Pro** para facilitar a comunicação virtual com os Hubs da região (exige aprovação prévia do Community Manager).
+- **Apoio** no planejamento, na facilitação e na programação dos **retiros anuais** sub-regionais.
+- **Cartas de recomendação ou referências do Community Manager**, disponíveis exclusivamente para Community Champions, mediante solicitação.
+- **Acesso prioritário às capacitações e aos módulos de desenvolvimento disponíveis.**
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/b6559ab6-9cf4-4444-b2ca-43cf426571c5.jpg){ loading=lazy width=2560 height=1706 }](assets/images/b6559ab6-9cf4-4444-b2ca-43cf426571c5.jpg)
@@ -217,150 +215,148 @@ To achieve this ambitious mandate and recognize the efforts and time required fo
 
 ## Project Showcase { #project-showcase }
 
-The impact Hubs are leading around the world is incredibly rich and varied. Projects are diverse in terms of the issues addressed and implementation strategies, each with their lessons learned and best practices. The **Project Showcase** is designed to help spread awareness amongst the community about the amazing work being done in neighbouring hubs and help Shapers build on each other's work and achievements by scaling successful projects and their impact.
+O impacto que os Hubs geram no mundo todo é extremamente rico e variado. Os projetos são diversos em temas e estratégias de implementação, cada um com as suas lições aprendidas e boas práticas. O **Project Showcase** foi criado para dar visibilidade na comunidade ao trabalho incrível feito pelos Hubs vizinhos e ajudar os Shapers a construir sobre o trabalho e as conquistas uns dos outros, ampliando projetos de sucesso e o seu impacto.
 
-Community Champions should organize one Project Showcase for their sub-region **every year in December**, with the following objectives
+Os Community Champions devem organizar um Project Showcase para a sua sub-região **todo ano em dezembro**, com os seguintes objetivos
 
-- Provide a space for Shapers to share their projects, including impact metrics, key takeaways and recommendations.
-- Give inspiration to Shapers for project ideas that they can replicate in their city.
-- Ensure that Hubs do not have to reinvent the wheel and that members share best practices to optimise project planning and fast-track to implementation.
-- Help Shapers get to know other members in the region and connect local efforts for more collaborations.
-- Prevent the discontinuation of strong projects by building momentum and engagement of members from different Hubs around these projects.
-- Identify and elevate the strongest projects in each region by featuring them at global events such as Retreats, GSAS, and by encouraging Hubs to submit them for the Innovation Prize
-- Celebrate the end of the calendar year and the great work achieved in the region.
+- Oferecer um espaço para os Shapers apresentarem os seus projetos, incluindo métricas de impacto, aprendizados e recomendações.
+- Inspirar os Shapers com ideias de projetos que eles possam replicar nas suas cidades.
+- Garantir que os Hubs não precisem reinventar a roda e que os membros compartilhem boas práticas para otimizar o planejamento e acelerar a implementação dos projetos.
+- Ajudar os Shapers a conhecer outros membros da região e conectar os esforços locais para mais colaborações.
+- Evitar a descontinuidade de projetos fortes, gerando impulso e engajamento de membros de diferentes Hubs em torno deles.
+- Identificar e dar destaque aos projetos mais fortes de cada região, apresentando-os em eventos globais como retiros e o GSAS, e incentivando os Hubs a inscrevê-los no Innovation Prize
+- Celebrar o fim do ano e o ótimo trabalho realizado na região.
 
-Coordinating a Project Showcase involves the following steps:
+Coordenar um Project Showcase envolve os seguintes passos:
 
-> Before the session
+> Antes da sessão
 
-- Contact each Hub in the region and ask them to prepare **up to two projects to present**, prioritizing projects that can more easily be replicated or lead to cross-Hub initiatives.
-- Send a calendar invitation **at least two weeks in advance of the session.** All Shapers in the region should be invited. Hubs that do not have a project to present are particularly encouraged the join.
-- All projects that will be showcased must have a **detailed and updated project description on Forum Spaces.**
-- Ask Curators to prepare **two slides** one with key information about the project and the other with a picture.
-- If possible, **share the compiled deck with Hubs** and encourage them to have a look before the session. This will help members get a sense of the projects being presented and prepare some questions.
+- Entre em contato com cada Hub da região e peça que preparem **até dois projetos para apresentar**, priorizando projetos mais fáceis de replicar ou que possam gerar iniciativas entre Hubs.
+- Envie o convite na agenda **com pelo menos duas semanas de antecedência.** Todos os Shapers da região devem ser convidados. Os Hubs que não têm projeto para apresentar são especialmente incentivados a participar.
+- Todos os projetos apresentados devem ter uma **descrição detalhada e atualizada no Forum Spaces.**
+- Peça aos Curators que preparem **dois slides**: um com as informações principais do projeto e outro com uma foto.
+- Se possível, **compartilhe a apresentação consolidada com os Hubs** e incentive-os a dar uma olhada antes da sessão. Isso ajuda os membros a conhecer os projetos que serão apresentados e a preparar perguntas.
 
-> During the session
+> Durante a sessão
 
-- The Project Showcase is **introduced by the Community Champion.**
-- Each project lead has 3 minutes to present the project and 5 minutes to answer questions, for a **total of 8 minutes per project** *(this can change depending on the amount of Hubs presenting)***.** The link to the Forum Spaces project page is shared in the chat for more information.
-- Plan for a **90 minute session, or maximum 2 hours**. This might mean that Hubs will only present one project depending on how many Hubs are in the region.
-- Plan for **at least one break during the session**. This could be in the form of a 7-minute randomized breakout for Shapers to get to know each other and walk around or stretch.
+- O Project Showcase é **aberto pelo Community Champion.**
+- Cada responsável por projeto tem 3 minutos para apresentá-lo e 5 minutos para responder às perguntas, num **total de 8 minutos por projeto** *(isso pode mudar conforme o número de Hubs que vão apresentar)***.** O link da página do projeto no Forum Spaces é compartilhado no chat para mais informações.
+- Planeje uma **sessão de 90 minutos ou de no máximo 2 horas**. Dependendo de quantos Hubs há na região, talvez cada Hub apresente só um projeto.
+- Planeje **pelo menos um intervalo durante a sessão**. Pode ser uma sala simultânea aleatória de 7 minutos para que os Shapers se conheçam, caminhem ou se alonguem.
 
-> After the session
+> Depois da sessão
 
-- Send an email to Hubs thanking them for their participation with the **Forum Spaces project page links** of all projects showcased.
+- Envie um e-mail aos Hubs agradecendo a participação, com os **links das páginas no Forum Spaces** de todos os projetos apresentados.
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/3d97af1b-7759-4c1a-98b5-f8667d504497.jpg){ loading=lazy width=2560 height=1706 }](assets/images/3d97af1b-7759-4c1a-98b5-f8667d504497.jpg)
 </figure>
 
-## Meet Our Champions 2026-2027 { #meet-our-champions-2026-2027 }
+## Conheça os Nossos Champions 2026-2027 { #meet-our-champions-2026-2027 }
 
-**Who is my Community Champion?** You can find your Community Champion in the list of Champions by region below, based on your hub’s location. From there, you can access their profile on Forum Spaces, where you will find their contact details, including their email address. Direct links are provided for easy access.
+**Quem é o meu Community Champion?** Você encontra o seu Community Champion na lista de Champions por região abaixo, de acordo com a localização do seu Hub. A partir dali, você pode acessar o perfil dele no Forum Spaces, onde estão os dados de contato, incluindo o e-mail. Os links diretos estão abaixo para facilitar o acesso.
 
-> Africa
+> África
 
-- Central and Southern Africa and Indian Ocean: [Raksha Ramloll](https://my.weforum.org/network/people/001b000000Rwm9qAAB/raksha-ramloll) (Port Louis Hub)
-- East and Central Africa: [Kullein Ankunda](https://my.weforum.org/network/people/0010X00004UXwXBQA1/kullein-ankunda) (Kampala Hub)
-- Nigeria: [Shuaib Sani Shuaib](https://my.weforum.org/network/people/0016800000CQemgAAD/shuaib-sani-shuaib) (Kano Hub)
-- Southern Africa: [Gerold Dreyer](https://my.weforum.org/network/people/0010X00004DqZEJQA3/gerold-dreyer) (Windhoek Hub)
-- West Africa: [Akue Messomo Diana Reine](https://my.weforum.org/network/people/0016800000IT5NvAAL/akue-messomo-diana-reine) (Libreville Hub)
+- África Central e Austral e Oceano Índico: [Raksha Ramloll](https://my.weforum.org/network/people/001b000000Rwm9qAAB/raksha-ramloll) (Port Louis Hub)
+- África Oriental e Central: [Kullein Ankunda](https://my.weforum.org/network/people/0010X00004UXwXBQA1/kullein-ankunda) (Kampala Hub)
+- Nigéria: [Shuaib Sani Shuaib](https://my.weforum.org/network/people/0016800000CQemgAAD/shuaib-sani-shuaib) (Kano Hub)
+- África Austral: [Gerold Dreyer](https://my.weforum.org/network/people/0010X00004DqZEJQA3/gerold-dreyer) (Windhoek Hub)
+- África Ocidental: [Akue Messomo Diana Reine](https://my.weforum.org/network/people/0016800000IT5NvAAL/akue-messomo-diana-reine) (Libreville Hub)
 
-> Asia Pacific
+> Ásia-Pacífico
 
-- Mainland Southeast Asia: [Kacha (Shogun) Mahadumrongkul](https://my.weforum.org/network/people/0016800000CJQwNAAX/kacha-shogun-mahadumrongkul) (Bangkok Hub)
-- Maritime Southeast Asia: [Justine Lyris Bacay](https://toplink.weforum.org/people/001b000003dW05vAAC/justine-lyris-bacay) (Manila Hub)
-- Oceania and Pacific: [Bianca Goebel](https://my.weforum.org/network/people/0010X0000491cIOQAY/bianca-goebel) (Melbourne Hub)
+- Sudeste Asiático Continental: [Kacha (Shogun) Mahadumrongkul](https://my.weforum.org/network/people/0016800000CJQwNAAX/kacha-shogun-mahadumrongkul) (Bangkok Hub)
+- Sudeste Asiático Marítimo: [Justine Lyris Bacay](https://toplink.weforum.org/people/001b000003dW05vAAC/justine-lyris-bacay) (Manila Hub)
+- Oceania e Pacífico: [Bianca Goebel](https://my.weforum.org/network/people/0010X0000491cIOQAY/bianca-goebel) (Melbourne Hub)
 
-> Europe and Eurasia
+> Europa e Eurásia
 
-- Central Asia and Caucasus: [Ramzi Abunemreh](https://toplink.weforum.org/people/00168000003aA5GAAU/ramzi-abunemreh) (Tashkent Hub)
-- Austria, France and Switzerland: [Sabine Fankhauser](https://toplink.weforum.org/people/0010X00004gMpl3QAC/sabine-fankhauser) (Zurich Hub)
-- Azerbaijan, Georgia, Israel, Ukraine and Vyshegrad: [Ostap Lutsyshyn](https://my.weforum.org/network/people/001b000000dOpfCAAS/ostap-lutsyshyn) (Lviv Hub)
-- Balkans, Greece, Romania and Turkey: [Emily Fisher](https://my.weforum.org/network/people/0010X00004newogQAA/emily-fisher) (Thessaloniki Hub)
-- Benelux, Nordics and Baltics: [Karolina Eklöw](https://toplink.weforum.org/people/0010X00004A4ozIQAR/karolina-eklow) (Stockholm Hub)
-- Germany: [Joey Wilson](https://my.weforum.org/network/people/0010X00004ODRVnQAP/joey-wilson) (Munich Hub)
-- Iberia: [Diogo Alves](https://toplink.weforum.org/people/001b000003J6PN5AAN/diogo-alves)  (Lisbon Hub)
-- Italy: [Biagio di Benedetto](https://my.weforum.org/network/people/0010X00004bwyPoQAI/biagio-di-benedetto) (RomeHub)
-- UK and Ireland: [Molly Bevan](https://my.weforum.org/network/people/001680000064lL2AAI/molly-bevan) (London III Hub)
+- Ásia Central e Cáucaso: [Ramzi Abunemreh](https://toplink.weforum.org/people/00168000003aA5GAAU/ramzi-abunemreh) (Tashkent Hub)
+- Áustria, França e Suíça: [Sabine Fankhauser](https://toplink.weforum.org/people/0010X00004gMpl3QAC/sabine-fankhauser) (Zurich Hub)
+- Azerbaijão, Geórgia, Israel, Ucrânia e Grupo de Visegrado: [Ostap Lutsyshyn](https://my.weforum.org/network/people/001b000000dOpfCAAS/ostap-lutsyshyn) (Lviv Hub)
+- Bálcãs, Grécia, Romênia e Turquia: [Emily Fisher](https://my.weforum.org/network/people/0010X00004newogQAA/emily-fisher) (Thessaloniki Hub)
+- Benelux, países nórdicos e bálticos: [Karolina Eklöw](https://toplink.weforum.org/people/0010X00004A4ozIQAR/karolina-eklow) (Stockholm Hub)
+- Alemanha: [Joey Wilson](https://my.weforum.org/network/people/0010X00004ODRVnQAP/joey-wilson) (Munich Hub)
+- Península Ibérica: [Diogo Alves](https://toplink.weforum.org/people/001b000003J6PN5AAN/diogo-alves)  (Lisbon Hub)
+- Itália: [Biagio di Benedetto](https://my.weforum.org/network/people/0010X00004bwyPoQAI/biagio-di-benedetto) (RomeHub)
+- Reino Unido e Irlanda: [Molly Bevan](https://my.weforum.org/network/people/001680000064lL2AAI/molly-bevan) (London III Hub)
 
-> Latin America
+> América Latina
 
-- Brazil: [João Rocha](https://toplink.weforum.org/people/0010X00004Z2p7GQAR/joao-rocha) (Rio de Janeiro Hub)
-- Central America and Caribbean: [Julio Alexander Cañas Reyes](https://my.weforum.org/network/people/0010X000048AvJ2QAK/julio-alexander-canas-reyes) (San Salvador Hub)
-- Colombia and Venezuela: [Eca Iguarán](https://my.weforum.org/network/people/001b000003SxxpTAAR/eca-iguaran) (Riohacha Hub)
-- Mexico: [Judith Aguilar](https://my.weforum.org/network/people/0016800000CJTp3AAH/judith-aguilar) (Queretaro Hub)
-- Peru, Bolivia and Ecuador: [Ines Yabar](https://my.weforum.org/network/people/0010X00004u0tLVQAY/ines-yabar) (Lima Hub)
-- Southern Cone: [Maximiliano Frey](https://my.weforum.org/network/people/0016800000UHigsAAD/maximiliano-frey) (Santiago Hub)
+- Brasil: [João Rocha](https://toplink.weforum.org/people/0010X00004Z2p7GQAR/joao-rocha) (Rio de Janeiro Hub)
+- América Central e Caribe: [Julio Alexander Cañas Reyes](https://my.weforum.org/network/people/0010X000048AvJ2QAK/julio-alexander-canas-reyes) (San Salvador Hub)
+- Colômbia e Venezuela: [Eca Iguarán](https://my.weforum.org/network/people/001b000003SxxpTAAR/eca-iguaran) (Riohacha Hub)
+- México: [Judith Aguilar](https://my.weforum.org/network/people/0016800000CJTp3AAH/judith-aguilar) (Queretaro Hub)
+- Peru, Bolívia e Equador: [Ines Yabar](https://my.weforum.org/network/people/0010X00004u0tLVQAY/ines-yabar) (Lima Hub)
+- Cone Sul: [Maximiliano Frey](https://my.weforum.org/network/people/0016800000UHigsAAD/maximiliano-frey) (Santiago Hub)
 
-> MENA
+> Oriente Médio e Norte da África (MENA)
 
-- Gulf: [Samiya Sheikh](https://my.weforum.org/network/people/0016800000CGMOEAA5/samiya-sheikh) (Muscat Hub)
-- Levant: [Lynn Malkawi](https://my.weforum.org/network/people/0010X00004ruECfQAM/lynn-malkawi) (Amman Hub)
-- North Africa: [Karim Saidi](https://my.weforum.org/network/people/0010X00004sfhMJQAY/karim-saidi) (Tangier Hub)
+- Golfo: [Samiya Sheikh](https://my.weforum.org/network/people/0016800000CGMOEAA5/samiya-sheikh) (Muscat Hub)
+- Levante: [Lynn Malkawi](https://my.weforum.org/network/people/0010X00004ruECfQAM/lynn-malkawi) (Amman Hub)
+- Norte da África: [Karim Saidi](https://my.weforum.org/network/people/0010X00004sfhMJQAY/karim-saidi) (Tangier Hub)
 
-> North America and the Caribbean
+> América do Norte e Caribe
 
-- Canada: [Lea Maria Moser](https://toplink.weforum.org/people/0010X00004908D0QAI/lea-maria-moser) (Ottawa Hub)
-- Caribbean: [Sofia Rajkumarsingh](https://my.weforum.org/network/people/0016800000D3ztOAAR/sofia-rajkumarsingh) (Port of Spain Hub)
-- US Midwest: [Elena Stachew](https://toplink.weforum.org/people/001b0000042te90AAA/elena-stachew) (Cleveland Hub)
-- US Northeast: [Christie Burley](https://my.weforum.org/network/people/0016800000FESNzAAP/christie-burley) (Washington D.C. I Hub)
-- US South: [Ben Pfeffer](https://my.weforum.org/network/people/0016800000CIazdAAD/ben-pfeffer) (Austin Hub)
-- US West: [Adam Shipley](https://my.weforum.org/network/people/0010X00004uJAVcQAO/adam-shipley) (Phoenix Hub)
+- Canadá: [Lea Maria Moser](https://toplink.weforum.org/people/0010X00004908D0QAI/lea-maria-moser) (Ottawa Hub)
+- Caribe: [Sofia Rajkumarsingh](https://my.weforum.org/network/people/0016800000D3ztOAAR/sofia-rajkumarsingh) (Port of Spain Hub)
+- Meio-Oeste dos EUA: [Elena Stachew](https://toplink.weforum.org/people/001b0000042te90AAA/elena-stachew) (Cleveland Hub)
+- Nordeste dos EUA: [Christie Burley](https://my.weforum.org/network/people/0016800000FESNzAAP/christie-burley) (Washington D.C. I Hub)
+- Sul dos EUA: [Ben Pfeffer](https://my.weforum.org/network/people/0016800000CIazdAAD/ben-pfeffer) (Austin Hub)
+- Oeste dos EUA: [Adam Shipley](https://my.weforum.org/network/people/0010X00004uJAVcQAO/adam-shipley) (Phoenix Hub)
 
-> North Asia
+> Norte da Ásia
 
-- Greater China: [Fan Hongyi](https://toplink.weforum.org/people/0010X00004RTx6LQAT/fan-hongyi) (Chengdu Hub)
-- Greater China: [Su Jingxuan](https://my.weforum.org/network/people/00168000009NqsdAAC/su-jingxuan) (Beijing Hub)
-- Japan, Mongolia and South Korea: [Ayano Sasaki](https://my.weforum.org/network/people/00168000002WzH9AAK/ayano-sasaki) (Fukuoka Hub)
+- Grande China: [Fan Hongyi](https://toplink.weforum.org/people/0010X00004RTx6LQAT/fan-hongyi) (Chengdu Hub)
+- Grande China: [Su Jingxuan](https://my.weforum.org/network/people/00168000009NqsdAAC/su-jingxuan) (Beijing Hub)
+- Japão, Mongólia e Coreia do Sul: [Ayano Sasaki](https://my.weforum.org/network/people/00168000002WzH9AAK/ayano-sasaki) (Fukuoka Hub)
 
-> South Asia
+> Sul da Ásia
 
-- Afghanistan and Pakistan: [Khurram Khalid Iqbal](https://my.weforum.org/network/people/001TG000006GVJ0YAO/khurram-khalid-iqbal) (Karachi Hub)
-- East India, Bangladesh and Bhutan: [Ningthoujam Asharani](https://my.weforum.org/network/people/0010X00004IeEmUQAV/ningthoujam-asharani) (Imphal Hub)
-- North India and Nepal: [Saurabh Shah](https://my.weforum.org/network/people/0010X00004cCXgqQAG/saurabh-shah) (Kathmandu Hub)
-- South India, Sri Lanka, Maldives: [Saahithiyanan Ganeshanathan](https://toplink.weforum.org/people/0010X0000491cIPQAY/saahithiyanan-ganeshanthan) (Kandy Hub)
-- West India: [Shubhangi Nagaria](https://my.weforum.org/network/people/0016800000UITh2AAH/shubhangi-nagaria) (Mumbai Hub)
+- Afeganistão e Paquistão: [Khurram Khalid Iqbal](https://my.weforum.org/network/people/001TG000006GVJ0YAO/khurram-khalid-iqbal) (Karachi Hub)
+- Leste da Índia, Bangladesh e Butão: [Ningthoujam Asharani](https://my.weforum.org/network/people/0010X00004IeEmUQAV/ningthoujam-asharani) (Imphal Hub)
+- Norte da Índia e Nepal: [Saurabh Shah](https://my.weforum.org/network/people/0010X00004cCXgqQAG/saurabh-shah) (Kathmandu Hub)
+- Sul da Índia, Sri Lanka e Maldivas: [Saahithiyanan Ganeshanathan](https://toplink.weforum.org/people/0010X0000491cIPQAY/saahithiyanan-ganeshanthan) (Kandy Hub)
+- Oeste da Índia: [Shubhangi Nagaria](https://my.weforum.org/network/people/0016800000UITh2AAH/shubhangi-nagaria) (Mumbai Hub)
 
 <figure class="gsc-window" markdown="span">
   [![](assets/images/539854d8-9e6a-400e-a5fa-d14b0ca30fd1.jpg){ loading=lazy width=2048 height=1365 }](assets/images/539854d8-9e6a-400e-a5fa-d14b0ca30fd1.jpg)
 </figure>
 
-## Community Champions Term, Selection Process & Eligibility Criteria { #community-champions-term-selection-process--eligibility-criteria }
+## Mandato, Processo Seletivo e Critérios de Elegibilidade dos Community Champions { #community-champions-term-selection-process--eligibility-criteria }
 
-*After five years of successfully running the Community Champions program, we have seen growing interest from members who want to step into this regional leadership role. To create a more transparent and inclusive process, starting in 2025, Champions will no longer be appointed exclusively through internal selection. Instead, members can apply year-round to express their interest in future vacancies.*
+*Depois de cinco anos de sucesso do programa Community Champions, vimos crescer o interesse de membros que querem assumir essa função de liderança regional. Para criar um processo mais transparente e inclusivo, a partir de 2025 os Champions deixaram de ser escolhidos exclusivamente por seleção interna. Agora, os membros podem se inscrever durante o ano todo para manifestar interesse em vagas futuras.*
 
-Community Champions serve a one-year term, renewable up to 2 additional consecutive terms based on strong performance and approval by the Head of Community. Terms align with the Global Shapers calendar year, beginning annually on 1 July. Should a Champion step down before completing their term, the vacancy may be filled outside the usual cycle.
+Os Community Champions exercem um mandato de um ano, renovável por até 2 mandatos consecutivos adicionais, com base em bom desempenho e na aprovação do Head of Community. Os mandatos seguem o ano dos Global Shapers e começam todo ano em 1º de julho. Se um Champion deixar a função antes do fim do mandato, a vaga pode ser preenchida fora do ciclo habitual.
 
-> New pathway to apply the Community Champion vacancy (Effective 2025)!
+> Novo caminho para se candidatar a uma vaga de Community Champion (em vigor desde 2025)!
 
-When a position opens, **all eligible applicants from that region who filled in the application survey will be reviewed and invited for a panel interview.** If you would like to be considered for the Community Champion role in your region when a vacancy arises, please **complete [this survey](http://wefglobal.eu.qualtrics.com/jfe/form/SV_6zqga141vaTNdL8) and speak with your current Champion** to explore this opportunity together. Before applying, make sure you meet the eligibility criteria listed below.
+Quando uma vaga é aberta, **todos os candidatos elegíveis daquela região que preencheram o formulário de inscrição são avaliados e convidados para uma entrevista com uma banca.** Se você quer ser considerado para a função de Community Champion na sua região quando surgir uma vaga, **preencha [este formulário](http://wefglobal.eu.qualtrics.com/jfe/form/SV_6zqga141vaTNdL8) e converse com o seu Champion atual** para explorarem essa oportunidade juntos. Antes de se inscrever, verifique se você atende aos critérios de elegibilidade abaixo.
 
-**To be considered for the Community Champion role, applicants must meet the following requirements:**
+**Para serem considerados para a função de Community Champion, os candidatos devem atender aos seguintes requisitos:**
 
-- Be an active Shaper or alumnus who has been part of the community for **at least 2 full years** (based on Forum Spaces account creation date).
-- Have held a **key leadership role** in their Hub, such as Curator or Founding Curator or have served on the Advisory Council in the past.
-- **Understand** and advance the **mission of the Global Shapers Community.**
-- Possess a **solid understanding of the Global Shapers Community Charter**, rules, and processes, and be able to navigate them confidently.
-- **Have participated in regional or global gatherings** outside their Hub (e.g., SHAPE, regional retreat, GSAS, AMNC, Annual Meeting), expanding their perspective on the network.
-- **Be trusted and respected by peers** within and beyond their Hub, and viewed as a **role model**.
-- Have **5-7 hours per week** available to support Hubs or members in need.
-- Demonstrate **strong delegation skills** and the ability to mobilize the Global Shapers Network and neighboring Hubs to effectively support Hubs in need.
-- Demonstrate a strong sense of moral and professional integrity, with the ability to **prioritize collective goals over personal recognition**.
-- Demonstrate a **genuine ability to empower, uplift, and inspire others**, with a talent for recognizing and nurturing the strengths in people.
+- Ser um Shaper ativo ou Alumni que faz parte da comunidade há **pelo menos 2 anos completos** (com base na data de criação da conta no Forum Spaces).
+- Ter ocupado uma **função-chave de liderança** no seu Hub, como Curator ou Founding Curator, ou ter integrado o Advisory Council no passado.
+- **Entender** e promover a **missão da Global Shapers Community.**
+- Ter um **conhecimento sólido da Carta da Global Shapers Community**, das regras e dos processos, e saber aplicá-los com segurança.
+- **Ter participado de encontros regionais ou globais** fora do seu Hub (por exemplo, SHAPE, retiro regional, GSAS, AMNC, Reunião Anual), ampliando a sua visão sobre a rede.
+- **Ter a confiança e o respeito dos pares** dentro e fora do seu Hub e ser visto como uma **referência**.
+- Ter **de 5 a 7 horas por semana** disponíveis para apoiar Hubs ou membros que precisem.
+- Demonstrar **fortes habilidades de delegação** e capacidade de mobilizar a rede dos Global Shapers e os Hubs vizinhos para apoiar de forma eficaz os Hubs que precisam.
+- Demonstrar um forte senso de integridade moral e profissional, com a capacidade de **colocar os objetivos coletivos acima do reconhecimento pessoal**.
+- Demonstrar uma **capacidade genuína de fortalecer, elevar e inspirar os outros**, com talento para reconhecer e desenvolver os pontos fortes das pessoas.
 
-To ensure this role is given the time and attention needed, the following community members are not eligible for the role of Community Champion:
+Para garantir que a função receba o tempo e a atenção necessários, os seguintes membros da comunidade não são elegíveis para a função de Community Champion:
 
-- Founding Curators of Hubs opened less than 2 years ago
-- Curators, Vice-Curators, Impact Officers or Core Collaborators who will serve in their positions that overlap with corresponding Community Champion mandate
+- Founding Curators de Hubs abertos há menos de 2 anos
+- Curators, Vice-Curators, Impact Officers ou Core Collaborators cujos mandatos se sobreponham ao mandato correspondente de Community Champion
 
-## Community Champions Cancellation { #community-champions-cancellation }
+## Cancelamento do Mandato dos Community Champions { #community-champions-cancellation }
 
-If Community Champions are unable to fulfill the responsibilities listed above, they may step down by writing to their Community Manager.
+Se os Community Champions não conseguirem cumprir as responsabilidades listadas acima, podem deixar a função escrevendo ao seu Community Manager.
 
-Alternatively, the Head of the Global Shapers Community reserves the right to cancel a Champion’s mandate in cases where a Champion is **no longer seen as the member best positioned to represent the headquarters** in their region or **has compromised trust within the community**.
+Além disso, o Head of the Global Shapers Community reserva-se o direito de cancelar o mandato de um Champion nos casos em que ele **deixar de ser visto como o membro mais bem posicionado para representar a Sede** na sua região ou **tiver comprometido a confiança dentro da comunidade**.
 
-[Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
+[Voltar à página inicial](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/1X2TkeMt7wmKi">https://new.express.adobe.com/webpage/1X2TkeMt7wmKi</a></p>

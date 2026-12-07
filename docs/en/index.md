@@ -2,6 +2,7 @@
 title: Official Guides for Global Shapers
 source_url: https://new.express.adobe.com/webpage/vnOKwPijAc0by
 source_id: vnOKwPijAc0by
+scraped_at: '2026-12-07'
 description: 'Last update: July 2026'
 ---
 
@@ -133,5 +134,3 @@ The Global Shapers Community is a non-profit organization registered in Geneva, 
 <div class="gsc-video"><iframe src="https://www.youtube-nocookie.com/embed/plYHxNXQTMA" title="YouTube video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
 
 [Watch on YouTube](https://www.youtube.com/watch?v=plYHxNXQTMA&t=1s){ .gsc-video-link }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/vnOKwPijAc0by">https://new.express.adobe.com/webpage/vnOKwPijAc0by</a></p>

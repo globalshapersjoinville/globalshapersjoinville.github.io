@@ -2,6 +2,7 @@
 title: Global Shapers Community Charter
 source_url: https://new.express.adobe.com/webpage/pBXHM2mFk0ilc
 source_id: pBXHM2mFk0ilc
+scraped_at: '2026-12-07'
 description: 'Last update: June 2026'
 ---
 
@@ -147,5 +148,3 @@ The Global Shapers Headquarters (at the sole discretion of the Head of the Globa
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/pBXHM2mFk0ilc">https://new.express.adobe.com/webpage/pBXHM2mFk0ilc</a></p>

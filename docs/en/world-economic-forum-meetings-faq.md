@@ -2,6 +2,7 @@
 title: World Economic Forum Meetings FAQ
 source_url: https://new.express.adobe.com/webpage/E85xn7B1g3Jpm
 source_id: E85xn7B1g3Jpm
+scraped_at: '2026-12-07'
 description: 'Last update: 14 August 2023'
 ---
 
@@ -162,5 +163,3 @@ We ask that you take part in all Shaper-specific events and sessions and conduct
 **25. WILL THE FORUM COVER MY EXPENSES?**
 
 Thanks to the generosity of the World Economic Forum, registration fees for Global Shapers delegations to Forum meetings are covered. Air travel and accommodation costs for those who request financial assistance may be provided, if funding is available. Priority will be given to Shapers with the greatest need. Visas, meals, travel insurance and other incidental expenses are the responsibility of attendees. Shapers who have the means to finance their travel and accommodation are strongly encouraged to do so as this helps us provide support to those who need it most.
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/E85xn7B1g3Jpm">https://new.express.adobe.com/webpage/E85xn7B1g3Jpm</a></p>

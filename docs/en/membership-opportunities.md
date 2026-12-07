@@ -2,6 +2,7 @@
 title: Membership Opportunities
 source_url: https://new.express.adobe.com/webpage/0EpDL7XB3V4we
 source_id: 0EpDL7XB3V4we
+scraped_at: '2026-12-07'
 description: 'Last update: June 2026'
 ---
 
@@ -308,5 +309,3 @@ The Network is an *invitation-only community.* Members join for a two-year term.
 
 [Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/0EpDL7XB3V4we">https://new.express.adobe.com/webpage/0EpDL7XB3V4we</a></p>

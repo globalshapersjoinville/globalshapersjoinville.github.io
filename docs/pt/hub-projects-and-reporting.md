@@ -1,176 +1,174 @@
 ---
-title: Hub Projects and Reporting
+title: Projetos e Relatórios do Hub
 source_url: https://new.express.adobe.com/webpage/Hv4E5tSqh1ZGo
 source_id: Hv4E5tSqh1ZGo
-description: 'Last update: June 2026'
-translation_of_hash: d9187b088a4d9efa
-translated: false
+description: 'Última atualização: junho de 2026'
+translated: true
+translation_of_hash: 17c61cd3e55c5ed2
+scraped_at: '2026-12-07'
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/ca57a565-7e17-4e26-bacf-2a23ed6afb6a.jpg){ .gsc-hero-bg }
 
-# Hub Projects and Reporting
+# Projetos e Relatórios do Hub
 
-<p class="gsc-hero-subtitle">Last update: June 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: junho de 2026</p>
 
 </div>
 
-The Global Shapers Community is a community of action. **Every Hub is required to implement at least one Hub project per year** and **report the clear and measurable impact achieved** **on Forum Spaces**. Whether it is a skills-building effort, an emergency response, an awareness campaign, or an initiative tailored to a specific community context, all projects aim to provide solutions to local challenges.
+A Global Shapers Community é uma comunidade de ação. **Todo Hub deve realizar pelo menos um projeto de Hub por ano** e **relatar o impacto claro e mensurável alcançado** **no Forum Spaces**. Seja uma iniciativa de capacitação, uma resposta a emergências, uma campanha de conscientização ou uma iniciativa adaptada a um contexto comunitário específico, todos os projetos buscam oferecer soluções para desafios locais.
 
-In addition to Hub Projects, **Hubs are highly encouraged to organize Meet the Leaders (MTLs) sessions** and **Regional and National Retreats**. These initiatives foster intergenerational and multistakeholder dialogue, strengthen connections within and beyond the Community, and contribute to the Global Shapers Community's overall impact. As such, their outcomes should also be reported through Forum Spaces.
+Além dos projetos de Hub, **os Hubs são fortemente incentivados a organizar sessões Meet the Leaders (MTLs)** e **Retiros Regionais e Nacionais**. Essas iniciativas promovem o diálogo intergeracional e entre diferentes setores, fortalecem as conexões dentro e fora da comunidade e contribuem para o impacto geral da Global Shapers Community. Por isso, os seus resultados também devem ser relatados no Forum Spaces.
 
-**Important:** While Meet the Leader sessions and Retreats are valuable activities and should be reported through Forum Spaces, they do **not** qualify as Hub Projects and do **not** fulfill the requirement for each Hub to implement at least one Hub Project per Curatorship year. **All Hubs must complete and report on at least one Hub Project that addresses a local challenge and delivers clear, measurable impact in their community.**
+**Importante:** Embora as sessões Meet the Leaders e os Retiros sejam atividades valiosas e devam ser relatados no Forum Spaces, eles **não** contam como projetos de Hub e **não** cumprem a exigência de que cada Hub realize pelo menos um projeto de Hub por ano de curadoria. **Todos os Hubs devem concluir e relatar pelo menos um projeto de Hub que enfrente um desafio local e gere impacto claro e mensurável na sua comunidade.**
 
 <div class="gsc-toc" markdown>
 
-- [Project Criteria](#project-criteria)
-- [Project Stages](#project-stages)
-- [How to Complete the Project Submission Form](#how-to-complete-the-project-submission-form)
-- [Upload and Update Hub Projects](#upload-and-update-hub-projects)
-- [Cross-Hub Initiatives](#cross-hub-initiatives)
+- [Critérios dos projetos](#project-criteria)
+- [Etapas do projeto](#project-stages)
+- [Como preencher o formulário de submissão de projeto](#how-to-complete-the-project-submission-form)
+- [Cadastrar e atualizar projetos de Hub](#upload-and-update-hub-projects)
+- [Iniciativas entre Hubs](#cross-hub-initiatives)
 
 </div>
 
-## Project Criteria { #project-criteria }
+## Critérios dos projetos { #project-criteria }
 
-- Each Hub is required to undertake at least **one project per year** that positively impacts their community.
-- Hub projects involve at least **three members of the Hub**,\* have clear objectives, timelines and core teams.
-- Hub projects improve the lives of **people outside the Hub**, not Global Shapers themselves.
-- Hub projects are **non-partisan in nature** and adhere to our values.
-- Hub projects tackle **relevant global, regional, national or local issues** and focus on urgent, short-term actions and/or long-term systemic social change.
-- There are no restrictions regarding the duration, frequency and/or scale of Hub projects. **One-day events are not usually considered Hub projects** unless they have considerable and measurable outcomes.
-- Hub projects may be **new initiatives created by the Hub or partnerships** to support existing initiatives.
+- Cada Hub deve realizar pelo menos **um projeto por ano** que gere impacto positivo na sua comunidade.
+- Os projetos de Hub envolvem pelo menos **três membros do Hub**,\* têm objetivos, cronogramas e equipes principais bem definidos.
+- Os projetos de Hub melhoram a vida de **pessoas de fora do Hub**, e não dos próprios Global Shapers.
+- Os projetos de Hub são **apartidários** e seguem os nossos valores.
+- Os projetos de Hub tratam de **questões globais, regionais, nacionais ou locais relevantes** e se concentram em ações urgentes de curto prazo e/ou em mudanças sociais sistêmicas de longo prazo.
+- Não há restrições quanto à duração, frequência e/ou escala dos projetos de Hub. **Eventos de um dia normalmente não são considerados projetos de Hub**, a menos que tenham resultados consideráveis e mensuráveis.
+- Os projetos de Hub podem ser **novas iniciativas criadas pelo Hub ou parcerias** para apoiar iniciativas já existentes.
 
-*\* Personal projects don't account for Hub projects unless at least 3 Hub members are involved.*
+*\* Projetos pessoais não contam como projetos de Hub, a menos que pelo menos 3 membros do Hub estejam envolvidos.*
 
-### Projects By and With Shapers { #projects-by-and-with-shapers }
+### Projetos feitos por e com Shapers { #projects-by-and-with-shapers }
 
-When developing Hub projects, build upon or enhance activities already underway. There are **two options**:
+Ao desenvolver projetos de Hub, aproveite ou amplie atividades que já estão em andamento. Há **duas opções**:
 
-- **Projects by Shapers:** Identify a pressing issue that is not being sufficiently addressed in your city and develop a Hub project from scratch. Recruit collaborators as needed. Global Shapers can evolve their individual projects into Hub projects, as long as the Hub has a clear process of making collective decisions and three or more Hub members participate.
-- **Projects with Shapers:** Identify an issue and map relevant stakeholders in your city working on this issue area. Hubs are encouraged to partner with external organizations that can contribute to a Hub project. Your Hub can also plug into an existing initiative as long as the Hub maintains a leading role in moving the cause forward.
+- **Projetos feitos por Shapers:** Identifique um problema urgente que não esteja sendo enfrentado o suficiente na sua cidade e desenvolva um projeto de Hub do zero. Recrute colaboradores conforme necessário. Os Global Shapers podem transformar os seus projetos individuais em projetos de Hub, desde que o Hub tenha um processo claro de decisão coletiva e que três ou mais membros do Hub participem.
+- **Projetos feitos com Shapers:** Identifique um problema e mapeie as partes interessadas da sua cidade que atuam nessa área. Os Hubs são incentivados a fazer parcerias com organizações externas que possam contribuir para um projeto de Hub. O seu Hub também pode se juntar a uma iniciativa existente, desde que mantenha um papel de liderança no avanço da causa.
 
-## Project Stages { #project-stages }
+## Etapas do projeto { #project-stages }
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/6d38ba09-4163-4540-aad8-62add0905798.jpg){ loading=lazy width=2560 height=1756 }](assets/images/6d38ba09-4163-4540-aad8-62add0905798.jpg)
 </figure>
 
-### 1. Conception and Initiation { #1-conception-and-initiation }
+### 1. Concepção e início { #1-conception-and-initiation }
 
-- Identify a problem in your local reality and together with the Hub agree on one issue of which you would like to make a difference.
-- Research if there is a feasible solution the Hub could execute to tackle this issue.
-- Work with your local stakeholders and community members to identify the right issue and solution.
+- Identifique um problema na sua realidade local e, junto com o Hub, escolham uma questão na qual gostariam de fazer a diferença.
+- Pesquise se existe uma solução viável que o Hub possa executar para enfrentar essa questão.
+- Trabalhe com as partes interessadas e os membros da comunidade local para identificar a questão e a solução certas.
 
-### 2. Definition and Planning { #2-definition-and-planning }
+### 2. Definição e planejamento { #2-definition-and-planning }
 
-- Once you have properly identified an issue and developed a potential solution, it is time to create a project plan for your impact.
-- The most important step is to define a clear, ambitious and measurable goal. Research how to set [SMART](https://www.smartsheet.com/blog/essential-guide-writing-smart-goals) or [FAST](https://sloanreview.mit.edu/article/with-goals-fast-beats-smart/) goals.
-- Complete in detail the [Hub Project Planning & Tracker Template](https://weforum.box.com/s/zigcrjvph1e52nqqqymmga9av2mp9a5t). This will help you gather the [necessary information](hub-projects-and-reporting.md) to craft a compelling and comprehensive project summary.
+- Depois de identificar bem a questão e desenvolver uma possível solução, é hora de criar um plano de projeto para o seu impacto.
+- O passo mais importante é definir uma meta clara, ambiciosa e mensurável. Pesquise como definir metas [SMART](https://www.smartsheet.com/blog/essential-guide-writing-smart-goals) ou [FAST](https://sloanreview.mit.edu/article/with-goals-fast-beats-smart/).
+- Preencha em detalhes o [Hub Project Planning & Tracker Template](https://weforum.box.com/s/zigcrjvph1e52nqqqymmga9av2mp9a5t) (modelo de planejamento e acompanhamento de projetos de Hub). Isso vai ajudar você a reunir as [informações necessárias](hub-projects-and-reporting.md) para escrever um resumo de projeto convincente e completo.
 
-### 3. Launch and Execution { #3-launch-and-execution }
+### 3. Lançamento e execução { #3-launch-and-execution }
 
-- Build a strong core team and assign responsibilities.
-- Set accountability checks to ensure timelines are met.
-- Design a kick-off meeting and/or launch event locally.
-- Develop your network and recruit influential allies.
-- Modify your Hub project plan as needed.
+- Monte uma equipe principal forte e distribua as responsabilidades.
+- Defina pontos de controle para garantir que os prazos sejam cumpridos.
+- Planeje uma reunião de kick-off e/ou um evento de lançamento local.
+- Desenvolva a sua rede e recrute aliados influentes.
+- Ajuste o plano do projeto do Hub conforme necessário.
 
-### 4. Performance and Evaluation { #4-performance-and-evaluation }
+### 4. Desempenho e avaliação { #4-performance-and-evaluation }
 
-- Evaluate your progress using key performance indicators (KPIs) to ensure that your Hub is on track. For example, #of people mobilized, # of young people trained, # of policy changes driven by Shapers or #of solar lights distributed.
+- Avalie o seu progresso usando indicadores-chave de desempenho (KPIs) para garantir que o Hub está no caminho certo. Por exemplo: nº de pessoas mobilizadas, nº de jovens capacitados, nº de mudanças de políticas impulsionadas por Shapers ou nº de luminárias solares distribuídas.
 
-### 5. Showcase and Close { #5-showcase-and-close }
+### 5. Divulgação e encerramento { #5-showcase-and-close }
 
-- Host a Hub debrief to ensure all metrics were duly collected, and evaluate what went well and what can be improved in the future.
-- Once completed, Impact Officers must upload the project to Forum Spaces.\*
-- Recognize and thank team members and supporters.
-- Showcase your Hub's project on social media.
-- Approach local media to amplify your achievements
-- Assess whether the project should continue into the next curatorship year based on its impact, relevance, and feasibility, and identify any improvements or adjustments if needed.
+- Faça uma reunião de balanço do Hub para garantir que todas as métricas foram devidamente coletadas e avaliar o que deu certo e o que pode melhorar no futuro.
+- Depois de concluído, os Impact Officers devem cadastrar o projeto no Forum Spaces.\*
+- Reconheça e agradeça os membros da equipe e os apoiadores.
+- Divulgue o projeto do seu Hub nas redes sociais.
+- Procure a imprensa local para ampliar o alcance das suas conquistas
+- Avalie se o projeto deve continuar no próximo ano de curadoria com base no seu impacto, relevância e viabilidade, e identifique melhorias ou ajustes, se necessário.
 
-*\* While all Global Shapers have the rights to upload projects to* Forum Spaces*, we encourage that **Impact Officers** upload Hub projects to **ensure quality and consistency of the information provided.***
+*\* Embora todos os Global Shapers tenham permissão para cadastrar projetos no* Forum Spaces*, recomendamos que os **Impact Officers** cadastrem os projetos de Hub para **garantir a qualidade e a consistência das informações fornecidas.***
 
-> Once your project is approved by your Community Manager, a new dedicated project page will be created on Forum Spaces. This page is the institutional memory of your project and is intended to keep the wider Global Shapers Community informed about your work.
+> Assim que o seu projeto for aprovado pelo seu Community Manager, uma nova página dedicada ao projeto será criada no Forum Spaces. Essa página é a memória institucional do projeto e serve para manter a Global Shapers Community como um todo informada sobre o seu trabalho.
 
-## How to Complete the Project Submission Form { #how-to-complete-the-project-submission-form }
+## Como preencher o formulário de submissão de projeto { #how-to-complete-the-project-submission-form }
 
-Hubs are requested to submit projects once they are completed and measurable impact can be clearly reported. If your project is ongoing and results are not yet available, please wait to submit it until implementation is complete and measurable impact can be clearly reported.
+Os Hubs devem submeter os projetos depois que eles forem concluídos e o impacto mensurável puder ser claramente relatado. Se o seu projeto ainda está em andamento e os resultados ainda não estão disponíveis, espere para submetê-lo até que a implementação termine e o impacto mensurável possa ser claramente relatado.
 
-**Note:** Submissions without tangible impact metrics will not be considered complete.
+**Observação:** Submissões sem métricas de impacto concretas não serão consideradas completas.
 
-**Your project summary MUST include the following information:**  
-**Problem Statement:** Provide a one or two sentence description of the issue your Hub is working to resolve. The format can be: \*\*\[Beneficiary\] in \[area, place\] needs to \[do this\] in order to \[achieve this outcome\]\*\*. This statement should clearly **articulate the core problem** your project aims to address.
+**O resumo do seu projeto DEVE incluir as seguintes informações:**  
+**Definição do problema:** Descreva em uma ou duas frases a questão que o seu Hub está trabalhando para resolver. O formato pode ser: \*\*\[Beneficiário\] em \[área, local\] precisa \[fazer isto\] para \[alcançar este resultado\]\*\*. Essa definição deve **expressar com clareza o problema central** que o projeto pretende resolver.
 
-**Target Group:** If the target group (or beneficiary) is not clearly described in the problem statement, specify who you are working to support. **Detail** the demographics, location, and specific needs of the beneficiaries.
+**Público-alvo:** Se o público-alvo (ou beneficiário) não estiver claramente descrito na definição do problema, especifique quem você está trabalhando para apoiar. **Detalhe** o perfil demográfico, a localização e as necessidades específicas dos beneficiários.
 
-**Proposed Solution:** Write a comprehensive description of the **approach** your Hub is taking in response to the problem. Explain the methodology and rationale behind your chosen solution, and how it addresses the needs of the target group.
+**Solução proposta:** Escreva uma descrição completa da **abordagem** que o seu Hub está adotando em resposta ao problema. Explique a metodologia e a lógica por trás da solução escolhida e como ela atende às necessidades do público-alvo.
 
-**Hub Activities:** Clearly list the **specific actions** your Hub is taking to address the problem. Provide a detailed **breakdown** of the steps and activities involved in the project, including timelines and responsibilities.
+**Atividades do Hub:** Liste com clareza as **ações específicas** que o seu Hub está realizando para enfrentar o problema. Apresente um **detalhamento** das etapas e atividades do projeto, incluindo cronogramas e responsabilidades.
 
-**Short & Long-Term Goals/Results:** For *Ongoing or Upcoming Projects*,\* outline the **desired outcomes** you and your Hub hope to achieve. Describe the short-term and long-term goals, and the expected impact on your target group. **For *Completed Projects*, detail the actual impact** your project has had on your target group. Include metrics, feedback, and any next steps for scaling the project. Share quotes or testimonials from participants or beneficiaries to illustrate the project's success.
+**Metas/resultados de curto e longo prazo:** Para *projetos em andamento ou futuros*,\* descreva os **resultados desejados** que você e o seu Hub esperam alcançar. Descreva as metas de curto e longo prazo e o impacto esperado no público-alvo. **Para *projetos concluídos*, detalhe o impacto real** que o projeto teve no público-alvo. Inclua métricas, feedback e eventuais próximos passos para ampliar o projeto. Compartilhe citações ou depoimentos de participantes ou beneficiários para ilustrar o sucesso do projeto.
 
-*Note: Once your Hub's project is complete, update the project page on Forum Spaces (formerly TopLink) with the actual results and metrics.*  
-**Available Metrics:** Describe the desired or achieved output of your work in tangible terms. Include specific, measurable data and a time component for your metrics. For example, "So far, the Hub has held four 2-hour training sessions with the same 35 students to deepen their knowledge. The Hub aims to expand training to the remaining 300 students in the school by the end of the year."
+*Observação: Quando o projeto do seu Hub estiver concluído, atualize a página do projeto no Forum Spaces (antigo TopLink) com os resultados e as métricas reais.*  
+**Métricas disponíveis:** Descreva em termos concretos o resultado desejado ou alcançado pelo seu trabalho. Inclua dados específicos e mensuráveis e um componente de tempo nas métricas. Por exemplo: "Até agora, o Hub realizou quatro sessões de capacitação de 2 horas com os mesmos 35 alunos para aprofundar o seu conhecimento. O Hub pretende estender a capacitação aos outros 300 alunos da escola até o fim do ano."
 
-**Collaborators**: List the names of any organizations you are working with to complete your project. Highlight the role and contributions of each collaborator.
+**Colaboradores**: Liste os nomes das organizações com que você está trabalhando para realizar o projeto. Destaque o papel e as contribuições de cada colaborador.
 
-**Specific Guidelines for Cross-Hub Initiatives**
+**Orientações específicas para iniciativas entre Hubs**
 
-- **Project Title:** Use the same project title as the main project of the initiative followed by the name of your city (e.g., "Shaping Fashion Amsterdam").
-- **Description:** Indicate which cross-Hub initiative the project is part of and include a link to the main Forum Spaces (formerly TopLink) project page (if it already exists). If it is a new cross-Hub initiative, there may not yet be a main page for the project.
-- **Unique Description:** Ensure that the description is unique to your Hub, rather than the overarching initiative goal. Share the specific activities, contributions, and impact of your Hub.
+- **Título do projeto:** Use o mesmo título do projeto principal da iniciativa, seguido do nome da sua cidade (por exemplo, "Shaping Fashion Amsterdam").
+- **Descrição:** Indique de qual iniciativa entre Hubs o projeto faz parte e inclua um link para a página principal do projeto no Forum Spaces (antigo TopLink), se ela já existir. Se for uma nova iniciativa entre Hubs, talvez ainda não exista uma página principal do projeto.
+- **Descrição própria:** Garanta que a descrição seja específica do seu Hub, e não o objetivo geral da iniciativa. Compartilhe as atividades, as contribuições e o impacto específicos do seu Hub.
 
-By following these guidelines, you can ensure that your p**roject submission** is **comprehensive, clear, and impactful,** providing all stakeholders with a thorough understanding of your project's objectives and achievements. This information will also be published on the Hub page of the public website to increase visibility and engagement.
+Seguindo essas orientações, você garante que a **submissão do projeto** seja **completa, clara e impactante,** oferecendo a todas as partes interessadas uma compreensão completa dos objetivos e das conquistas do projeto. Essas informações também serão publicadas na página do Hub no site público, para aumentar a visibilidade e o engajamento.
 
-## Upload and Update Hub Projects { #upload-and-update-hub-projects }
+## Cadastrar e atualizar projetos de Hub { #upload-and-update-hub-projects }
 
-Tracking progress and creating an institutional memory of your work is essential. Ideally, only Impact Officers should make projects submissions to ensure consistency. They are responsible for this task, ensuring the project inspires other Shapers, fosters collaboration on key issues, and showcases our global impact.
+Acompanhar o progresso e criar uma memória institucional do seu trabalho é essencial. O ideal é que apenas os Impact Officers façam as submissões de projetos, para garantir a consistência. Eles são responsáveis por essa tarefa, garantindo que o projeto inspire outros Shapers, estimule a colaboração em questões-chave e mostre o nosso impacto global.
 
-[Global Shapers Project Submission Form](https://weforum.my.site.com/feedback/survey/runtimeApp.app?invitationId=0Ki680000011Ev1&surveyName=project_creation_for_global_shapers&UUID=645d8750-8333-483e-9d0b-67c28fe6ce98){ .md-button }
+[Formulário de submissão de projetos dos Global Shapers](https://weforum.my.site.com/feedback/survey/runtimeApp.app?invitationId=0Ki680000011Ev1&surveyName=project_creation_for_global_shapers&UUID=645d8750-8333-483e-9d0b-67c28fe6ce98){ .md-button }
 { .gsc-center }
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/3f264f3f-201c-4200-b24d-21681859c35a.jpg){ loading=lazy width=1024 height=826 }](assets/images/3f264f3f-201c-4200-b24d-21681859c35a.jpg)
 </figure>
 
-### Project Update { #project-update }
+### Atualização do projeto { #project-update }
 
-Project submitters serve as Project Contacts/Managers on Forum Spaces and are responsible for maintaining accurate and up-to-date project information. Impact Officers may request their Community Manager to grant them Project Manager access to:
+Quem submete o projeto atua como Project Contact/Manager no Forum Spaces e é responsável por manter as informações do projeto corretas e atualizadas. Os Impact Officers podem pedir ao seu Community Manager acesso de Project Manager para:
 
-- Edit the project summary as new progress is made
-- Update or change the cover photo
-- Add project members
+- Editar o resumo do projeto conforme houver novos avanços
+- Atualizar ou trocar a foto de capa
+- Adicionar membros ao projeto
 
-All projects should have a unique cover photo representing the project. The Project Contact has access to change the photo once the project is approved. *Keep in mind that Forum Spaces images must be less than 3MB in order to be uploaded.*
+Todos os projetos devem ter uma foto de capa própria que represente o projeto. O Project Contact pode trocar a foto depois que o projeto for aprovado. *Lembre-se de que as imagens do Forum Spaces precisam ter menos de 3 MB para serem enviadas.*
 
-There are some updates to projects that must be made by HQ. If you would like to make any of the following updates to your Hub's project, please reach out to your [Community Manager](governance-bodies.md#2-global-shapers-hq):
+Algumas atualizações nos projetos precisam ser feitas pela sede. Se você quiser fazer alguma das atualizações abaixo no projeto do seu Hub, entre em contato com o seu [Community Manager](governance-bodies.md#2-global-shapers-hq):
 
-- Adding or editing the project start and end dates, visible under Project Lifeline.
-- Granting someone else access to edit the project or setting someone else as a Project Contact.
-- Changing the name of the project.
-- Removing a project from Forum Spaces.
-- Updating the status of the project. This can be either: "Initiation", "Planning" , "Execution" or "Closure".
+- Adicionar ou editar as datas de início e término do projeto, visíveis em Project Lifeline.
+- Dar a outra pessoa acesso para editar o projeto ou definir outra pessoa como Project Contact.
+- Mudar o nome do projeto.
+- Remover um projeto do Forum Spaces.
+- Atualizar o status do projeto, que pode ser: "Initiation", "Planning", "Execution" ou "Closure".
 
-Please note, all historic Hub projects will remain live on Forum Spaces and the website so that Hub members can see what has been done in the past.
+Observe que todos os projetos de Hub antigos continuarão disponíveis no Forum Spaces e no site, para que os membros do Hub possam ver o que já foi feito.
 
-## Best Practices { #best-practices }
+## Boas práticas { #best-practices }
 
-- **Clarify your Goals:** Know what problem you’re trying to solve and have a concrete solution with clear objectives and measurable outcomes. Be specific!
-- **Establish Your Brand:** The best Hub projects develop memorable names and hashtags (for example, Internet 4 All, 52 Weeks 52 Cities and Sustainability Sundays.)
-- **Collaborate:** Establish different ways to engage (for example, how to include those inside/outside the core team and those inside and outside the community, etc.)
-- **Fundraise:** Funding can be a big barrier. Even few resources, whether in-cash or in-kind, will give your Hub project a boost.
-- **Keep Your Hub in the Loop:** For a short-term project, organize a weekly update in person or by email. For long-term collaborations, update the Hub monthly.
-- **Build Credibility:** Demonstrate to local stakeholders that you are trusted partners for impact by providing regular updates and producing a final report at the end of a project to demonstrate your capabilities for future collaborations.
-- **Skills-based Recruitment:** Your core team should include members with diverse talents who can each contribute in different ways. If you’re missing a certain skill, align Hub recruitment with project needs.
-- **Be Realistic:** Our community is not a development agency. We are a network of volunteers who are passionate about making a difference. Leverage the power of volunteers and plan your impact accordingly.
+- **Deixe claros os seus objetivos:** Saiba qual problema você quer resolver e tenha uma solução concreta, com objetivos claros e resultados mensuráveis. Seja específico!
+- **Crie a sua marca:** Os melhores projetos de Hub têm nomes e hashtags fáceis de lembrar (por exemplo, Internet 4 All, 52 Weeks 52 Cities e Sustainability Sundays).
+- **Colabore:** Crie diferentes formas de engajamento (por exemplo, como incluir pessoas de dentro e de fora da equipe principal, de dentro e de fora da comunidade etc.).
+- **Capte recursos:** O financiamento pode ser uma grande barreira. Mesmo poucos recursos, em dinheiro ou em espécie, vão dar um impulso ao projeto do seu Hub.
+- **Mantenha o Hub informado:** Em projetos de curto prazo, organize uma atualização semanal, presencial ou por e-mail. Em colaborações de longo prazo, atualize o Hub mensalmente.
+- **Construa credibilidade:** Mostre às partes interessadas locais que vocês são parceiros confiáveis para gerar impacto, enviando atualizações regulares e produzindo um relatório final ao término do projeto que demonstre a sua capacidade para colaborações futuras.
+- **Recrute por habilidades:** A sua equipe principal deve incluir membros com talentos diversos, que possam contribuir de formas diferentes. Se estiver faltando alguma habilidade, alinhe o recrutamento do Hub às necessidades do projeto.
+- **Seja realista:** A nossa comunidade não é uma agência de desenvolvimento. Somos uma rede de voluntários apaixonados por fazer a diferença. Aproveite a força do voluntariado e planeje o seu impacto de acordo.
 
-> TIP 1: To find all Hub projects on Forum Spaces, head to the Global Shapers Community page and click on the initiatives tab.
+> DICA 1: Para encontrar todos os projetos de Hub no Forum Spaces, acesse a página da Global Shapers Community e clique na aba de iniciativas.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/aa313e3a-d818-4d26-8718-f2976b209d8c.jpg){ loading=lazy width=496 height=321 }](assets/images/aa313e3a-d818-4d26-8718-f2976b209d8c.jpg)
@@ -180,56 +178,54 @@ Please note, all historic Hub projects will remain live on Forum Spaces and the 
   [![](assets/images/a05c26cb-1028-47d0-bd26-8282b8f16e3c.jpg){ loading=lazy width=2560 height=1706 }](assets/images/a05c26cb-1028-47d0-bd26-8282b8f16e3c.jpg)
 </figure>
 
-## Cross-Hub Initiatives { #cross-hub-initiatives }
+## Iniciativas entre Hubs { #cross-hub-initiatives }
 
-A cross-Hub initiative is a large-scale initiative that capitalizes on our shared values of service and cooperation.
+Uma iniciativa entre Hubs (*cross-Hub initiative*) é uma iniciativa de grande escala que aproveita os nossos valores compartilhados de serviço e cooperação.
 
-### Criteria { #criteria }
+### Critérios { #criteria }
 
-- The initiative fully meets the [Hub Project Criteria](#project-criteria).
-- The initiative has one leading Hub and at least two other contributing Hubs. The leading Hub is responsible to keep track of the global execution and impact of the initiative.
-- The initiative received written approval from the Global Shapers Community team.
-- Each participating Hub must have a clear local impact related to the cross-Hub initiative, which is reflected in their own Forum Spaces submission.
+- A iniciativa atende plenamente aos [critérios de projetos de Hub](#project-criteria).
+- A iniciativa tem um Hub líder e pelo menos outros dois Hubs participantes. O Hub líder é responsável por acompanhar a execução global e o impacto da iniciativa.
+- A iniciativa recebeu aprovação por escrito da equipe da Global Shapers Community.
+- Cada Hub participante deve ter um impacto local claro relacionado à iniciativa entre Hubs, registrado na sua própria submissão no Forum Spaces.
 
-### 2. Benefits { #2-benefits }
+### 2. Benefícios { #2-benefits }
 
-- Use the Global Shapers Community logo in line with our [branding guidelines](communication-and-branding.md).
-- Mobilize all the Hubs, Shapers and Alumni.
-- On specific cases, access the community social media accounts and Forum Spaces (formerly TopLink) announcements amplification such as newsletters
-- Request your Community Manager for a potential introduction to a Forum initiative, as long as you write a concise and feasible rationale for your request.
-- Be showcased as a prime example of our community impact at Forum meetings.
+- Usar o logotipo da Global Shapers Community de acordo com as nossas [diretrizes de marca](communication-and-branding.md).
+- Mobilizar todos os Hubs, Shapers e Alumni.
+- Em casos específicos, acessar as redes sociais da comunidade e a divulgação de comunicados no Forum Spaces (antigo TopLink), como as newsletters
+- Pedir ao seu Community Manager uma possível apresentação a uma iniciativa do Fórum, desde que você escreva uma justificativa concisa e viável para o pedido.
+- Ser apresentado como um exemplo de destaque do impacto da nossa comunidade em reuniões do Fórum.
 
-### 3. Types of Cross-Hub Initiatives { #3-types-of-cross-hub-initiatives }
+### 3. Tipos de iniciativas entre Hubs { #3-types-of-cross-hub-initiatives }
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/4f95e97c-39b6-447b-ab47-b074ad2a4e73.jpg){ loading=lazy width=1120 height=507 }](assets/images/4f95e97c-39b6-447b-ab47-b074ad2a4e73.jpg)
 </figure>
 
-### 4. Approval Process { #4-approval-process }
+### 4. Processo de aprovação { #4-approval-process }
 
-The Global Shapers Community team approves new cross-Hub initiatives. To get your project approved, follow these steps:
+A equipe da Global Shapers Community aprova as novas iniciativas entre Hubs. Para ter o seu projeto aprovado, siga estes passos:
 
-1. Fill the [Project Planning & Tracker Template](https://weforum.box.com/s/zigcrjvph1e52nqqqymmga9av2mp9a5t) for each participating Hub. The project template can be the same for each hub, but each hub has autonomy to run the project in different ways that **best adapts to their local realities**.
-2. Apply to have the initiative approved by filling the [Cross-Hub Initiative Application Form](https://weforum.eu.qualtrics.com/jfe/form/SV_eu5zy01Laq8ASkB). You should receive a reply in no more than two weeks.
-3. Once you have received written approval, the leading Hub will be asked to create a Forum Spaces (formerly TopLink) page for the global project with the information submitted in the application form. The leading hub contact will have editing rights to this global page.
-4. Each participating Hub including the leading Hub must also submit an individual project on Forum Spaces (formerly TopLink), carefully following the instructions given in the section above. The project submission should have the **same project title as that of the global page** **followed by the name of the Hub city** (e.g. Shaping Fashion Amsterdam). Be sure to carefully follow each section detailing the project's specific efforts and goals. It should also be clear that the Hub is part of the cross-Hub initiative.
+1. Preencha o [Project Planning & Tracker Template](https://weforum.box.com/s/zigcrjvph1e52nqqqymmga9av2mp9a5t) para cada Hub participante. O modelo do projeto pode ser o mesmo para todos os Hubs, mas cada Hub tem autonomia para conduzir o projeto da forma que **melhor se adapte à sua realidade local**.
+2. Solicite a aprovação da iniciativa preenchendo o [Cross-Hub Initiative Application Form](https://weforum.eu.qualtrics.com/jfe/form/SV_eu5zy01Laq8ASkB) (formulário de inscrição de iniciativas entre Hubs). Você deve receber uma resposta em no máximo duas semanas.
+3. Depois de receber a aprovação por escrito, o Hub líder deverá criar uma página no Forum Spaces (antigo TopLink) para o projeto global, com as informações enviadas no formulário de inscrição. O contato do Hub líder terá permissão de edição nessa página global.
+4. Cada Hub participante, incluindo o Hub líder, também deve submeter um projeto individual no Forum Spaces (antigo TopLink), seguindo com atenção as instruções da seção acima. A submissão deve ter o **mesmo título da página global**, **seguido do nome da cidade do Hub** (por exemplo, Shaping Fashion Amsterdam). Siga com atenção cada seção, detalhando os esforços e as metas específicas do projeto. Também deve ficar claro que o Hub faz parte da iniciativa entre Hubs.
 
-> TIP 2: Most cross-Hub initiative submissions are not detailed enough to make an approval in the first try. The team usually replies asking for clearer activities and impact metrics. The better your submission, the faster you will get your project approved.
+> DICA 2: A maioria das submissões de iniciativas entre Hubs não é detalhada o suficiente para ser aprovada na primeira tentativa. A equipe geralmente responde pedindo atividades e métricas de impacto mais claras. Quanto melhor a sua submissão, mais rápido o projeto será aprovado.
 
-Once you receive written approval for your cross-Hub initiative, you can immediately use the community logo and access all other benefits.
+Assim que receber a aprovação por escrito da sua iniciativa entre Hubs, você já pode usar o logotipo da comunidade e acessar todos os outros benefícios.
 
-### 5. Keep the Project Updated { #5-keep-the-project-updated }
+### 5. Mantenha o projeto atualizado { #5-keep-the-project-updated }
 
-- All participating Hubs must keep their own project Forum Spaces page updated.
-- The leading Hub is responsible for updating both the main project page with general information about the cross-hub initiative, and their own project page with specific information on hub activities and contributions.
-- [Explore](https://toplink.weforum.org/communities/a0eb0000000ChLUAA0/global-shapers-community/initiatives) if other Hubs are doing similar projects and may be interested in joining forces.
-- Share general updates and celebrate major achievements on Forum Spaces and directly with your Community Manager.
+- Todos os Hubs participantes devem manter atualizada a página do seu próprio projeto no Forum Spaces.
+- O Hub líder é responsável por atualizar tanto a página principal do projeto, com informações gerais sobre a iniciativa entre Hubs, quanto a página do seu próprio projeto, com informações específicas sobre as atividades e contribuições do Hub.
+- [Veja](https://toplink.weforum.org/communities/a0eb0000000ChLUAA0/global-shapers-community/initiatives) se outros Hubs estão fazendo projetos parecidos e podem ter interesse em unir forças.
+- Compartilhe atualizações gerais e celebre as grandes conquistas no Forum Spaces e diretamente com o seu Community Manager.
 
-> TIP 3: When you are looking at all Hub projects on the Global Shapers Community initiatives tab on Forum Spaces (formerly TopLink), you can find past and present cross-Hub initiatives by using the filter "Initiative Led By" and selecting "Global Shapers Community"
+> DICA 3: Ao ver todos os projetos de Hub na aba de iniciativas da Global Shapers Community no Forum Spaces (antigo TopLink), você pode encontrar iniciativas entre Hubs passadas e atuais usando o filtro "Initiative Led By" e selecionando "Global Shapers Community"
 
 ## #ShapersImpact { #shapersimpact .gsc-center }
 
-[Return to Homepage](index.md){ .md-button }
+[Voltar à página inicial](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/Hv4E5tSqh1ZGo">https://new.express.adobe.com/webpage/Hv4E5tSqh1ZGo</a></p>

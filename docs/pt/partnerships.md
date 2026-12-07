@@ -2,8 +2,9 @@
 title: Partnerships
 source_url: https://new.express.adobe.com/webpage/Wcra41gLRu7E9
 source_id: Wcra41gLRu7E9
+scraped_at: '2026-12-07'
 description: 'Last updated: June 2026'
-translation_of_hash: 7adabe49de089276
+translation_of_hash: 89e13b790c3c19d4
 translated: false
 ---
 
@@ -125,5 +126,3 @@ Our Partnerships team actively pursues relationship opportunities that advance t
 
 [Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/Wcra41gLRu7E9">https://new.express.adobe.com/webpage/Wcra41gLRu7E9</a></p>

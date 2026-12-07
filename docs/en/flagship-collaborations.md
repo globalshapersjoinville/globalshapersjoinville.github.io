@@ -2,6 +2,7 @@
 title: Flagship Collaborations
 source_url: https://new.express.adobe.com/webpage/1W0392K5tmMdS
 source_id: 1W0392K5tmMdS
+scraped_at: '2026-12-07'
 description: 'Last update: October 2026'
 ---
 
@@ -202,5 +203,3 @@ If a Global Shaper loses their Hub or alumni membership during their tenure, the
 
 [Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/1W0392K5tmMdS">https://new.express.adobe.com/webpage/1W0392K5tmMdS</a></p>

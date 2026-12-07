@@ -1,292 +1,290 @@
 ---
-title: Membership Opportunities
+title: Oportunidades para Membros
 source_url: https://new.express.adobe.com/webpage/0EpDL7XB3V4we
 source_id: 0EpDL7XB3V4we
-description: 'Last update: June 2026'
-translation_of_hash: 619d49421e872ec4
-translated: false
+description: 'Última atualização: junho de 2026'
+translated: true
+translation_of_hash: ffd4331b0b736405
+scraped_at: '2026-12-07'
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/64a35a50-e556-4218-b7dc-5822f4b0171c.jpg){ .gsc-hero-bg }
 
-# Membership Opportunities
+# Oportunidades para Membros
 
-<p class="gsc-hero-subtitle">Last update: June 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: junho de 2026</p>
 
 </div>
 
-The Global Shapers Community offers a wide range of opportunities to develop leadership skills, create impact and engage with the World Economic Forum ecosystem. This guide is designed to help you navigate those opportunities and understand how they connect to your journey as a Global Shaper.
+A Global Shapers Community oferece um amplo leque de oportunidades para desenvolver habilidades de liderança, gerar impacto e se envolver com o ecossistema do Fórum Econômico Mundial. Este guia foi pensado para ajudar você a navegar por essas oportunidades e a entender como elas se conectam à sua jornada como Global Shaper.
 
-The guide begins with **[From Skills to Opportunities](#from-skills-to-opportunities)**, a foundational section that explains how leadership development, personal expertise, Hub impact and visibility come together to create opportunities across the Community and the wider Forum ecosystem.
+O guia começa com **[Das Habilidades às Oportunidades](#from-skills-to-opportunities)**, uma seção fundamental que explica como o desenvolvimento de liderança, a experiência pessoal, o impacto do Hub e a visibilidade se combinam para gerar oportunidades na comunidade e no ecossistema mais amplo do Fórum.
 
-Every opportunity in this guide contributes to one or more of the Community's three strategic objectives:
+Cada oportunidade deste guia contribui para um ou mais dos três objetivos estratégicos da comunidade:
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/e6bb1c69-670d-4dc7-bae1-0382f916af29.jpg){ loading=lazy width=1131 height=343 }](assets/images/e6bb1c69-670d-4dc7-bae1-0382f916af29.jpg)
 </figure>
 
-> Develop Youth Leaders
+> Desenvolver jovens líderes
 
 <div class="gsc-toc" markdown>
 
-- [Hub Engagement](#hub-engagement)
-- [Retreats and Community Events](#retreats-and-community-events)
-- [Leadership Roles](#leadership-roles)
+- [Engajamento no Hub](#hub-engagement)
+- [Retiros e Eventos da Comunidade](#retreats-and-community-events)
+- [Funções de Liderança](#leadership-roles)
 - [Global Shapers Annual Summit](#global-shapers-annual-summit)
 
 </div>
 
-> Accelerate Youth Action
+> Acelerar a ação jovem
 
 <div class="gsc-toc" markdown>
 
-- [Hub Projects and Impact](#hub-projects-and-impact)
+- [Projetos e Impacto do Hub](#hub-projects-and-impact)
 - [Flagship Collaborations](#flagship-collaborations)
 
 </div>
 
-> Amplify Youth Voices
+> Amplificar as vozes jovens
 
 <div class="gsc-toc" markdown>
 
-- [Access to Forum Resources](#access-to-forum-resources)
+- [Acesso aos Recursos do Fórum](#access-to-forum-resources)
 - [Forum Stories](#forum-stories)
-- [World Economic Forum Meetings](#world-economic-forum-meetings)
+- [Reuniões do Fórum Econômico Mundial](#world-economic-forum-meetings)
 - [Strategic Intelligence](#strategic-intelligence)
-- [Forum Communities](#forum-communities)
+- [Comunidades do Fórum](#forum-communities)
 
 </div>
 
-While opportunities vary in format and focus, they are connected through a common principle:
+Embora as oportunidades variem em formato e foco, todas estão ligadas por um princípio comum:
 
-> As your engagement grows, so do the opportunities available to you!
+> À medida que o seu engajamento cresce, as oportunidades disponíveis para você também crescem!
 
-Every journey starts locally, and every opportunity builds on the previous one. **As your engagement grows, so do the opportunities available to you.**
+Toda jornada começa no nível local, e cada oportunidade se apoia na anterior. **À medida que o seu engajamento cresce, as oportunidades disponíveis para você também crescem.**
 
-Whether you are participating in Hub activities, leading a project, contributing expertise to a Forum initiative or engaging in global conversations, each experience helps strengthen your leadership, expand your network and increase your impact.
+Seja participando das atividades do Hub, liderando um projeto, contribuindo com a sua experiência em uma iniciativa do Fórum ou participando de conversas globais, cada experiência ajuda a fortalecer a sua liderança, ampliar a sua rede e aumentar o seu impacto.
 
-This guide is not simply a catalogue of opportunities. It is a roadmap to help you understand how the Global Shapers Community and the wider Forum ecosystem connect, and how you can make the most of both.
+Este guia não é apenas um catálogo de oportunidades. É um roteiro para ajudar você a entender como a Global Shapers Community e o ecossistema mais amplo do Fórum se conectam, e como aproveitar ao máximo os dois.
 
-## From Skills to Opportunities { #from-skills-to-opportunities }
+## Das Habilidades às Oportunidades { #from-skills-to-opportunities }
 
-### Global Shapers Skills { #global-shapers-skills }
+### Habilidades dos Global Shapers { #global-shapers-skills }
 
-Leadership development in the Global Shapers Community happens through experience, action and collaboration. Throughout their journey, members can acquire and practice critical skills that enhance their leadership, effectiveness and personal growth.
+O desenvolvimento de liderança na Global Shapers Community acontece por meio da experiência, da ação e da colaboração. Ao longo da sua jornada, os membros podem adquirir e praticar habilidades essenciais que fortalecem a sua liderança, a sua eficácia e o seu crescimento pessoal.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/959cde5f-df1d-4636-acc5-efccfbd9546f.jpg){ loading=lazy width=1606 height=873 }](assets/images/959cde5f-df1d-4636-acc5-efccfbd9546f.jpg)
-  <figcaption>The table above illustrates some of the key skills that members can develop as they engage across the Community's three strategic objectives.</figcaption>
+  <figcaption>A tabela acima mostra algumas das principais habilidades que os membros podem desenvolver ao se engajar nos três objetivos estratégicos da comunidade.</figcaption>
 </figure>
 
-Our learning activities are also structured around the Community’s five core leadership values, including: **passion, integrity, service, cooperation and commitment.** These values provide the foundation for how we lead, collaborate and create impact throughout our journey as Global Shapers.
+As nossas atividades de aprendizado também se estruturam em torno dos cinco valores centrais de liderança da comunidade: **paixão, integridade, serviço, cooperação e comprometimento.** Esses valores são a base de como lideramos, colaboramos e geramos impacto ao longo da nossa jornada como Global Shapers.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/f30a50c9-be55-495e-ad86-943f6e9ba36c.jpg){ loading=lazy width=1711 height=1023 }](assets/images/f30a50c9-be55-495e-ad86-943f6e9ba36c.jpg)
-  <figcaption>Skills help us become effective leaders. Values help us become responsible leaders. The table below presents the five core leadership values that shape the culture and leadership approach of the Global Shapers Community.</figcaption>
+  <figcaption>As habilidades nos ajudam a ser líderes eficazes. Os valores nos ajudam a ser líderes responsáveis. A tabela abaixo apresenta os cinco valores centrais de liderança que moldam a cultura e a forma de liderar da Global Shapers Community.</figcaption>
 </figure>
 
-### What Makes You Relevant? { #what-makes-you-relevant }
+### O Que Torna Você Relevante? { #what-makes-you-relevant }
 
-Leadership development within the Global Shapers Community does not happen in isolation. As members grow through experiences, projects and leadership opportunities, they strengthen both their ability to create impact and their ability to contribute to broader conversations and initiatives.
+O desenvolvimento de liderança na Global Shapers Community não acontece de forma isolada. À medida que os membros crescem por meio de experiências, projetos e oportunidades de liderança, eles fortalecem tanto a sua capacidade de gerar impacto quanto a sua capacidade de contribuir para conversas e iniciativas mais amplas.
 
-At the same time, many opportunities within the World Economic Forum ecosystem are shaped not only by your engagement as a Global Shaper, but also by the expertise you bring as an individual. Your professional experience, subject-matter knowledge, entrepreneurial journey, academic background and personal achievements all contribute to the value you can bring to Forum initiatives and communities.
+Ao mesmo tempo, muitas oportunidades no ecossistema do Fórum Econômico Mundial dependem não só do seu engajamento como Global Shaper, mas também da experiência que você traz como indivíduo. A sua experiência profissional, o seu conhecimento técnico, a sua trajetória empreendedora, a sua formação acadêmica e as suas conquistas pessoais contribuem para o valor que você pode agregar às iniciativas e comunidades do Fórum.
 
-This means that there are often two complementary pathways for engagement:
+Isso significa que muitas vezes existem dois caminhos complementares de engajamento:
 
-- **As a Global Shaper:** Through the projects you lead, the partnerships you build, the leadership roles you take on and the impact your Hub creates.
-- **As a Subject-Matter Expert:** Through your professional expertise, lived experience, research, entrepreneurship or leadership in a specific field.
+- **Como Global Shaper:** Por meio dos projetos que você lidera, das parcerias que constrói, das funções de liderança que assume e do impacto que o seu Hub gera.
+- **Como especialista no tema:** Por meio da sua experiência profissional, vivência, pesquisa, empreendedorismo ou liderança em uma área específica.
 
-The most meaningful opportunities often emerge when these two dimensions come together.
+As oportunidades mais significativas costumam surgir quando essas duas dimensões se encontram.
 
-> Great projects create expertise.  
-> Expertise creates relevance.  
-> Relevance creates opportunities.
+> Grandes projetos geram conhecimento especializado.  
+> O conhecimento especializado gera relevância.  
+> A relevância gera oportunidades.
 
-As your impact, expertise and visibility grow, opportunities may emerge to contribute to Forum initiatives, collaborate with Centres, participate in Flagship Collaborations, share thought leadership, join expert consultations or apply to attend Forum meetings and other global engagements.
+À medida que o seu impacto, a sua experiência e a sua visibilidade crescem, podem surgir oportunidades de contribuir com iniciativas do Fórum, colaborar com os Centres, participar de Flagship Collaborations, compartilhar liderança de pensamento, participar de consultas a especialistas ou se candidatar para participar de reuniões do Fórum e de outros compromissos globais.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/01ac6f9c-fd72-4815-97e6-9c7759d01e86.jpg){ loading=lazy width=1199 height=1312 }](assets/images/01ac6f9c-fd72-4815-97e6-9c7759d01e86.jpg)
 </figure>
 
-Building expertise and creating impact are important first steps. **But opportunities can *only* emerge if others can see and understand the value you bring**.
+Construir conhecimento e gerar impacto são os primeiros passos importantes. **Mas as oportunidades *só* surgem se os outros conseguirem ver e entender o valor que você traz**.
 
-The Global Shapers HQ shares opportunities regularly through the monthly Newsletter and Community Live Shows, while Forum teams may also identify and engage members directly based on specific needs and priorities. Whether opportunities are shared through open calls or members are identified directly for a specific initiative, visibility matters.
+A Sede dos Global Shapers divulga oportunidades regularmente na Newsletter mensal e nos Community Live Shows, e as equipes do Fórum também podem identificar e contatar membros diretamente, de acordo com necessidades e prioridades específicas. Seja por chamadas abertas ou por convite direto para uma iniciativa específica, a visibilidade importa.
 
-**To maximize your chances of being considered for relevant opportunities, [make sure your Forum Spaces profile is complete and up to date](forum-spaces.md#complete-your-forum-spaces-profile).** Your biography, expertise, professional experience, areas of interest and community contributions help others understand who you are and what you can contribute.
+**Para aumentar as suas chances de ser considerado para oportunidades relevantes, [mantenha o seu perfil no Forum Spaces completo e atualizado](forum-spaces.md#complete-your-forum-spaces-profile).** A sua biografia, áreas de especialidade, experiência profissional, interesses e contribuições para a comunidade ajudam os outros a entender quem você é e com o que pode contribuir.
 
-> Stay informed. Stay visible. Stay engaged.
+> Mantenha-se informado. Mantenha-se visível. Mantenha-se engajado.
 
-*These are some of the most effective ways to position yourself for opportunities across the Global Shapers Community and the wider Forum ecosystem:*
+*Estas são algumas das formas mais eficazes de se posicionar para oportunidades na Global Shapers Community e no ecossistema mais amplo do Fórum:*
 
-## Develop Youth Leaders { #develop-youth-leaders }
+## Desenvolver Jovens Líderes { #develop-youth-leaders }
 
-Leadership development in the Global Shapers Community is not confined to training programmes or events. It happens through experience, responsibility, collaboration and service to others. Every Global Shaper begins their journey in a local Hub, where they develop relationships, contribute to projects and build the skills needed to create positive change. As engagement grows, opportunities emerge to connect with other Shapers, learn from peers, take on leadership responsibilities and contribute at the regional and global level. The opportunities in this section are designed to help members progressively expand their sphere of engagement, responsibility and influence.
+O desenvolvimento de liderança na Global Shapers Community não se limita a programas de capacitação ou eventos. Ele acontece por meio da experiência, da responsabilidade, da colaboração e do serviço aos outros. Todo Global Shaper começa a sua jornada em um Hub local, onde constrói relações, contribui com projetos e desenvolve as habilidades necessárias para gerar mudanças positivas. À medida que o engajamento cresce, surgem oportunidades de se conectar com outros Shapers, aprender com os pares, assumir responsabilidades de liderança e contribuir nos níveis regional e global. As oportunidades desta seção foram pensadas para ajudar os membros a ampliar progressivamente a sua esfera de engajamento, responsabilidade e influência.
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/086d243b-dd0a-435f-b180-bc851abcab68.jpg){ loading=lazy width=1536 height=1024 }](assets/images/086d243b-dd0a-435f-b180-bc851abcab68.jpg)
-  <figcaption>Leadership is not something that is given. It is something that is practiced.</figcaption>
+  <figcaption>Liderança não é algo que se recebe. É algo que se pratica.</figcaption>
 </figure>
 
-### Hub Engagement { #hub-engagement }
+### Engajamento no Hub { #hub-engagement }
 
-**Being selected as a Global Shaper** is more than joining a network; it is an **opportunity to become part of a global community of young leaders** committed to improving the state of the world. That opportunity comes to life through active engagement in your Hub.
+**Ser selecionado como Global Shaper** é mais do que entrar para uma rede; é uma **oportunidade de fazer parte de uma comunidade global de jovens líderes** comprometidos em melhorar o estado do mundo. Essa oportunidade ganha vida por meio do engajamento ativo no seu Hub.
 
-Every leadership journey in the Global Shapers Community begins at the Hub level. **Your Hub is your leadership laboratory:** a space to build relationships, develop new skills, exchange ideas and contribute to meaningful change alongside a diverse group of peers.
+Toda jornada de liderança na Global Shapers Community começa no Hub. **O seu Hub é o seu laboratório de liderança:** um espaço para construir relações, desenvolver novas habilidades, trocar ideias e contribuir para mudanças significativas ao lado de um grupo diverso de pares.
 
-**Hub activities are the first and most accessible opportunity available to all members.** Hubs organize a wide range of activities based on local priorities and member interests, including capacity-building workshops, retreats, learning journeys, debates, discussions and community events. At the same time, Hub engagement goes beyond attending activities. It means contributing your time, ideas, expertise and energy to strengthen your Hub and its impact. It is through this engagement that members learn how the Community operates, discover their strengths and begin developing the leadership skills needed to create meaningful impact.
+**As atividades do Hub são a primeira e a mais acessível oportunidade disponível para todos os membros.** Os Hubs organizam uma ampla variedade de atividades com base nas prioridades locais e nos interesses dos membros, incluindo workshops de capacitação, retiros, jornadas de aprendizado, debates, rodas de conversa e eventos comunitários. Ao mesmo tempo, o engajamento no Hub vai além de participar das atividades. Significa contribuir com o seu tempo, ideias, conhecimento e energia para fortalecer o Hub e o seu impacto. É por meio desse engajamento que os membros aprendem como a comunidade funciona, descobrem os seus pontos fortes e começam a desenvolver as habilidades de liderança necessárias para gerar impacto relevante.
 
-The Global Shapers Community is also a community of doers. Members are encouraged to identify local challenges and develop projects and initiatives that create positive change. These projects form a central part of the Community's mission and provide valuable opportunities to learn, lead and grow. We will explore them further in the [**Accelerate Youth Action**](#accelerate-youth-action) section.
+A Global Shapers Community também é uma comunidade de realizadores. Os membros são incentivados a identificar desafios locais e a desenvolver projetos e iniciativas que gerem mudanças positivas. Esses projetos são parte central da missão da comunidade e oferecem oportunidades valiosas de aprender, liderar e crescer. Vamos explorá-los melhor na seção [**Acelerar a Ação Jovem**](#accelerate-youth-action).
 
-**The more actively members engage in their Hub, the more opportunities emerge to contribute, lead and grow across the Community and the wider Forum ecosystem.**
+**Quanto mais ativamente os membros se engajam no seu Hub, mais oportunidades surgem para contribuir, liderar e crescer na comunidade e no ecossistema mais amplo do Fórum.**
 
-> Speak to your Curator about upcoming Hub activities, or better yet, propose one yourself!
+> Converse com o seu Curator sobre as próximas atividades do Hub ou, melhor ainda, proponha uma você mesmo!
 
-### Retreats and Community Events { #retreats-and-community-events }
+### Retiros e Eventos da Comunidade { #retreats-and-community-events }
 
-As members deepen their engagement within their Hub, opportunities emerge to **connect with Global Shapers beyond their local community.**  
-[National Retreats, Sub-Regional Retreats and regional events](shapes-and-retreats.md) provide opportunities to learn from peers, exchange ideas and build relationships across the network. Through these experiences, members gain exposure to different leadership styles, project approaches and community challenges, while exchanging expertise, sharing best practices and collaborating on issues that matter locally and regionally.
+À medida que os membros aprofundam o seu engajamento no Hub, surgem oportunidades de **se conectar com Global Shapers além da comunidade local.**  
+[Retiros nacionais, retiros sub-regionais e eventos regionais](shapes-and-retreats.md) oferecem oportunidades de aprender com os pares, trocar ideias e construir relações em toda a rede. Por meio dessas experiências, os membros conhecem diferentes estilos de liderança, abordagens de projeto e desafios comunitários, enquanto trocam conhecimento, compartilham boas práticas e colaboram em temas relevantes nos níveis local e regional.
 
-Just as importantly, they strengthen members' sense of belonging to a global movement of changemakers and help build the relationships that often lead to future collaborations and leadership opportunities.
+Igualmente importante, esses encontros fortalecem o senso de pertencimento dos membros a um movimento global de agentes de mudança e ajudam a construir as relações que muitas vezes levam a futuras colaborações e oportunidades de liderança.
 
-For many members, retreats represent their first opportunity to engage with the Global Shapers Community beyond their local Hub. They are often where lasting friendships, cross-Hub collaborations and future leadership opportunities begin.
+Para muitos membros, os retiros são a primeira oportunidade de se envolver com a Global Shapers Community além do seu Hub local. É neles que muitas vezes começam amizades duradouras, colaborações entre Hubs e futuras oportunidades de liderança.
 
-### Leadership Roles { #leadership-roles }
+### Funções de Liderança { #leadership-roles }
 
-As members grow their engagement, experience and commitment within the Community, opportunities emerge to take on greater responsibility and help shape the experience of others. Leadership roles provide practical opportunities to strengthen skills in team management, stakeholder engagement, project delivery, strategic planning and community building.
+À medida que os membros aumentam o seu engajamento, a sua experiência e o seu comprometimento com a comunidade, surgem oportunidades de assumir mais responsabilidades e ajudar a moldar a experiência dos outros. As funções de liderança oferecem oportunidades práticas de fortalecer habilidades em gestão de equipes, relacionamento com atores externos, entrega de projetos, planejamento estratégico e construção de comunidade.
 
-**Members can take on leadership roles within their Hub,** including serving on the **[Curatorship Team](curatorship-and-elections.md#hub-curatorship-responsibilities)**, as Curator, Vice-Curator or Impact Officer. In addition, **many Hubs create their own leadership roles**, workstreams and titles based on local priorities, needs and ambitions. These may include roles focused on projects, partnerships, communications, events, membership engagement, learning, fundraising or other areas of Hub activity.
+**Os membros podem assumir funções de liderança no seu Hub**, inclusive na **[equipe de Curatorship](curatorship-and-elections.md#hub-curatorship-responsibilities)**, como Curator, Vice-Curator ou Impact Officer. Além disso, **muitos Hubs criam as suas próprias funções de liderança**, frentes de trabalho e cargos de acordo com as prioridades, necessidades e ambições locais. Elas podem incluir funções voltadas a projetos, parcerias, comunicação, eventos, engajamento de membros, aprendizado, captação de recursos ou outras áreas de atuação do Hub.
 
-As members grow their experience, expertise and leadership within the Community, opportunities may emerge to serve as **[Community Champions](community-champions.md)**. These roles enable experienced members to support Hubs across a country, sub-region or region, share best practices, mentor leaders and help strengthen the broader Community. Experienced leaders may also be invited to contribute to the governance and strategic direction of the Community through service on the Global Shapers Foundation Board.
+À medida que os membros acumulam experiência, conhecimento e liderança na comunidade, podem surgir oportunidades de atuar como **[Community Champions](community-champions.md)**. Essas funções permitem que membros experientes apoiem Hubs de um país, sub-região ou região, compartilhem boas práticas, sejam mentores de lideranças e ajudem a fortalecer a comunidade como um todo. Lideranças experientes também podem ser convidadas a contribuir com a governança e a direção estratégica da comunidade, integrando o Global Shapers Foundation Board.
 
-Serving in these roles is often one of the most meaningful leadership experiences within the Global Shapers Community, providing hands-on opportunities to learn, lead and create impact.
+Exercer essas funções costuma ser uma das experiências de liderança mais significativas da Global Shapers Community, oferecendo oportunidades práticas de aprender, liderar e gerar impacto.
 
 ### Global Shapers Annual Summit { #global-shapers-annual-summit }
 
-The Global Shapers Annual Summit is the Community's flagship leadership event and the World Economic Forum's foremost gathering of young innovators, activists and changemakers.
+O Global Shapers Annual Summit é o principal evento de liderança da comunidade e o maior encontro de jovens inovadores, ativistas e agentes de mudança do Fórum Econômico Mundial.
 
-Each year, [newly elected Curators](curatorship-and-elections.md#curator-responsibilities) are invited to participate in a three-day programme focused on strengthening leadership capacity, accelerating collective action and building relationships across the global network. Community Champions are also invited to participate in recognition of their leadership and contribution to the Community.
+Todo ano, os [Curators recém-eleitos](curatorship-and-elections.md#curator-responsibilities) são convidados a participar de uma programação de três dias voltada a fortalecer a capacidade de liderança, acelerar a ação coletiva e construir relações em toda a rede global. Os Community Champions também são convidados a participar, em reconhecimento à sua liderança e contribuição para a comunidade.
 
-The Summit serves as a key onboarding and leadership development experience for Hub Curators, giving them a stronger understanding of the Community, its opportunities and the role they play in shaping its future.
+O Summit é uma experiência fundamental de integração e desenvolvimento de liderança para os Curators dos Hubs, que saem com uma compreensão mais sólida da comunidade, das suas oportunidades e do papel que têm na construção do seu futuro.
 
-Through a dedicated programme, Curators gain the knowledge, tools, resources and connections needed to lead successful terms and strengthen the impact of their Hubs. Along the way, they exchange ideas, learn from peers and build relationships that often become a valuable support system throughout the year.
+Por meio de uma programação dedicada, os Curators adquirem o conhecimento, as ferramentas, os recursos e as conexões necessários para conduzir mandatos bem-sucedidos e fortalecer o impacto dos seus Hubs. No caminho, trocam ideias, aprendem com os pares e constroem relações que muitas vezes se tornam uma rede de apoio valiosa ao longo do ano.
 
-> Together, these opportunities help members progressively expand their sphere of engagement, responsibility and influence across the Community.
+> Juntas, essas oportunidades ajudam os membros a ampliar progressivamente a sua esfera de engajamento, responsabilidade e influência na comunidade.
 
-## Accelerate Youth Action { #accelerate-youth-action }
+## Acelerar a Ação Jovem { #accelerate-youth-action }
 
-### Hub Projects and Impact { #hub-projects-and-impact }
+### Projetos e Impacto do Hub { #hub-projects-and-impact }
 
-The Global Shapers Community is a community of doers. **Hub Projects are one of the most meaningful opportunities available to Global Shapers, allowing members to transform ideas into action and create positive change in their communities.**
+A Global Shapers Community é uma comunidade de realizadores. **Os projetos do Hub são uma das oportunidades mais significativas disponíveis aos Global Shapers, permitindo que os membros transformem ideias em ação e gerem mudanças positivas nas suas comunidades.**
 
-Through Hub Projects, members identify local challenges, design solutions and work together to create measurable impact. Success is ultimately measured by improving the life of at least one person outside of the Hub.
+Por meio dos projetos do Hub, os membros identificam desafios locais, criam soluções e trabalham juntos para gerar impacto mensurável. O sucesso é medido, em última instância, pela melhoria na vida de pelo menos uma pessoa de fora do Hub.
 
-Beyond their impact, Hub Projects are powerful leadership and learning experiences. They provide opportunities to develop practical skills in project management, stakeholder engagement, fundraising, partnerships, communications, teamwork and implementation. They also help members build expertise, credibility and experience while contributing to issues that matter locally and globally.
+Além do impacto, os projetos do Hub são experiências poderosas de liderança e aprendizado. Eles oferecem oportunidades de desenvolver habilidades práticas em gestão de projetos, relacionamento com atores externos, captação de recursos, parcerias, comunicação, trabalho em equipe e implementação. Também ajudam os membros a construir conhecimento, credibilidade e experiência enquanto contribuem para temas relevantes nos níveis local e global.
 
-For guidance on designing, implementing and measuring successful projects, please refer to the **[Hub Projects and Reporting Guide](hub-projects-and-reporting.md)**.
+Para orientações sobre como planejar, implementar e medir projetos de sucesso, consulte o **[guia de Projetos e Relatórios do Hub](hub-projects-and-reporting.md)**.
 
-**As projects grow in quality, impact and innovation, they can become increasingly relevant to broader conversations and initiatives across the Forum ecosystem.**
+**À medida que os projetos crescem em qualidade, impacto e inovação, podem se tornar cada vez mais relevantes para conversas e iniciativas mais amplas no ecossistema do Fórum.**
 
 <figure class="gsc-image" markdown="span">
   [![](assets/images/d2aa66fe-a608-4ded-b09d-5258f613ac00.jpg){ loading=lazy width=1536 height=1024 }](assets/images/d2aa66fe-a608-4ded-b09d-5258f613ac00.jpg)
-  <figcaption>The relationship between local impact and global engagement is illustrated above.</figcaption>
+  <figcaption>A relação entre o impacto local e o engajamento global está ilustrada acima.</figcaption>
 </figure>
 
 ### Flagship Collaborations { #flagship-collaborations }
 
-One of the ways local expertise and impact can connect to the Forum ecosystem is through Flagship Collaborations.
+Uma das formas de conectar o conhecimento e o impacto locais ao ecossistema do Fórum é por meio das Flagship Collaborations.
 
-The [World Economic Forum](https://www.weforum.org/) organizes its work through [Centres](https://www.weforum.org/centres/) and initiatives focused on some of the world's most pressing challenges, including climate, health, education, technology, the economy and society.
+O [Fórum Econômico Mundial](https://www.weforum.org/) organiza o seu trabalho por meio de [Centres](https://www.weforum.org/centres/) e iniciativas voltados a alguns dos desafios mais urgentes do mundo, incluindo clima, saúde, educação, tecnologia, economia e sociedade.
 
-**Flagship Collaborations integrate the Global Shapers Community into this work through structured, outcome-driven engagement aligned with Forum priorities.** They create opportunities for Global Shapers and Alumni to contribute expertise, perspectives and solutions while helping ensure that youth voices are represented in conversations that shape global agendas.
+**As Flagship Collaborations integram a Global Shapers Community a esse trabalho por meio de um engajamento estruturado, orientado a resultados e alinhado às prioridades do Fórum.** Elas criam oportunidades para que Global Shapers e Alumni contribuam com conhecimento, perspectivas e soluções, ajudando a garantir que as vozes jovens estejam representadas nas conversas que definem as agendas globais.
 
-Members can participate as **Contributors**, sharing expertise and supporting specific workstreams, or as **Core Collaborators**, taking on leadership and coordination responsibilities within a collaboration. These opportunities provide direct pathways to engage with Forum Centres, deepen expertise, expand professional networks and contribute to initiatives shaping global agendas.
+Os membros podem participar como **Contributors**, compartilhando conhecimento e apoiando frentes de trabalho específicas, ou como **Core Collaborators**, assumindo responsabilidades de liderança e coordenação em uma colaboração. Essas oportunidades abrem caminhos diretos para se envolver com os Centres do Fórum, aprofundar conhecimentos, ampliar a rede profissional e contribuir com iniciativas que moldam as agendas globais.
 
-Opportunities are shared through the monthly Newsletter and Community Live Shows, while members with relevant expertise may also be identified and invited directly. To learn more about current Flagship Collaborations, Contributor opportunities and the Core Collaborator role, please refer to the [**Flagship Collaborations Guide**](flagship-collaborations.md).
+As oportunidades são divulgadas na Newsletter mensal e nos Community Live Shows, e membros com conhecimento relevante também podem ser identificados e convidados diretamente. Para saber mais sobre as Flagship Collaborations em andamento, as oportunidades para Contributors e a função de Core Collaborator, consulte o [**guia de Colaborações Estratégicas**](flagship-collaborations.md).
 
-> Projects create impact and impact creates insights. This takes us to the third strategic objective of the Community. Amplifying youth voices is about ensuring those insights contribute to broader conversations and priorities.
+> Projetos geram impacto, e o impacto gera aprendizados. Isso nos leva ao terceiro objetivo estratégico da comunidade. Amplificar as vozes jovens significa garantir que esses aprendizados contribuam para conversas e prioridades mais amplas.
 
-## Amplify Youth Voices { #amplify-youth-voices }
+## Amplificar as Vozes Jovens { #amplify-youth-voices }
 
-The World Economic Forum brings together leaders, experts and practitioners to address some of the world's most pressing challenges through its Centres and initiatives.
+O Fórum Econômico Mundial reúne líderes, especialistas e profissionais para enfrentar alguns dos desafios mais urgentes do mundo por meio dos seus Centres e iniciativas.
 
-**Global Shapers and Alumni with relevant expertise have opportunities to contribute to this work by sharing perspectives, participating in initiatives, engaging in thought leadership and collaborating with Forum teams and communities.**
+**Global Shapers e Alumni com conhecimento relevante têm oportunidades de contribuir com esse trabalho compartilhando perspectivas, participando de iniciativas, produzindo liderança de pensamento e colaborando com equipes e comunidades do Fórum.**
 
-Many of these opportunities are communicated through the monthly Newsletter and Community Live Shows, while others may arise through direct outreach based on expertise and alignment with specific Forum priorities. To maximize your visibility within the ecosystem, [make sure your Forum Spaces profile and biography are up to date](forum-spaces.md#complete-your-forum-spaces-profile), including your expertise, experience and areas of interest.
+Muitas dessas oportunidades são divulgadas na Newsletter mensal e nos Community Live Shows, enquanto outras podem surgir por contato direto, com base na experiência e no alinhamento com prioridades específicas do Fórum. Para aumentar a sua visibilidade no ecossistema, [mantenha o seu perfil e a sua biografia no Forum Spaces atualizados](forum-spaces.md#complete-your-forum-spaces-profile), incluindo as suas áreas de especialidade, experiência e interesses.
 
-*The following opportunities provide different pathways to share your expertise, engage with global conversations and contribute to the Forum's mission of improving the state of the world.*
+*As oportunidades a seguir oferecem diferentes caminhos para compartilhar o seu conhecimento, participar de conversas globais e contribuir para a missão do Fórum de melhorar o estado do mundo.*
 
-### Access to Forum Resources { #access-to-forum-resources }
+### Acesso aos Recursos do Fórum { #access-to-forum-resources }
 
-As a Global Shaper, you have access to a wide range of resources, knowledge platforms and engagement opportunities across the World Economic Forum ecosystem. When you log in to your **[Forum Spaces](https://www.globalshapers.org/overview)** account through the Global Shapers Community website, you gain access not only to Community content and opportunities, but also to a broader range of Forum resources and platforms. This includes access to Forum events, publications, communities, thought leadership, Strategic Intelligence and other opportunities to learn, contribute and engage.
+Como Global Shaper, você tem acesso a uma ampla variedade de recursos, plataformas de conhecimento e oportunidades de engajamento em todo o ecossistema do Fórum Econômico Mundial. Ao entrar na sua conta do **[Forum Spaces](https://www.globalshapers.org/overview)** pelo site da Global Shapers Community, você acessa não só os conteúdos e as oportunidades da comunidade, mas também um conjunto mais amplo de recursos e plataformas do Fórum. Isso inclui acesso a eventos, publicações, comunidades, liderança de pensamento, Strategic Intelligence e outras oportunidades de aprender, contribuir e se engajar.
 
-Access to these resources is an opportunity in itself. They allow Global Shapers to stay informed about emerging global challenges, deepen their expertise and connect their local work to broader conversations taking place across the Forum ecosystem.
+O acesso a esses recursos já é uma oportunidade em si. Ele permite que os Global Shapers se mantenham informados sobre os desafios globais emergentes, aprofundem o seu conhecimento e conectem o seu trabalho local às conversas mais amplas que acontecem no ecossistema do Fórum.
 
-Your Forum Spaces profile also serves as your professional identity within the ecosystem. Keeping your expertise, experience and interests up to date helps increase your visibility for relevant opportunities and initiatives. To learn more about Forum Spaces and the resources available through it, please refer to the **[Forum Spaces Guide.](forum-spaces.md)**
+O seu perfil no Forum Spaces também funciona como a sua identidade profissional no ecossistema. Manter as suas áreas de especialidade, experiência e interesses atualizados ajuda a aumentar a sua visibilidade para oportunidades e iniciativas relevantes. Para saber mais sobre o Forum Spaces e os recursos disponíveis nele, consulte o **[guia do Forum Spaces.](forum-spaces.md)**
 
 ### Forum Stories { #forum-stories }
 
-Access [Forum Stories](https://www.weforum.org/stories/) to explore the Forum’s latest content, including articles, recorded meeting sessions, podcasts, videos and publications from leaders in business, government and civil society. You can even subscribe to the [Forum Stories Newsletter](https://mcrp6tl67vypnqsv1739snkkwg4q.pub.sfmc-content.com/u1toxyddesm) if interested.
+Acesse o [Forum Stories](https://www.weforum.org/stories/) para conhecer os conteúdos mais recentes do Fórum, incluindo artigos, gravações de sessões, podcasts, vídeos e publicações de líderes empresariais, governamentais e da sociedade civil. Se tiver interesse, você pode até assinar a [Forum Stories Newsletter](https://mcrp6tl67vypnqsv1739snkkwg4q.pub.sfmc-content.com/u1toxyddesm).
 
-Global Shapers and Alumni also have the opportunity to contribute to Forum Stories, which reaches millions of readers each month. Contributions should reflect relevant expertise, professional experience or unique insights that add value to ongoing global conversations.
+Global Shapers e Alumni também têm a oportunidade de contribuir com o Forum Stories, que alcança milhões de leitores todos os meses. As contribuições devem refletir conhecimento relevante, experiência profissional ou visões únicas que agreguem valor às conversas globais em andamento.
 
-**If you wish to submit a pitch, please inform your Community Manager in advance. Please note that pitching is limited to a maximum of two submissions per year.**
+**Se quiser enviar uma proposta de artigo, informe o seu Community Manager com antecedência. Atenção: o limite é de no máximo duas propostas por ano.**
 
-[Pitch your Article](https://www.weforum.org/pages/write-for-the-world-economic-forum/){ .md-button }
+[Envie a sua proposta de artigo](https://www.weforum.org/pages/write-for-the-world-economic-forum/){ .md-button }
 { .gsc-center }
 
-### World Economic Forum Meetings { #world-economic-forum-meetings }
+### Reuniões do Fórum Econômico Mundial { #world-economic-forum-meetings }
 
-Connections to the World Economic Forum and its network of experts and leaders, expand our members influence and desire to take action. The World Economic Forum convenes two flagship Annual Meetings, alongside several meetings and events throughout the year. Reflecting its strong commitment to youth representation and intergenerational dialogue, youth delegations are invited to participate in both Annual Meetings.
+As conexões com o Fórum Econômico Mundial e com a sua rede de especialistas e líderes ampliam a influência dos nossos membros e a sua vontade de agir. O Fórum Econômico Mundial realiza duas Reuniões Anuais principais, além de diversas reuniões e eventos ao longo do ano. Refletindo o seu forte compromisso com a representação jovem e o diálogo intergeracional, delegações jovens são convidadas a participar das duas Reuniões Anuais.
 
-- **Annual Meeting in Switzerland:** Convenes leaders from government, business, and civil society to address the state of the world and discuss priorities for the year ahead.
-- **Annual Meeting of New Champions in China:** Global gathering on science, technology, innovation and entrepreneurship, convening next generation leaders and executives.
+- **Reunião Anual na Suíça:** Reúne líderes do governo, das empresas e da sociedade civil para tratar do estado do mundo e discutir as prioridades do ano.
+- **Reunião Anual dos Novos Campeões na China:** Encontro global sobre ciência, tecnologia, inovação e empreendedorismo, reunindo líderes e executivos da nova geração.
 
-Access to events and opportunities is earned, not guaranteed. All major events are subject to open application and selection processes. Global Shapers listed on Forum Spaces may apply, provided they remain eligible at the time of the meeting. All event opportunities are communicated through the monthly [Newsletter](newsletter-and-live-show-repository.md).
+O acesso a eventos e oportunidades é conquistado, não garantido. Todos os grandes eventos passam por processos abertos de inscrição e seleção. Os Global Shapers cadastrados no Forum Spaces podem se inscrever, desde que continuem elegíveis na data da reunião. Todas as oportunidades de eventos são divulgadas na [Newsletter](newsletter-and-live-show-repository.md) mensal.
 
-For more information on how to apply and selection criteria, review our [Forum Meetings FAQs](https://spark.adobe.com/page/PpsiALQ5Lz3Yv/).
+Para mais informações sobre como se inscrever e os critérios de seleção, consulte as nossas [Perguntas Frequentes sobre as Reuniões do Fórum](https://spark.adobe.com/page/PpsiALQ5Lz3Yv/).
 
 ### Strategic Intelligence { #strategic-intelligence }
 
-Global Shapers and Alumni have complimentary access to the World Economic Forum’s digital ecosystem designed to support learning, leadership and impact *(as long as they have an active membership or activated Alumni status)*. Our members automatically receive a **free** [Pro Digital Membership](https://www.weforum.org/join-us/pricing/), which grants them access to our **[Strategic Intelligence](https://intelligence.weforum.org/)** platform with unlimited use of advanced analytics and collaboration tools.
+Global Shapers e Alumni têm acesso gratuito ao ecossistema digital do Fórum Econômico Mundial, pensado para apoiar o aprendizado, a liderança e o impacto *(desde que tenham filiação ativa ou status de Alumni ativado)*. Os nossos membros recebem automaticamente uma [Pro Digital Membership](https://www.weforum.org/join-us/pricing/) **gratuita**, que dá acesso à plataforma **[Strategic Intelligence](https://intelligence.weforum.org/)** com uso ilimitado de ferramentas avançadas de análise e colaboração.
 
-[**Intelligence**](https://intelligence.weforum.org/): Global Shapers can access the Forum’s Strategic Intelligence platform, a dynamic knowledge and foresight tool that helps users explore emerging trends and transformations across a range of global issues, industries, and regions. The platform brings together expert insights, reliable content and interconnected trends on complex topics through a dynamic visual framework called Transformation Maps. With their access, Global Shapers can also generate PDF briefings on over 300 topics, build a personal map with our map assistant, and monitor insights from the Forum’s trusted content partners.
+[**Intelligence**](https://intelligence.weforum.org/): Os Global Shapers podem acessar a plataforma Strategic Intelligence do Fórum, uma ferramenta dinâmica de conhecimento e prospecção que ajuda a explorar tendências e transformações emergentes em diversos temas, setores e regiões globais. A plataforma reúne análises de especialistas, conteúdo confiável e tendências interligadas sobre temas complexos em uma estrutura visual dinâmica chamada Transformation Maps. Com esse acesso, os Global Shapers também podem gerar briefings em PDF sobre mais de 300 temas, criar um mapa personalizado com o assistente de mapas e acompanhar análises dos parceiros de conteúdo do Fórum.
 
-Global Shapers and Alumni also have the opportunity to contribute their perspectives and expertise to selected Maps.
+Global Shapers e Alumni também têm a oportunidade de contribuir com as suas perspectivas e conhecimentos em Maps selecionados.
 
-[**Virtual Programme**](https://initiatives.weforum.org/strategic-intelligence-community/home): Global Shapers can also engage with the Forum’s virtual programme that includes exclusive year-round access to curated virtual events, expert briefings and panel discussions on a diversity of topics. These sessions bring together cross-industry and cross-sector thought leaders, experts and practitioners to shed light on global transformations taking place around us.
+[**Programa virtual**](https://initiatives.weforum.org/strategic-intelligence-community/home): Os Global Shapers também podem participar do programa virtual do Fórum, que inclui acesso exclusivo, durante o ano todo, a eventos virtuais selecionados, briefings de especialistas e painéis sobre temas diversos. Essas sessões reúnem lideranças de pensamento, especialistas e profissionais de diversos setores para explicar as transformações globais que estão acontecendo ao nosso redor.
 
-[**Masterclasses**](https://initiatives.weforum.org/strategic-intelligence-community/masterclasses): Global Shapers can benefit from the Forum’s expert-curated Masterclasses designed to strengthen knowledge, skills and leadership capabilities. These learning opportunities offer practical insights from experts and Forum communities, helping members deepen their understanding of priority issues and apply new ideas in their local Hubs and initiatives. Each masterclass series is composed of several modules in a self-contained timeline and are available for Global Shapers and Alumni to watch on-demand, and receive a certificate via email after full completion of the masterclass series.
+[**Masterclasses**](https://initiatives.weforum.org/strategic-intelligence-community/masterclasses): Os Global Shapers podem aproveitar as Masterclasses do Fórum, com curadoria de especialistas, pensadas para fortalecer conhecimentos, habilidades e capacidades de liderança. Essas oportunidades de aprendizado trazem visões práticas de especialistas e das comunidades do Fórum, ajudando os membros a aprofundar a compreensão de temas prioritários e a aplicar novas ideias nos seus Hubs e iniciativas. Cada série de masterclasses é composta por vários módulos com cronograma próprio, disponíveis para Global Shapers e Alumni assistirem quando quiserem, com certificado enviado por e-mail após a conclusão completa da série.
 
 <div class="gsc-video"><iframe src="https://www.youtube-nocookie.com/embed/_Rmu_MX1TdQ" title="YouTube video" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
 
-[Watch on YouTube](https://www.youtube.com/watch?v=_Rmu_MX1TdQ){ .gsc-video-link }
+[Assistir no YouTube](https://www.youtube.com/watch?v=_Rmu_MX1TdQ){ .gsc-video-link }
 
-> Together, these digital benefits give Global Shapers access to Forum knowledge, foresight, learning and networks that can support their personal development, community projects and contribution to global progress.
+> Juntos, esses benefícios digitais dão aos Global Shapers acesso ao conhecimento, à prospecção, ao aprendizado e às redes do Fórum, que podem apoiar o seu desenvolvimento pessoal, os projetos comunitários e a sua contribuição para o progresso global.
 
-### Forum Communities { #forum-communities }
+### Comunidades do Fórum { #forum-communities }
 
-The World Economic Forum Communities are integral components of the **Forum's multi-stakeholder approach**, designed to foster collaboration and drive global change across various sectors and disciplines. These communities consist of diverse groups, including business leaders, political figures, academics, and other influencers who come together to address the world's most pressing issues.
+As comunidades do Fórum Econômico Mundial são parte integrante da **abordagem multissetorial do Fórum**, pensadas para promover a colaboração e impulsionar mudanças globais em diversos setores e áreas do conhecimento. Essas comunidades reúnem grupos diversos, incluindo líderes empresariais, figuras políticas, acadêmicos e outras pessoas influentes que se unem para enfrentar os problemas mais urgentes do mundo.
 
-**Exceptional Global Shapers and Alumni, recognized for their impact and leadership, may be nominated or apply to join these communities**, where they contribute their perspectives and expertise to addressing pressing global challenges.
+**Global Shapers e Alumni excepcionais, reconhecidos pelo seu impacto e liderança, podem ser indicados ou se candidatar para integrar essas comunidades**, onde contribuem com as suas perspectivas e conhecimentos para enfrentar desafios globais urgentes.
 
-If you believe you or a fellow Global Shaper should be nominated for a World Economic Forum Community, email your regional [Community Manager](index.md#meet-the-global-shapers-team) with details on the nominee's contributions and potential impact.
+Se você acredita que você ou outro Global Shaper deveria ser indicado para uma comunidade do Fórum Econômico Mundial, envie um e-mail ao [Community Manager](index.md#meet-the-global-shapers-team) da sua região com detalhes sobre as contribuições e o potencial de impacto da pessoa indicada.
 
-*For example, Global Shapers and Alumni frequently engage with the following communities:*
+*Por exemplo, Global Shapers e Alumni costumam se envolver com as seguintes comunidades:*
 
 > The Forum of Young Global Leaders
 
-**[The Forum of Young Global Leaders](https://www.younggloballeaders.org/)** (YGL) is an initiative of the World Economic Forum that brings together exceptional young leaders under the age of 40 from diverse backgrounds and sectors. Aligned with the World Economic Forum’s mission, the YGL Foundation seeks to drive public-private co-operation in the global public interest. Founded in 2004, the YGL Foundation provides leaders with the insights, tools and learning opportunities they need to amplify aspirations of improving the state of the world. The community is composed of dynamic individuals who have demonstrated significant leadership, impact, and a commitment to shaping a better future. Members are selected for their achievements and potential to drive positive change in their industries and communities. The programme brings them together for a 3-year leadership development journey to realize their potential by joining forces to achieve more.
+**[The Forum of Young Global Leaders](https://www.younggloballeaders.org/)** (YGL) é uma iniciativa do Fórum Econômico Mundial que reúne jovens líderes excepcionais com menos de 40 anos, de origens e setores diversos. Alinhada à missão do Fórum Econômico Mundial, a YGL Foundation busca promover a cooperação público-privada em prol do interesse público global. Fundada em 2004, a YGL Foundation oferece aos líderes as visões, as ferramentas e as oportunidades de aprendizado de que precisam para ampliar a sua aspiração de melhorar o estado do mundo. A comunidade é formada por pessoas dinâmicas que demonstraram liderança significativa, impacto e compromisso com a construção de um futuro melhor. Os membros são selecionados por suas conquistas e pelo seu potencial de gerar mudanças positivas nos seus setores e comunidades. O programa os reúne em uma jornada de desenvolvimento de liderança de 3 anos para que realizem o seu potencial, unindo forças para alcançar mais.
 
 > Schwab Foundation for Social Entrepreneurship
 
-The **[Schwab Foundation for Social Entrepreneurship](https://www.schwabfound.org/)**, sister organization of the World Economic Forum, is a leading global platform to advance social innovation that works to transform society for a more inclusive, equitable and sustainable world. It brings together a community of over 450 social innovators operating in 190 countries across the most diverse and challenging social and environmental issues. Since its inception, the Schwab Foundation has acknowledged social innovators as a brave new breed of leaders – values-driven, inclusive, entrepreneurial individuals who reimagine social and economic systems to be more inclusive of people and more sustainable for our planet. Their models put purpose before profit and have proven to be effective and economically viable in creating social and environmental progress where market or development approaches have failed.
+A **[Schwab Foundation for Social Entrepreneurship](https://www.schwabfound.org/)**, organização irmã do Fórum Econômico Mundial, é uma plataforma global de referência para o avanço da inovação social, que trabalha para transformar a sociedade em direção a um mundo mais inclusivo, equitativo e sustentável. Ela reúne uma comunidade de mais de 450 inovadores sociais que atuam em 190 países, nos mais diversos e desafiadores temas sociais e ambientais. Desde a sua criação, a Schwab Foundation reconhece os inovadores sociais como uma nova e corajosa geração de líderes — pessoas guiadas por valores, inclusivas e empreendedoras, que reimaginam os sistemas sociais e econômicos para que sejam mais inclusivos com as pessoas e mais sustentáveis para o planeta. Os seus modelos colocam o propósito antes do lucro e se mostraram eficazes e economicamente viáveis para gerar progresso social e ambiental onde abordagens de mercado ou de desenvolvimento fracassaram.
 
-The Schwab Foundation’s Awards seeks to honour social change leaders, across a diversity of social innovation models in society in four different award categories:
+Os prêmios da Schwab Foundation buscam homenagear líderes da transformação social, em uma diversidade de modelos de inovação social, em quatro categorias:
 
 - Social Entrepreneurs
 - Corporate Social Innovators
@@ -295,21 +293,19 @@ The Schwab Foundation’s Awards seeks to honour social change leaders, across a
 
 > Global Future Councils
 
-The World Economic Forum’s network of **[Global Future Councils](https://www.weforum.org/communities/global-future-councils/)** is the world’s foremost multistakeholder and interdisciplinary knowledge network dedicated to promoting innovative thinking to shape a more resilient, inclusive and sustainable future. Each council’s insights are taken forward by the Forum’s ongoing initiatives, communities and meetings to ensure impact.
+A rede de **[Global Future Councils](https://www.weforum.org/communities/global-future-councils/)** do Fórum Econômico Mundial é a principal rede de conhecimento multissetorial e interdisciplinar do mundo dedicada a promover o pensamento inovador para construir um futuro mais resiliente, inclusivo e sustentável. As contribuições de cada conselho são levadas adiante pelas iniciativas, comunidades e reuniões do Fórum para garantir impacto.
 
-The Network is an *invitation-only community.* Members join for a two-year term. It works as a time-bound think-tank and convenes around 600 of the most relevant and knowledgeable thought leaders from academia, government, international organizations, business, and civil society, grouped in expertise-based thematic councils.
+A rede é uma *comunidade somente para convidados.* Os membros participam por um mandato de dois anos. Ela funciona como um think tank com prazo definido e reúne cerca de 600 das lideranças de pensamento mais relevantes e qualificadas da academia, do governo, de organizações internacionais, das empresas e da sociedade civil, agrupadas em conselhos temáticos por área de especialidade.
 
 > Innovator Communities
 
-- **[Technology Pioneers](https://initiatives.weforum.org/technology-pioneers/home)****:** The Technology Pioneer Community is composed of early-stage start-ups from around the world involved in the development and deployment of new technologies and innovations. The World Economic Forum selects 100 companies annually to work with society's foremost political, business and cultural leaders to address issues facing people and the planet.
-- [**Global Innovators**](https://initiatives.weforum.org/innovator-communities/globalinnovators): The Global Innovators community was established in 2019 to engage mission-driven, growth-stage companies in the Forum's content-driven initiatives. Companies that are selected to become Global Innovators share insights and connect with public and private sector leaders to solve key issues for people and planet.
-- [**Unicorns**](https://initiatives.weforum.org/innovator-communities/unicorns): The Forum’s Unicorns community was established in 2022 to engage hypergrowth, mission-oriented companies, valued at over $1 billion, in the Forum’s work. The Unicorn community offers them a platform to gain insights, develop professionally and connect with large industry players and policy-makers.
+- **[Technology Pioneers](https://initiatives.weforum.org/technology-pioneers/home)****:** A comunidade Technology Pioneers é formada por startups em estágio inicial do mundo todo envolvidas no desenvolvimento e na aplicação de novas tecnologias e inovações. O Fórum Econômico Mundial seleciona 100 empresas por ano para trabalhar com as principais lideranças políticas, empresariais e culturais da sociedade em questões que afetam as pessoas e o planeta.
+- [**Global Innovators**](https://initiatives.weforum.org/innovator-communities/globalinnovators): A comunidade Global Innovators foi criada em 2019 para envolver empresas orientadas por missão, em fase de crescimento, nas iniciativas de conteúdo do Fórum. As empresas selecionadas como Global Innovators compartilham conhecimentos e se conectam com lideranças dos setores público e privado para resolver questões-chave para as pessoas e o planeta.
+- [**Unicorns**](https://initiatives.weforum.org/innovator-communities/unicorns): A comunidade Unicorns do Fórum foi criada em 2022 para envolver no trabalho do Fórum empresas orientadas por missão, em hipercrescimento e avaliadas em mais de US$ 1 bilhão. A comunidade oferece a elas uma plataforma para obter conhecimento, se desenvolver profissionalmente e se conectar com grandes empresas do setor e formuladores de políticas públicas.
 
 > UpLink
 
-**[UpLink](https://uplink.weforum.org/uplink/s/)** unites motivated, mission-aligned entrepreneurs, investors and partners committed to building a resilient global economy. Early-stage start-ups often lack the resources, visibility and connections needed to scale their solutions, and UpLink bridges that gap through a collaborative ecosystem that drives real-world impact. By combining capital, expertise and shared purpose, this growing network accelerates the adoption and scaling of solutions that can transform entire systems and industries, creating measurable progress across economies, sectors and communities.
+O **[UpLink](https://uplink.weforum.org/uplink/s/)** reúne empreendedores, investidores e parceiros motivados e alinhados a uma missão, comprometidos em construir uma economia global resiliente. Startups em estágio inicial muitas vezes não têm os recursos, a visibilidade e as conexões necessários para escalar as suas soluções, e o UpLink preenche essa lacuna por meio de um ecossistema colaborativo que gera impacto real. Ao combinar capital, conhecimento e propósito compartilhado, essa rede em crescimento acelera a adoção e a expansão de soluções capazes de transformar sistemas e setores inteiros, gerando progresso mensurável em economias, setores e comunidades.
 
-[Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
+[Voltar à página inicial](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/0EpDL7XB3V4we">https://new.express.adobe.com/webpage/0EpDL7XB3V4we</a></p>

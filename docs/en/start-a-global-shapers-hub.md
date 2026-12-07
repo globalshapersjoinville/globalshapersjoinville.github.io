@@ -2,6 +2,7 @@
 title: Start a Global Shapers Hub
 source_url: https://new.express.adobe.com/webpage/JNZdU7q8YRFey
 source_id: JNZdU7q8YRFey
+scraped_at: '2026-12-07'
 description: 'Last update: July 2025'
 ---
 
@@ -233,5 +234,3 @@ We believe in a world where young people are central to solution building, polic
 
 [Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/JNZdU7q8YRFey">https://new.express.adobe.com/webpage/JNZdU7q8YRFey</a></p>

@@ -2,6 +2,7 @@
 title: Curatorship and Elections
 source_url: https://new.express.adobe.com/webpage/HvJbc7idAW2my
 source_id: HvJbc7idAW2my
+scraped_at: '2026-12-07'
 description: 'Last updated: June 2026'
 ---
 
@@ -268,5 +269,3 @@ Raise your concern directly to your [**Community Champion**](community-champions
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/HvJbc7idAW2my">https://new.express.adobe.com/webpage/HvJbc7idAW2my</a></p>

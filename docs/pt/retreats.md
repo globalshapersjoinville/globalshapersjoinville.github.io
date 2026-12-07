@@ -2,8 +2,9 @@
 title: Retreats
 source_url: https://new.express.adobe.com/webpage/U06ibj89MsBTx
 source_id: U06ibj89MsBTx
+scraped_at: '2026-12-07'
 description: 'Last updated: June 2026'
-translation_of_hash: 0b81a2d84787dfc1
+translation_of_hash: cd05430ae8fb08b5
 translated: false
 ---
 
@@ -617,5 +618,3 @@ Taking all of the above helps to elevate your Hub’s data privacy, but there ar
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/U06ibj89MsBTx">https://new.express.adobe.com/webpage/U06ibj89MsBTx</a></p>

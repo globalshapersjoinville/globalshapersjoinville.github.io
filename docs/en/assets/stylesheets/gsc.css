@@ -264,3 +264,17 @@
   font-size: 0.7rem;
   color: var(--md-default-fg-color--light);
 }
+
+/* ---- Mirror notice at the top of every page (overrides/main.html) */
+.gsc-mirror-info {
+  margin: 0 0 1.2em;
+  padding: 0.5em 0.9em;
+  font-size: 0.68rem;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+  background: rgba(0, 75, 147, 0.05);
+  border-left: 3px solid var(--gsc-blue, #004b93);
+  border-radius: 2px;
+}
+.gsc-mirror-info strong { color: var(--md-default-fg-color); }
+.gsc-mirror-info a { color: var(--md-typeset-a-color); }

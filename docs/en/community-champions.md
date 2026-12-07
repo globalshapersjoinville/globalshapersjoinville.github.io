@@ -2,6 +2,7 @@
 title: Community Champions
 source_url: https://new.express.adobe.com/webpage/1X2TkeMt7wmKi
 source_id: 1X2TkeMt7wmKi
+scraped_at: '2026-12-07'
 description: 'Last updated: July 2026'
 ---
 
@@ -359,5 +360,3 @@ Alternatively, the Head of the Global Shapers Community reserves the right to ca
 
 [Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/1X2TkeMt7wmKi">https://new.express.adobe.com/webpage/1X2TkeMt7wmKi</a></p>

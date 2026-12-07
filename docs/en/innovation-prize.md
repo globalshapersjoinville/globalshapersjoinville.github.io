@@ -2,6 +2,7 @@
 title: Innovation Prize
 source_url: https://new.express.adobe.com/webpage/E7YzuCMRZ2cn1
 source_id: E7YzuCMRZ2cn1
+scraped_at: '2026-12-07'
 description: 'Last updated: June 2026'
 ---
 
@@ -115,5 +116,3 @@ As soon as the prize finalists are confirmed, we will initiate the process of si
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/E7YzuCMRZ2cn1">https://new.express.adobe.com/webpage/E7YzuCMRZ2cn1</a></p>

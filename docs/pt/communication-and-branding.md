@@ -2,8 +2,9 @@
 title: Communication and Branding
 source_url: https://new.express.adobe.com/webpage/uiSfUK2RXmIPj
 source_id: uiSfUK2RXmIPj
+scraped_at: '2026-12-07'
 description: 'Last updated: June 2026'
-translation_of_hash: f09e198ae513c913
+translation_of_hash: 2758c1d01c391e5a
 translated: false
 ---
 
@@ -232,5 +233,3 @@ At the end of each curatorship year (30 June) the outgoing Curatorship team shou
 
 [Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/uiSfUK2RXmIPj">https://new.express.adobe.com/webpage/uiSfUK2RXmIPj</a></p>

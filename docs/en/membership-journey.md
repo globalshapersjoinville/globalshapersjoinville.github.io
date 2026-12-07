@@ -2,6 +2,7 @@
 title: Membership Journey
 source_url: https://new.express.adobe.com/webpage/fXv9rlBiLNyd5
 source_id: fXv9rlBiLNyd5
+scraped_at: '2026-12-07'
 description: 'Last update: June 2026'
 ---
 
@@ -198,5 +199,3 @@ As per Community Charter, alumni agree not to use their status to affect Hub gov
 
 [Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/fXv9rlBiLNyd5">https://new.express.adobe.com/webpage/fXv9rlBiLNyd5</a></p>

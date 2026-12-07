@@ -2,6 +2,7 @@
 title: Hub Projects and Reporting
 source_url: https://new.express.adobe.com/webpage/Hv4E5tSqh1ZGo
 source_id: Hv4E5tSqh1ZGo
+scraped_at: '2026-12-07'
 description: 'Last update: June 2026'
 ---
 
@@ -228,5 +229,3 @@ Once you receive written approval for your cross-Hub initiative, you can immedia
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/Hv4E5tSqh1ZGo">https://new.express.adobe.com/webpage/Hv4E5tSqh1ZGo</a></p>

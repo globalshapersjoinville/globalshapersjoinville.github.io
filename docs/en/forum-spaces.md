@@ -2,6 +2,7 @@
 title: Forum Spaces
 source_url: https://new.express.adobe.com/webpage/FVCSrfcOv8oy0
 source_id: FVCSrfcOv8oy0
+scraped_at: '2026-12-07'
 description: 'Last update: June 2026'
 ---
 
@@ -199,5 +200,3 @@ Please note, all historic Hub projects will remain live on Forum Spaces and the 
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/FVCSrfcOv8oy0">https://new.express.adobe.com/webpage/FVCSrfcOv8oy0</a></p>

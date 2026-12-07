@@ -2,6 +2,7 @@
 title: Global Shapers Governance Bodies
 source_url: https://new.express.adobe.com/webpage/LR5lUGIpitzvX
 source_id: LR5lUGIpitzvX
+scraped_at: '2026-12-07'
 description: 'Last update: July 2024'
 ---
 
@@ -71,5 +72,3 @@ Our **Community Champions** extend the reach of our Advisory Council to all regi
 <figure class="gsc-window" markdown="span">
   [![](assets/images/f4a75d7f-c2a4-4271-a68f-6e25d315b83e.jpg){ loading=lazy width=2560 height=1706 }](assets/images/f4a75d7f-c2a4-4271-a68f-6e25d315b83e.jpg)
 </figure>
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/LR5lUGIpitzvX">https://new.express.adobe.com/webpage/LR5lUGIpitzvX</a></p>

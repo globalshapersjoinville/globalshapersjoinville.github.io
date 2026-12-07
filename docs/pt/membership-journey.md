@@ -1,205 +1,201 @@
 ---
-title: Membership Journey
+title: Jornada de Membro
 source_url: https://new.express.adobe.com/webpage/fXv9rlBiLNyd5
 source_id: fXv9rlBiLNyd5
-description: 'Last update: June 2026'
-translation_of_hash: 638e55b00c204cd6
-translated: false
+description: 'Última atualização: junho de 2026'
+translated: true
+translation_of_hash: 522cffb541f3f1cb
+scraped_at: '2026-12-07'
 ---
-
-!!! note "Tradução pendente"
-    Esta página ainda não foi traduzida. O conteúdo abaixo está em inglês.
 
 <div class="gsc-hero" markdown>
 
 ![](assets/images/154f38bb-4ce4-4eed-a66f-1aa06f0a1563.jpg){ .gsc-hero-bg }
 
-# Membership Journey
+# Jornada de Membro
 
-<p class="gsc-hero-subtitle">Last update: June 2026</p>
+<p class="gsc-hero-subtitle">Última atualização: junho de 2026</p>
 
 </div>
 
-### Global Shapers come from all walks of life and are united by a shared commitment to catalyze positive change in their communities. { #global-shapers-come-from-all-walks-of-life-and-are-united-by-a-shared-commitment-to-catalyze-positive-change-in-their-communities }
+### Os Global Shapers vêm de todas as origens e estão unidos pelo compromisso comum de catalisar mudanças positivas nas suas comunidades. { #global-shapers-come-from-all-walks-of-life-and-are-united-by-a-shared-commitment-to-catalyze-positive-change-in-their-communities }
 
-The [Global Shapers Community Charter](global-shapers-community-charter.md) sets out the principles that guide Hub membership. It defines the responsibilities, expectations and benefits of being part of this global network, including:
+A [Carta da Global Shapers Community](global-shapers-community-charter.md) define os princípios que orientam a filiação aos Hubs. Ela estabelece as responsabilidades, as expectativas e os benefícios de fazer parte desta rede global, incluindo:
 
-- [Membership Opportunities](global-shapers-community-charter.md#membership-opportunities)
-- [Membership Criteria and Diversity](global-shapers-community-charter.md#membership-criteria-and-diversity)
-- [Membership Commitments](global-shapers-community-charter.md#membership-commitments)
-- [Responsible Behavior and Code of Conduct](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct)
-- [Cancellation of Membership](global-shapers-community-charter.md#cancellation-of-membership)
+- [Oportunidades para Membros](global-shapers-community-charter.md#membership-opportunities)
+- [Critérios de Filiação e Diversidade](global-shapers-community-charter.md#membership-criteria-and-diversity)
+- [Compromissos dos Membros](global-shapers-community-charter.md#membership-commitments)
+- [Conduta Responsável e Código de Conduta](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct)
+- [Cancelamento da Filiação](global-shapers-community-charter.md#cancellation-of-membership)
 
-Global Shapers become official community members once they gain access to **[Forum Spaces](forum-spaces.md)**, the World Economic Forum’s secure engagement platform, accessible exclusively to Forum partners and community members, including Global Shapers and Alumni. **All members are required to maintain an active account, as Forum Spaces is the official system used to verify membership, manage community engagement and connect Hubs globally, at every stage of the membership journey.**
+Os Global Shapers se tornam membros oficiais da comunidade quando ganham acesso ao **[Forum Spaces](forum-spaces.md)**, a plataforma segura de engajamento do Fórum Econômico Mundial, acessível exclusivamente a parceiros e membros das comunidades do Fórum, incluindo Global Shapers e Alumni. **Todos os membros devem manter uma conta ativa, pois o Forum Spaces é o sistema oficial usado para verificar a filiação, gerir o engajamento da comunidade e conectar os Hubs globalmente, em todas as etapas da jornada de membro.**
 
-> In addition to the Community Charter, this guide outlines everything you need to know about the Global Shapers membership journey.
+> Além da Carta da Comunidade, este guia reúne tudo o que você precisa saber sobre a jornada de membro dos Global Shapers.
 
 <div class="gsc-toc" markdown>
 
-- [Recruitment Overview](#recruitment-overview)
-- [Being a Global Shaper](#being-a-global-shaper)
-- [Hub Transfers](#hub-transfers)
-- [Cancellation](#cancellation)
-- [Alumni Engagement](#alumni-engagement)
+- [Visão Geral do Recrutamento](#recruitment-overview)
+- [Ser um Global Shaper](#being-a-global-shaper)
+- [Transferências de Hub](#hub-transfers)
+- [Cancelamento](#cancellation)
+- [Engajamento de Alumni](#alumni-engagement)
 
 </div>
 
-## Recruitment Overview { #recruitment-overview }
+## Visão Geral do Recrutamento { #recruitment-overview }
 
-Hubs must lead their own **recruitment and selection** efforts **at least once a year** to reach a **minimum of 20 members.** These efforts must uphold our [Membership Criteria and Diversity](global-shapers-community-charter.md#membership-criteria-and-diversity) guidelines. Every Hub can grow to reach a maximum of 50 members.
+Os Hubs devem conduzir os seus próprios processos de **recrutamento e seleção** **pelo menos uma vez por ano** para atingir um **mínimo de 20 membros.** Esses processos devem seguir as nossas diretrizes de [Critérios de Filiação e Diversidade](global-shapers-community-charter.md#membership-criteria-and-diversity). Cada Hub pode crescer até um máximo de 50 membros.
 
-All Hubs have local application processes. Whichever model Hubs adopt, transparency and respect are key. To avoid bias in recruitment, Hubs should create selection committees led by Vice-Curators and made up of at least three people to oversee the process. Once an applicant has applied, interviews by the selection committee are next. Committee members may not interview applicants they personally recommended or put forward.
+Todos os Hubs têm processos seletivos locais. Seja qual for o modelo adotado, transparência e respeito são fundamentais. Para evitar vieses no recrutamento, os Hubs devem criar comitês de seleção liderados pelos Vice-Curators e formados por pelo menos três pessoas para supervisionar o processo. Depois da inscrição, a próxima etapa são as entrevistas com o comitê de seleção. Os membros do comitê não podem entrevistar candidatos que eles mesmos tenham recomendado ou indicado.
 
-Recruitment involves strategic planning and execution, focusing on attracting and selecting diverse, talented and promising individuals who align with Global Shapers' values and goals, fostering a diverse and impactful community.
+O recrutamento envolve planejamento e execução estratégicos, com foco em atrair e selecionar pessoas diversas, talentosas e promissoras, alinhadas aos valores e objetivos dos Global Shapers, construindo uma comunidade diversa e de impacto.
 
-### 1. Planning Phase { #1-planning-phase }
+### 1. Fase de Planejamento { #1-planning-phase }
 
-- **Recruitment Cycle Model**: Choose between fixed cycles or ongoing (rolling) recruitment. Fixed cycles ease workload management, sets a replicable pattern for Hub members and create momentum for potential applicants. Ongoing recruitment allows year-round applications and requires continuous resource management.
-- **Recruitment Needs**: Determine the number and profiles of recruits needed.
-- **Selection Process**: Define the selection process using best practices like application forms with written questions, short video submissions, CVs/cover letters, and interviews. Choose a sequence that allows thorough assessment of candidates based on the Hub needs. Consider adjusting the process complexity based on candidate availability and demand. Finally, incorporate a probation period, where possible and appropriate, to evaluate candidates before their final acceptance.
-- **Communication Plan**: When planning, create a tailored communication plan for the Hub's recruitment needs including **clear timelines.** Define **goals** for the number of recruits and applications required. Identify **target audiences**, including applicants with diverse backgrounds and relevant skills/experiences. Utilize **channels** like a continuous pipeline, Shaper referrals, social media, and local partnerships with organizations, universities, and alumni associations.\* Craft **messages** emphasizing skills development, networking opportunities, community values, and social impact. Review guidelines and prepare for varying applicant outcomes, considering potential probation periods as needed.
+- **Modelo de ciclo de recrutamento**: Escolha entre ciclos fixos ou recrutamento contínuo (*rolling*). Ciclos fixos facilitam a gestão da carga de trabalho, criam um padrão replicável para os membros do Hub e geram expectativa entre os potenciais candidatos. O recrutamento contínuo permite inscrições durante o ano todo e exige gestão constante de recursos.
+- **Necessidades de recrutamento**: Defina quantas pessoas e quais perfis são necessários.
+- **Processo seletivo**: Defina o processo seletivo usando boas práticas, como formulários de inscrição com perguntas dissertativas, vídeos curtos, currículos/cartas de apresentação e entrevistas. Escolha uma sequência que permita avaliar os candidatos a fundo, de acordo com as necessidades do Hub. Considere ajustar a complexidade do processo conforme a disponibilidade e a demanda de candidatos. Por fim, inclua um período de experiência, quando possível e adequado, para avaliar os candidatos antes da aprovação final.
+- **Plano de comunicação**: No planejamento, crie um plano de comunicação adequado às necessidades de recrutamento do Hub, incluindo **prazos claros.** Defina **metas** para o número de pessoas a recrutar e de inscrições necessárias. Identifique o **público-alvo**, incluindo candidatos de origens diversas e com habilidades/experiências relevantes. Use **canais** como um banco contínuo de interessados, indicações de Shapers, redes sociais e parcerias locais com organizações, universidades e associações de ex-alunos.\* Elabore **mensagens** que destaquem o desenvolvimento de habilidades, as oportunidades de networking, os valores da comunidade e o impacto social. Revise as diretrizes e prepare-se para os diferentes resultados dos candidatos, considerando períodos de experiência quando necessário.
 
-*\*Applicants can apply via our [website](https://weforum.eu.qualtrics.com/jfe/form/SV_6F4bAg3fL2x1eXb) or be recommended by current Global Shapers, Alumni, Global Shapers HQ or partner organizations.*
+*\*Os candidatos podem se inscrever pelo nosso [site](https://weforum.eu.qualtrics.com/jfe/form/SV_6F4bAg3fL2x1eXb) ou ser recomendados por Global Shapers atuais, Alumni, pela Sede dos Global Shapers ou por organizações parceiras.*
 
-### 2. Execution Phase { #2-execution-phase }
+### 2. Fase de Execução { #2-execution-phase }
 
-- **Promotion Strategy**: Use a dedicated landing page to convey Hub values, ongoing projects, benefits, and expectations. Feel free to use the Hub's page in the [Global Shapers website](https://www.globalshapers.org/hubs) as well as the Hub's social media account(s).
-- **Application Management**: Implement tools to track and manage applications efficiently.
-- **Selection Process Execution**: Engage Hub members in evaluating candidates, conduct structured interviews, and ensure candidate understanding of Hub initiatives. Use the [Membership Criteria and Diversity](global-shapers-community-charter.md#membership-criteria-and-diversity) guidelines.
+- **Estratégia de divulgação**: Use uma página dedicada para comunicar os valores do Hub, os projetos em andamento, os benefícios e as expectativas. Fique à vontade para usar a página do Hub no [site dos Global Shapers](https://www.globalshapers.org/hubs) e as redes sociais do Hub.
+- **Gestão das inscrições**: Use ferramentas para acompanhar e gerir as inscrições de forma eficiente.
+- **Execução do processo seletivo**: Envolva os membros do Hub na avaliação dos candidatos, conduza entrevistas estruturadas e garanta que os candidatos entendam as iniciativas do Hub. Use as diretrizes de [Critérios de Filiação e Diversidade](global-shapers-community-charter.md#membership-criteria-and-diversity).
 
-### 3. Selection and Onboarding Phase { #3-selection-and-onboarding-phase }
+### 3. Fase de Seleção e Integração { #3-selection-and-onboarding-phase }
 
-- **Results Announcement**: Simultaneously inform accepted candidates of their probationary status. Unsuccessful applicants should be provided feedback in a timely manner.
-- **Onboarding**: Facilitate an induction day, establish a buddy system, and integrate new members into the global community through networking opportunities.
-- **Forum Spaces:** Once an applicant successfully completes the Hub’s selection and interview process, as well as probation period (if applicable), **[the Curator can invite them on Forum Spaces to officialize their membership.](forum-spaces.md#manage-membership)**
+- **Divulgação dos resultados**: Informe ao mesmo tempo aos candidatos aprovados que eles estão em período de experiência. Os candidatos não aprovados devem receber um retorno em tempo hábil.
+- **Integração (*onboarding*)**: Organize um dia de boas-vindas, crie um sistema de padrinhos/madrinhas (*buddy system*) e integre os novos membros à comunidade global por meio de oportunidades de networking.
+- **Forum Spaces:** Quando um candidato conclui com sucesso o processo seletivo e as entrevistas do Hub, além do período de experiência (se houver), **[o Curator pode convidá-lo para o Forum Spaces para oficializar a sua filiação.](forum-spaces.md#manage-membership)**
 
-> Please note that the membership of a Global Shaper officially starts on the day of their Forum Spaces account creation, and they must be between 17 and 27 years old on that date (before their 28th birthday).
+> Atenção: a filiação de um Global Shaper começa oficialmente no dia da criação da sua conta no Forum Spaces, e a pessoa deve ter entre 17 e 27 anos nessa data (antes de completar 28 anos).
 
-*It is the responsibility of the Curatorship to verify that applicants meet the required age and location criteria before onboarding, trial or probation. While rare, local Hubs or the Global Shapers Headquarters may reject applicants, if they do not meet the criteria in our [Charter](global-shapers-community-charter.md). Hubs are expected to select members in good faith. If it is discovered that the above criteria have not been upheld at the time of selection, individual memberships may be cancelled retroactively.*
+*É responsabilidade da Curatorship verificar se os candidatos atendem aos critérios de idade e localização antes da integração, do período de teste ou de experiência. Embora seja raro, os Hubs locais ou a Sede dos Global Shapers podem recusar candidatos que não atendam aos critérios da nossa [Carta](global-shapers-community-charter.md). Espera-se que os Hubs selecionem membros de boa-fé. Se for constatado que os critérios acima não foram respeitados no momento da seleção, filiações individuais podem ser canceladas retroativamente.*
 
-### Key Tips and Takeaways { #key-tips-and-takeaways }
+### Dicas e Lições Principais { #key-tips-and-takeaways }
 
-- **Set clear expectations** with new Shapers at each stage to **ensure alignment and commitment** and **revise them regularily.**
-- Prepare well and involve the Hub members in recruitment.
-- **Network** with other Curators to **exchange knowledge** and learn **best practices** that can enhance the recruitment strategy.
-- Ensure an **inclusive selection process** to foster a **diverse and supportive community environment.**
+- **Deixe as expectativas claras** com os novos Shapers em cada etapa para **garantir alinhamento e comprometimento** e **revise-as regularmente.**
+- Prepare-se bem e envolva os membros do Hub no recrutamento.
+- **Converse** com outros Curators para **trocar conhecimento** e aprender **boas práticas** que possam melhorar a estratégia de recrutamento.
+- Garanta um **processo seletivo inclusivo** para construir um **ambiente comunitário diverso e acolhedor.**
 
-These practices ensure a rigorous yet inclusive recruitment process, aligning new Shapers with community expectations and fostering long-term engagement and impact.
+Essas práticas garantem um processo de recrutamento rigoroso e, ao mesmo tempo, inclusivo, alinhando os novos Shapers às expectativas da comunidade e promovendo engajamento e impacto de longo prazo.
 
-## Being a Global Shaper { #being-a-global-shaper }
+## Ser um Global Shaper { #being-a-global-shaper }
 
-Our [Charter](global-shapers-community-charter.md) outlines the standards that all members and Hubs are responsible to uphold. It includes the community requirements identified by our members since our community was created in 2011. By joining the Global Shapers Community, all members agree to live up to its principles by following the [Membership Commitments](global-shapers-community-charter.md#membership-commitments) and [Responsible Behavior](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct) guidelines shared in the Charter.  
-**As part of the Global Shapers journey, members are expected to contribute to at least one Hub project and/or serve in a Hub leadership role each year, which unlocks a wide range of opportunities for growth, leadership and impact.**
+A nossa [Carta](global-shapers-community-charter.md) define os padrões que todos os membros e Hubs têm a responsabilidade de cumprir. Ela inclui os requisitos da comunidade identificados pelos nossos membros desde a criação da comunidade, em 2011. Ao entrar para a Global Shapers Community, todos os membros se comprometem a seguir os seus princípios, respeitando as diretrizes de [Compromissos dos Membros](global-shapers-community-charter.md#membership-commitments) e de [Conduta Responsável](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct) apresentadas na Carta.  
+**Como parte da jornada nos Global Shapers, espera-se que os membros contribuam com pelo menos um projeto do Hub e/ou assumam uma função de liderança no Hub a cada ano, o que abre um amplo leque de oportunidades de crescimento, liderança e impacto.**
 
-> As noted above, access to Forum Spaces formalizes official Global Shapers membership.
+> Como dito acima, o acesso ao Forum Spaces formaliza a filiação oficial aos Global Shapers.
 
-[Access Forum Spaces](https://www.globalshapers.org/overview){ .md-button }
+[Acessar o Forum Spaces](https://www.globalshapers.org/overview){ .md-button }
 { .gsc-center }
 
-**[Your Forum Spaces profile must be updated at all times](forum-spaces.md#complete-your-forum-spaces-profile)** to be considered for ad-hoc opportunities and to be eligible for relevant World Economic Forum events and initiatives.
+**[O seu perfil no Forum Spaces deve estar sempre atualizado](forum-spaces.md#complete-your-forum-spaces-profile)** para que você seja considerado em oportunidades pontuais e possa participar de eventos e iniciativas relevantes do Fórum Econômico Mundial.
 
-To learn more about the benefits of being a Global Shaper, please refer to the [Membership Opportunities Guide.](membership-opportunities.md) For additional Forum Spaces guidelines, consult the dedicated [Forum Spaces Guide.](forum-spaces.md) Stay informed through the monthly [Newsletters and Live Shows](newsletter-and-live-show-repository.md).
+Para saber mais sobre os benefícios de ser um Global Shaper, consulte o [guia de Oportunidades para Membros.](membership-opportunities.md) Para mais orientações sobre o Forum Spaces, consulte o [guia do Forum Spaces.](forum-spaces.md) Mantenha-se informado pelas [Newsletters e Live Shows](newsletter-and-live-show-repository.md) mensais.
 
-**The more you are invested, the better you can take advantage of this community by driving meaningful impact and becoming a more experienced leader!**
+**Quanto mais você se dedica, mais aproveita esta comunidade, gerando impacto relevante e se tornando uma liderança mais experiente!**
 
-## Hub Transfers { #hub-transfers }
+## Transferências de Hub { #hub-transfers }
 
-Typically, Global Shapers can transfer to a new Hub if they relocate to a new city or country. To request a Hub transfer, members email their [Community Manager](index.md#meet-the-global-shapers-team) with a short rationale and the Curators of the outgoing Hub and incoming Hub in copy. When/if both Curators give their written approval, your Community Manager will complete the transfer. *The change in position may take up to a week to appear correctly on Forum Spaces.*
+Em geral, os Global Shapers podem se transferir para um novo Hub se mudarem de cidade ou de país. Para solicitar a transferência, o membro envia um e-mail ao seu [Community Manager](index.md#meet-the-global-shapers-team) com uma breve justificativa, com os Curators do Hub de origem e do Hub de destino em cópia. Quando/se os dois Curators derem a sua aprovação por escrito, o seu Community Manager concluirá a transferência. *A mudança pode levar até uma semana para aparecer corretamente no Forum Spaces.*
 
-\* Hubs may opt-out of automatic transfers if the number of transfer requests received per year exceeds 25% of their total size. In this case, existing members must reapply to the new Hub, following the incoming Hub’s selection process. Hubs can opt out of receiving transfers if the number of transfers they receive per year exceeds 25% of their total size.
+\* Os Hubs podem optar por não aceitar transferências automáticas se o número de pedidos recebidos por ano ultrapassar 25% do seu tamanho total. Nesse caso, os membros devem se candidatar novamente ao novo Hub, seguindo o processo seletivo do Hub de destino. Os Hubs podem optar por não receber transferências se o número de transferências recebidas por ano ultrapassar 25% do seu tamanho total.
 
-Hubs may set a probation period for individuals when they join or transfer to their Hub. Hubs should outline the length of probation period and other expectations in their local guidelines.
+Os Hubs podem definir um período de experiência para as pessoas que entram ou se transferem para o Hub. Os Hubs devem detalhar a duração desse período e as demais expectativas nas suas diretrizes locais.
 
-## Cancellation { #cancellation }
+## Cancelamento { #cancellation }
 
-Similar to the process of registering new members on Forum Spaces, Curators can cancel Hub memberships based on the [Membership Cancellation](global-shapers-community-charter.md#cancellation-of-membership) guidelines of the Charter. To end a Global Shapers' membership:
+Assim como no cadastro de novos membros no Forum Spaces, os Curators podem cancelar filiações ao Hub com base nas diretrizes de [Cancelamento da Filiação](global-shapers-community-charter.md#cancellation-of-membership) da Carta. Para encerrar a filiação de um Global Shaper:
 
-- Curators should inform Hub members of the Charter's [Membership Commitments](global-shapers-community-charter.md#membership-commitments), which are the standards and practices that all Global Shapers worldwide must uphold.
-- If members cannot fulfill our [Membership Commitments](global-shapers-community-charter.md#membership-commitments), they should be given a minimum of 2 months to allow members to fulfill their commitments and amend their behaviour.
-- If amends are not made, **the Curatorship can cancel memberships and the concerned member(s) must be informed about the decision in a transparent way.**
-- Once members are informed, Curators may remove them from Forum Spaces via the Hub's Members tab by clicking on the three dots next to the concerned members and click on "**[Remove member](forum-spaces.md#manage-membership)**."
+- Os Curators devem informar os membros do Hub sobre os [Compromissos dos Membros](global-shapers-community-charter.md#membership-commitments) da Carta, que são os padrões e práticas que todos os Global Shapers do mundo devem seguir.
+- Se os membros não conseguirem cumprir os nossos [Compromissos dos Membros](global-shapers-community-charter.md#membership-commitments), eles devem ter um prazo mínimo de 2 meses para cumprir os seus compromissos e corrigir a sua conduta.
+- Se não houver correção, **a Curatorship pode cancelar as filiações, e o(s) membro(s) envolvido(s) deve(m) ser informado(s) da decisão de forma transparente.**
+- Depois que os membros forem informados, os Curators podem removê-los do Forum Spaces pela aba Members do Hub, clicando nos três pontos ao lado do membro em questão e depois em "**[Remove member](forum-spaces.md#manage-membership)**".
 
-If a member is removed for misconduct, Curators and Vice-Curators should inform their Community Manager with the reasons for removal. HQ will then add a note to the individual's profile. Otherwise, Global Shapers can apply to other Hubs and put additional members at risk.
+Se um membro for removido por má conduta, os Curators e Vice-Curators devem informar o seu Community Manager sobre os motivos da remoção. A Sede então adicionará uma observação ao perfil da pessoa. Caso contrário, ela poderia se candidatar a outros Hubs e colocar outros membros em risco.
 
-**Individual memberships in the Global Shapers Community can also be cancelled by Global Shapers Headquarters.** If someone does not uphold the principles and behaviours in our [Charter](global-shapers-community-charter.md), the Head of the Global Shapers Community can cancel individual memberships at their sole discretion. If sufficient rationale is available, an individual membership cancellation can be made immediately, without notice, and the outcome is final.
+**As filiações individuais à Global Shapers Community também podem ser canceladas pela Sede dos Global Shapers.** Se alguém não respeitar os princípios e as condutas da nossa [Carta](global-shapers-community-charter.md), o Head of the Global Shapers Community pode cancelar filiações individuais a seu critério exclusivo. Se houver justificativa suficiente, o cancelamento pode ser imediato, sem aviso prévio, e a decisão é final.
 
-### Voluntary Transition to Alumni Status { #voluntary-transition-to-alumni-status }
+### Transição Voluntária para Alumni { #voluntary-transition-to-alumni-status }
 
-Eligible Global Shapers may choose to transition from active Hub membership to Alumni status at any time by informing their Hub's Curator. This applies to members who have already met the eligibility criteria for Alumni status, including completing five years of membership in the Community or reaching the maximum age for active membership, as outlined in the Charter.
+Os Global Shapers elegíveis podem optar por deixar a filiação ativa ao Hub e passar ao status de Alumni a qualquer momento, informando o Curator do seu Hub. Isso vale para membros que já atingiram os critérios de elegibilidade para Alumni, incluindo ter completado cinco anos de filiação na comunidade ou ter atingido a idade máxima para a filiação ativa, conforme previsto na Carta.
 
-Once the Curator has confirmed that the member's Alumni status has been activated, **the Curator may remove the individual from the Hub through Forum Spaces.** This administrative removal does not constitute a membership cancellation and does not affect the individual's Alumni status or continued connection to the Global Shapers Community as an alumnus/alumna.
+Depois que o Curator confirmar que o status de Alumni do membro foi ativado, **o Curator pode remover a pessoa do Hub pelo Forum Spaces.** Essa remoção administrativa não constitui cancelamento da filiação e não afeta o status de Alumni da pessoa nem a sua ligação com a Global Shapers Community como Alumni.
 
-**Members who do not meet the eligibility requirements for Alumni status and wish to leave the Community** may request to end their membership. In such cases, they will be removed from the Hub and Community but **will not receive Alumni status.**
+**Membros que não atendem aos requisitos para o status de Alumni e desejam deixar a comunidade** podem pedir o encerramento da sua filiação. Nesses casos, eles serão removidos do Hub e da comunidade, mas **não receberão o status de Alumni.**
 
-> TIP: Using the Global Shapers Assistant
+> DICA: Use o Global Shapers Assistant
 
-To determine Alumni eligibility, ask the Global Shapers Assistant *(an AI chatbot available in the bottom right corner of [Forum Spaces](https://www.globalshapers.org/overview) once you log in):*  
-***"I joined the Global Shapers Community on DD/MM/YYYY and my date of birth is DD/MM/YYYY. Based on the Charter, when do I become eligible for Alumni status?"***
+Para saber se alguém é elegível para Alumni, pergunte ao Global Shapers Assistant *(um chatbot de IA disponível no canto inferior direito do [Forum Spaces](https://www.globalshapers.org/overview) depois que você faz login)*:  
+***"I joined the Global Shapers Community on DD/MM/YYYY and my date of birth is DD/MM/YYYY. Based on the Charter, when do I become eligible for Alumni status?"*** *(Entrei na Global Shapers Community em DD/MM/AAAA e nasci em DD/MM/AAAA. Com base na Carta, quando me torno elegível para o status de Alumni?)*
 
-The Assistant will apply the Community's Alumni eligibility rules and indicate whether the member is already eligible or the date on which they will become eligible.
+O Assistant aplicará as regras de elegibilidade para Alumni da comunidade e indicará se o membro já é elegível ou a data a partir da qual se tornará elegível.
 
-## Alumni Engagement { #alumni-engagement }
+## Engajamento de Alumni { #alumni-engagement }
 
-Hubs are built on generations of Shapers, and alumni serve as stewards of the Global Shapers Community. Having an active alumni network can be beneficial for a thriving Hub and impactful projects, while alumni are usually happy to stay involved after stepping back from the frontline.
+Os Hubs são construídos por gerações de Shapers, e os Alumni são guardiões da Global Shapers Community. Ter uma rede de Alumni ativa pode ser muito benéfico para um Hub dinâmico e para projetos de impacto, e os Alumni geralmente gostam de continuar envolvidos depois de sair da linha de frente.
 
-**Alumni transfers happen automatically the first week of each month** for all Global Shapers who age out of the community. The [Alumni Network](global-shapers-community-charter.md#alumni-network) section in the Charter highlights our Alumni guidelines.
+**As transferências para Alumni acontecem automaticamente na primeira semana de cada mês** para todos os Global Shapers que atingem o limite de idade da comunidade. A seção [Rede de Alumni](global-shapers-community-charter.md#alumni-network) da Carta apresenta as nossas diretrizes para Alumni.
 
-> Members of the Global Shapers Community transition to the Alumni network ONLY upon reaching the age of 30 or after completing five or more years of active engagement, whichever comes first. For additional details, please refer to the Charter.
+> Os membros da Global Shapers Community passam para a rede de Alumni SOMENTE ao completar 30 anos ou depois de cinco anos ou mais de participação ativa, o que acontecer primeiro. Para mais detalhes, consulte a Carta.
 
-### Alumni Engagement Basics { #alumni-engagement-basics }
+### O Básico do Engajamento de Alumni { #alumni-engagement-basics }
 
-- **Keep Track of Your Hub Alumni:** Once Shapers leave a Hub to become an alumni, their Forum Spaces account will no longer indicate the Hub they were associated with. If Shapers leave the active community before becoming an alumni, they will lose their Forum Spaces account altogether (and will not be part of the official Global Shapers Alumni Community). As turnover in Hubs can be high, informal knowledge about alumni can be lost quickly.
-- **Maintain a Membership Database:** Keep alumni data in a (separate) membership database. Indicate the year they left and the reason for leaving (transitioned to the alumni community, left for other reasons before becoming an official alumni, was excluded, etc.). This will help future curatorship teams assess the situation.
-- **Regular Updates:** If resources allow, regularly update this information through LinkedIn searches or direct outreach. This helps identify which alumni could potentially support the Hub in specific areas.
-- **Monitor Local Alumni:** Keep an eye out for alumni who have moved to your city after transitioning to the alumni community and might be interested in joining the local alumni network.
-- **Ask for Feedback:** Ask your alumni about how they would like to stay involved and contribute to the Hub - after all, they know best.
+- **Acompanhe os Alumni do seu Hub:** Quando os Shapers deixam o Hub para se tornar Alumni, a conta deles no Forum Spaces deixa de indicar o Hub ao qual estavam vinculados. Se os Shapers saem da comunidade ativa antes de se tornar Alumni, perdem completamente a conta no Forum Spaces (e não farão parte da comunidade oficial de Alumni dos Global Shapers). Como a rotatividade nos Hubs pode ser alta, o conhecimento informal sobre os Alumni pode se perder rapidamente.
+- **Mantenha uma base de dados de membros:** Guarde os dados dos Alumni em uma base de membros (separada). Indique o ano de saída e o motivo (passou para a comunidade de Alumni, saiu por outros motivos antes de se tornar Alumni oficial, foi excluído etc.). Isso ajudará as futuras equipes de Curatorship a avaliar a situação.
+- **Atualizações regulares:** Se houver recursos, atualize essas informações regularmente por meio de buscas no LinkedIn ou de contato direto. Isso ajuda a identificar quais Alumni poderiam apoiar o Hub em áreas específicas.
+- **Fique de olho nos Alumni locais:** Esteja atento a Alumni que se mudaram para a sua cidade depois de passar para a comunidade de Alumni e que talvez queiram participar da rede local de Alumni.
+- **Peça feedback:** Pergunte aos seus Alumni como eles gostariam de continuar envolvidos e contribuir com o Hub — afinal, ninguém sabe melhor do que eles.
 
-> Have an “Alumni Officer” in your Hub. It’s not an official role but having someone dedicated to updating the alumni database and engaging your alumni community can significantly boost your Hub’s impact. This person can be an active Shaper or an alum themselves.
+> Tenha um “Alumni Officer” no seu Hub. Não é uma função oficial, mas ter alguém dedicado a atualizar a base de Alumni e engajar a sua comunidade de Alumni pode aumentar muito o impacto do seu Hub. Essa pessoa pode ser um Shaper ativo ou um Alumni.
 
-### Tips for your Hub Alumni Officer { #tips-for-your-hub-alumni-officer }
+### Dicas para o Alumni Officer do seu Hub { #tips-for-your-hub-alumni-officer }
 
-Once you figured out the basics above e.g. refreshed Alumni database and found out how they can be best involved to support the Hub, look into a few strategies below to help keep your  
-Hub’s alumni network engaged:
+Depois de resolver o básico acima, por exemplo, atualizar a base de Alumni e descobrir como eles podem apoiar melhor o Hub, confira algumas estratégias abaixo para manter engajada a  
+rede de Alumni do seu Hub:
 
-- **Inform Your Alumni About Hub Activities.** Many alumni are happy to stay in touch with your Hub via a newsletter, a separate WhatsApp group, or other channels. Find out what's your Hub Alumni engagement objectives and which channel can help best reach those
-- **Topics:** A newsletter can introduce new Shapers with a picture and short bio, update ongoing projects and events, and share other Hub- or Forum-related updates and opportunities.
-- **Channel:** Keep in mind that alumni’s engagement on channels used only for Hub communication (such as Forum Spaces or slack) might decrease after their alumni transition.
-- **Open or Organize Events for Alumni.** Nothing beats in-person connections. Consider opening certain Hub events to alumni, such as your annual celebration, project demo day, or interactive events like clean-ups. You can even organize an annual alumni event (maybe including an alumni graduation) specifically designed for your Hub's alumni community.
-- **Time Availability:** Keep in mind that time availability of alumni might be different from that of active members, especially if you consider whole-day events.
-- **Plus 1s:** If possible, organizing specific events for alumni which can be open to their partners and/or kids can make the event more accessible for alumni.
-- **Leverage the Alumni Community to Increase Impact.** Alumni might no longer be able to contribute many hours to project work, but they can make valuable connections, open doors to other communities, provide ideas and strategic insights on projects and Hub governance, or mentor younger members.
-- **Clarity:** To make it as easy as possible for alumni to contribute, be very clear in your asks, e.g., write an email template they can send to their connections that highlights what the Global Shapers Community and your Hub are, what the project is about, and what exactly the Hub is looking for from external partners.
-- **Celebrate Shapers Who Become Alumni.** These members have usually contributed a lot to the Hub – maybe even before your time. Joining the alumni community can be a bittersweet moment.
-- **Acknowledgement:** Announce the names of alumni leaving the Hub at a monthly Hub meeting so others can say goodbye and thank the alumni-to-be.
-- **Goodbye Gesture:** A small gesture like a handwritten card, an engraved pen with a parting wish from the Hub, or a cup with a Hub group picture can go a long way.
+- **Informe os seus Alumni sobre as atividades do Hub.** Muitos Alumni gostam de manter contato com o Hub por meio de uma newsletter, de um grupo separado no WhatsApp ou de outros canais. Defina quais são os objetivos de engajamento de Alumni do seu Hub e qual canal ajuda mais a alcançá-los
+- **Temas:** Uma newsletter pode apresentar os novos Shapers com foto e uma breve biografia, atualizar os projetos e eventos em andamento e compartilhar outras novidades e oportunidades do Hub ou do Fórum.
+- **Canal:** Lembre-se de que o engajamento dos Alumni em canais usados só para a comunicação do Hub (como o Forum Spaces ou o Slack) pode diminuir depois da transição para Alumni.
+- **Abra ou organize eventos para Alumni.** Nada substitui o contato presencial. Considere abrir alguns eventos do Hub aos Alumni, como a celebração anual, o dia de apresentação de projetos ou eventos interativos como mutirões de limpeza. Você pode até organizar um evento anual de Alumni (talvez incluindo uma formatura de Alumni) pensado especialmente para a comunidade de Alumni do seu Hub.
+- **Disponibilidade de tempo:** Lembre-se de que a disponibilidade de tempo dos Alumni pode ser diferente da dos membros ativos, principalmente em eventos de dia inteiro.
+- **Acompanhantes:** Se possível, organizar eventos específicos para Alumni abertos a parceiros e/ou filhos pode tornar o evento mais acessível para eles.
+- **Aproveite a comunidade de Alumni para ampliar o impacto.** Os Alumni talvez não consigam mais dedicar muitas horas aos projetos, mas podem fazer conexões valiosas, abrir portas para outras comunidades, contribuir com ideias e visões estratégicas sobre os projetos e a governança do Hub ou ser mentores de membros mais jovens.
+- **Clareza:** Para facilitar ao máximo a contribuição dos Alumni, seja muito claro nos seus pedidos. Por exemplo, escreva um modelo de e-mail que eles possam enviar aos seus contatos, explicando o que são a Global Shapers Community e o seu Hub, do que trata o projeto e o que exatamente o Hub busca em parceiros externos.
+- **Celebre os Shapers que se tornam Alumni.** Esses membros geralmente contribuíram muito com o Hub — talvez até antes da sua época. Entrar para a comunidade de Alumni pode ser um momento agridoce.
+- **Reconhecimento:** Anuncie os nomes dos Alumni que estão deixando o Hub em uma reunião mensal, para que os demais possam se despedir e agradecer aos futuros Alumni.
+- **Gesto de despedida:** Um pequeno gesto, como um cartão escrito à mão, uma caneta gravada com uma mensagem de despedida do Hub ou uma caneca com uma foto do grupo, faz toda a diferença.
 
-> Depending on your Hub’s context and the level of alumni engagement you provide, consider an alumni membership fee. This can help finance Hub projects and reduce the membership fee for younger Shapers who are at an earlier stage in their professional development.
+> Dependendo do contexto do seu Hub e do nível de engajamento que vocês oferecem aos Alumni, considere uma contribuição anual de Alumni. Isso pode ajudar a financiar os projetos do Hub e reduzir a contribuição dos Shapers mais jovens, que estão em uma fase mais inicial da carreira.
 
-### Alumni Benefits { #alumni-benefits }
+### Benefícios para Alumni { #alumni-benefits }
 
-Upon graduation, all Alumni receive a welcome to Alumni community email. Make sure your Alumni have read through the graduation email and especially the [Alumni Network section of the Global Shapers Community Charter.](global-shapers-community-charter.md#alumni-network) It is important that they know their membership benefits and how to access them as it allows them to continue advocating for your Hub as well as being your ambassador. Here are some of the benefits for members of the GSC Alumni Community everyone should know about:
+Ao se formarem, todos os Alumni recebem um e-mail de boas-vindas à comunidade de Alumni. Garanta que os seus Alumni leiam esse e-mail e, principalmente, a [seção Rede de Alumni da Carta da Global Shapers Community.](global-shapers-community-charter.md#alumni-network) É importante que eles conheçam os seus benefícios e saibam como acessá-los, pois isso permite que continuem defendendo o seu Hub e atuando como embaixadores dele. Estes são alguns dos benefícios dos membros da comunidade de Alumni da GSC que todos devem conhecer:
 
-- **Continued access** to Forum Spaces, the **GSC Newsletter** (where all events and opportunities are announced), and the **Alumni Celebration Day** (announced in the newsletter and on Forum Spaces calendar).
-- **Eligibility** to become WEF digital members and attend **digital events**.
-- **Eligibility to apply** to regional **retreats** and **SHAPE** events (up to 15% of SHAPE seats go to alumni!).
-- **Eligibility for leadership roles** as [Community Champions](community-champions.md).
-- **Access to relevant [open opportunities](membership-opportunities.md)** as certain Forum meetings or Global Future Councils as shared in monthly [Global Shapers Newsletter](newsletter-and-live-show-repository.md).
-- **Eligibility** to write for the **[WEF's Agenda](membership-opportunities.md)****.**
+- **Acesso contínuo** ao Forum Spaces, à **Newsletter da GSC** (onde todos os eventos e oportunidades são divulgados) e ao **Alumni Celebration Day** (divulgado na newsletter e no calendário do Forum Spaces).
+- **Elegibilidade** para se tornar membro digital do Fórum e participar de **eventos digitais**.
+- **Elegibilidade para se candidatar** a **retiros** regionais e eventos **SHAPE** (até 15% das vagas dos SHAPEs são para Alumni!).
+- **Elegibilidade para funções de liderança** como [Community Champions](community-champions.md).
+- **Acesso a [oportunidades abertas](membership-opportunities.md) relevantes**, como determinadas reuniões do Fórum ou os Global Future Councils, divulgadas na [Newsletter mensal dos Global Shapers](newsletter-and-live-show-repository.md).
+- **Elegibilidade** para escrever para a **[Agenda do Fórum](membership-opportunities.md)****.**
 
-**Apart from these opportunities, your Hub alumni can:**
+**Além dessas oportunidades, os Alumni do seu Hub podem:**
 
-- **Attend or organize** Alumni events and retreats in their city, sub-region, or region, usually announced during Alumni Celebration Day and via unofficial channels. Alumni retreats are independently organized and don’t need to be selected or approved by HQ.
-- **Get involved with the “Pockets” initiative**, a theme-based global community initiated and led by members of the alumni community (reach out to lulu.yng@pm.me to learn more).
-- **Apply to open a new Hub**, if they move (back) to a city which doesn’t yet have a Hub
-- **Pay-it-forward:** If alumni are interested, introduce a system where alumni sponsor a younger Shaper to attend a regional retreat or SHAPE. Once the younger Shaper progresses in their professional career, they can return the favor to another younger Shaper. This is being practiced by some Hubs and proves to be a very valuable support mechanism within the community!
+- **Participar ou organizar** eventos e retiros de Alumni na sua cidade, sub-região ou região, normalmente divulgados no Alumni Celebration Day e por canais não oficiais. Os retiros de Alumni são organizados de forma independente e não precisam ser selecionados ou aprovados pela Sede.
+- **Participar da iniciativa “Pockets”**, uma comunidade global temática criada e liderada por membros da comunidade de Alumni (escreva para lulu.yng@pm.me para saber mais).
+- **Candidatar-se para abrir um novo Hub**, se se mudarem (ou voltarem) para uma cidade que ainda não tem um Hub
+- **Passar adiante (*pay-it-forward*):** Se os Alumni tiverem interesse, crie um sistema em que eles patrocinam a ida de um Shaper mais jovem a um retiro regional ou SHAPE. Quando esse Shaper avançar na carreira, ele pode retribuir o favor a outro Shaper mais jovem. Alguns Hubs já fazem isso, e tem se mostrado um mecanismo de apoio muito valioso dentro da comunidade!
 
-> Last, but not least...
+> Por último, mas não menos importante...
 
-**Set boundaries.** The experience, knowledge, and network of alumni can be very useful, but alumni should not implicitly or explicitly influence Hub decisions, especially regarding strategy, recruitment, or elections. Alumni involvement should always follow an explicit ask from the Hub to ensure they **do not overstay and take space away from younger members.**
+**Estabeleça limites.** A experiência, o conhecimento e a rede dos Alumni podem ser muito úteis, mas os Alumni não devem influenciar, implícita ou explicitamente, as decisões do Hub, principalmente sobre estratégia, recrutamento ou eleições. O envolvimento dos Alumni deve sempre partir de um pedido explícito do Hub, para garantir que eles **não se estendam demais e não ocupem o espaço dos membros mais jovens.**
 
-As per Community Charter, alumni agree not to use their status to affect Hub governance, engagement or impact. Alumni do not vote in or influence Hub decision-making, interfere with Hub elections, or mandate Hub projects or partnerships. If Alumni cannot fulfil these standards or do not uphold the [Responsible Behaviour section of the Charter](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct), Global Shapers Headquarters may decide to cancel memberships at its sole and absolute discretion. Alumni will be notified of the decision by email.
+Conforme a Carta da Comunidade, os Alumni se comprometem a não usar o seu status para interferir na governança, no engajamento ou no impacto do Hub. Os Alumni não votam nem influenciam as decisões do Hub, não interferem nas eleições do Hub e não impõem projetos ou parcerias ao Hub. Se os Alumni não cumprirem esses padrões ou não respeitarem a [seção de Conduta Responsável da Carta](global-shapers-community-charter.md#responsible-behavior-and-code-of-conduct), a Sede dos Global Shapers pode decidir cancelar filiações a seu critério exclusivo e absoluto. Os Alumni serão notificados da decisão por e-mail.
 
-[Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
+[Voltar à página inicial](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Cópia da página original no Adobe Express: <a href="https://new.express.adobe.com/webpage/fXv9rlBiLNyd5">https://new.express.adobe.com/webpage/fXv9rlBiLNyd5</a></p>

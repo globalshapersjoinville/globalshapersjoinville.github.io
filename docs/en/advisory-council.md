@@ -2,6 +2,7 @@
 title: Advisory Council
 source_url: https://new.express.adobe.com/webpage/CiOr83j4eN2yI
 source_id: CiOr83j4eN2yI
+scraped_at: '2026-12-07'
 description: 'Last updated: July 2024'
 ---
 
@@ -149,5 +150,3 @@ If Advisory Council Members are unable to fulfil the responsibilities listed abo
 
 [Return to Homepage](index.md){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/CiOr83j4eN2yI">https://new.express.adobe.com/webpage/CiOr83j4eN2yI</a></p>

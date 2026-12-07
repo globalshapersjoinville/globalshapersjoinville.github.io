@@ -2,6 +2,7 @@
 title: Partnerships
 source_url: https://new.express.adobe.com/webpage/Wcra41gLRu7E9
 source_id: Wcra41gLRu7E9
+scraped_at: '2026-12-07'
 description: 'Last updated: June 2026'
 ---
 
@@ -122,5 +123,3 @@ Our Partnerships team actively pursues relationship opportunities that advance t
 
 [Return to Homepage](http://wef.ch/gsc-guides){ .md-button }
 { .gsc-center }
-
-<p class="gsc-source">Mirror of the original Adobe Express page: <a href="https://new.express.adobe.com/webpage/Wcra41gLRu7E9">https://new.express.adobe.com/webpage/Wcra41gLRu7E9</a></p>

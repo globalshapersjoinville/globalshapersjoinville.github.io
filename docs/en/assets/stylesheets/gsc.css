@@ -1,0 +1,266 @@
+/* Look and feel inspired by the original Adobe Express theme of the GSC guides. */
+
+:root,
+:root > *,
+[data-md-color-primary="custom"] {
+  --gsc-blue: #004b93;
+  --gsc-blue-light: #0072e0;
+  --gsc-ink: #000d1a;
+  --gsc-hero-bg: #484848;
+  --md-primary-fg-color: var(--gsc-blue);
+  --md-primary-fg-color--light: var(--gsc-blue-light);
+  --md-primary-fg-color--dark: #003366;
+  --md-accent-fg-color: var(--gsc-blue-light);
+  --md-typeset-a-color: var(--gsc-blue);
+}
+
+.md-typeset {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--gsc-ink);
+}
+
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-weight: 400;
+  color: #000;
+  line-height: 1.25;
+}
+
+.md-typeset h2 { font-size: 1.9em; }
+.md-typeset h3 { font-size: 1.5em; }
+.md-typeset h4 { font-size: 1.15em; font-weight: 600; }
+
+.md-typeset .gsc-center { text-align: center; }
+
+/* h2 with the short centred rule used by the Adobe theme */
+.md-typeset h2.gsc-center::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 3px;
+  margin: 0.5em auto 0;
+  background: rgba(0, 0, 0, 0.9);
+}
+
+/* ---- Hero (title section) */
+.md-typeset .gsc-hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 22rem;
+  margin: 0 0 2rem;
+  padding: 3rem 1.5rem;
+  overflow: hidden;
+  border-radius: 0.2rem;
+  background: var(--gsc-hero-bg);
+  text-align: center;
+  isolation: isolate;
+}
+
+.md-typeset .gsc-hero > p:has(.gsc-hero-bg) { margin: 0; }
+
+.md-typeset .gsc-hero .gsc-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.md-typeset .gsc-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.5));
+}
+
+.md-typeset .gsc-hero h1 {
+  position: relative;
+  margin: 0;
+  padding-bottom: 0.4em;
+  color: #fff;
+  font-size: 2.6em;
+  font-weight: 300;
+  letter-spacing: normal;
+}
+
+.md-typeset .gsc-hero h1::after {
+  content: "";
+  position: absolute;
+  left: 25%;
+  right: 25%;
+  bottom: 0;
+  height: 3px;
+  background: #fff;
+}
+
+.md-typeset .gsc-hero h1 .headerlink { display: none; }
+
+.md-typeset .gsc-hero .gsc-hero-subtitle {
+  margin: 1em 0 0;
+  color: #fff;
+  font-size: 1.2em;
+  font-weight: 300;
+}
+
+/* ---- Header in GSC blue (the logo is white) */
+.md-header,
+.md-tabs {
+  background-color: var(--gsc-blue);
+  color: #fff;
+}
+
+.md-header *,
+.md-tabs__link {
+  color: #fff;
+}
+
+.md-tabs__link {
+  opacity: 0.8;
+}
+
+.md-tabs__item--active .md-tabs__link,
+.md-tabs__link:hover {
+  opacity: 1;
+}
+
+.md-tabs__item--active::after,
+.md-tabs__item--active .md-tabs__link::after {
+  background-color: #fff;
+}
+
+.md-header .md-search__input,
+.md-header .md-search__form {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.md-header .md-search__input::placeholder {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* ---- Blockquote (left blue rule) */
+[dir] .md-typeset blockquote {
+  border-left: 5px solid rgba(0, 75, 147, 0.9);
+  color: var(--gsc-ink);
+  font-size: 1.1em;
+  padding-left: 1rem;
+}
+
+/* ---- Images */
+.md-typeset figure.gsc-image,
+.md-typeset figure.gsc-window {
+  display: block;
+  margin: 1.5em auto;
+  max-width: 100%;
+}
+
+.md-typeset figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.md-typeset figure.gsc-window img {
+  width: 100%;
+  max-height: 32rem;
+  object-fit: cover;
+  border-radius: 0.2rem;
+}
+
+.md-typeset figcaption,
+.md-typeset .gsc-grid-caption {
+  max-width: none;
+  margin: 0.5em auto 0;
+  font-size: 0.8rem;
+  font-style: normal;
+  text-align: center;
+  color: var(--gsc-ink);
+}
+
+/* ---- Photo grid */
+.md-typeset .gsc-photo-grid > p {
+  display: grid;
+  grid-template-columns: repeat(var(--gsc-cols, 3), minmax(0, 1fr));
+  gap: 0.4rem;
+  margin: 1.5em 0 0;
+}
+
+.md-typeset .gsc-cols-1 { --gsc-cols: 1; }
+.md-typeset .gsc-cols-2 { --gsc-cols: 2; }
+.md-typeset .gsc-cols-3 { --gsc-cols: 3; }
+.md-typeset .gsc-cols-4 { --gsc-cols: 4; }
+
+.md-typeset .gsc-photo-grid img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .gsc-photo-grid > p { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---- Videos */
+.md-typeset .gsc-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 1.5em 0 0.3em;
+}
+
+.md-typeset .gsc-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.md-typeset .gsc-video-link {
+  font-size: 0.75rem;
+}
+
+/* ---- Buttons (pill) */
+.md-typeset .md-button {
+  border-radius: 1000px;
+  border: 1px solid var(--gsc-blue);
+  background: transparent;
+  color: var(--gsc-blue);
+  padding: 0.35em 1.4em;
+  font-weight: 600;
+  margin: 0.2em;
+}
+
+.md-typeset .md-button:hover,
+.md-typeset .md-button:focus {
+  border-color: var(--gsc-blue-light);
+  background: var(--gsc-blue);
+  color: #fff;
+}
+
+/* ---- In-page table of contents (Adobe "table-of-contents" block) */
+.md-typeset .gsc-toc ul {
+  list-style: none;
+  margin-left: 0;
+  padding: 0.8em 1.2em;
+  border-left: 3px solid var(--gsc-blue);
+  background: rgba(0, 75, 147, 0.05);
+}
+
+.md-typeset .gsc-toc li { margin: 0.25em 0; }
+
+/* ---- Credits and source note */
+.md-typeset .gsc-credits,
+.md-typeset .gsc-source {
+  margin-top: 3em;
+  font-size: 0.7rem;
+  color: var(--md-default-fg-color--light);
+}
